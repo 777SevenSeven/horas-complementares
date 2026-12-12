@@ -49,6 +49,8 @@ oficial. Na dúvida, omitir ou usar `desconhecido`.
 | `avaliacao_pratica` | string | Como a avaliação prática acontece. |
 | `laboratorio` | boolean | Indica se há laboratório/ambiente prático. |
 | `certificado_verificavel` | boolean | Indica se o certificado tem verificação online. |
+| `url_credencial` | string | Opcional. Link da credencial/verificação do mantenedor para esta formação (ex.: registro de conquista do Coursera, badge do Credly). `url` aponta para a página do curso; este aponta para a *sua* prova. |
+| `evidence_preview` | string | Opcional. Caminho de um preview do certificado seguro para publicação (dados pessoais removidos). Nunca commite certificados ou PDFs originais. |
 | `preparacao_para` | string | Objetivo de certificação: `certificacao-profissional`, `curso-tecnico`, `exame-seletivo`, `nenhum` ou `desconhecido`. Use `desconhecido` quando não houver evidência. |
 | `preparacao_alvo` | string | Opcional. Nome da credencial-alvo (ex.: `AWS Certified Cloud Practitioner`). |
 | `pre_requisitos` | string | Pré-requisitos declarados. |

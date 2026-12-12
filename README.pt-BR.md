@@ -44,6 +44,23 @@ conquistas de terceiros. Outras pessoas são bem-vindas para explorar,
 compartilhar, fazer fork e sugerir correções nas informações
 existentes.
 
+## Perfis públicos e credenciais
+
+Cada registro deste catálogo nasce de uma experiência real de
+aprendizagem. Estes perfis públicos permitem verificar a trajetória de
+forma independente:
+
+- **LinkedIn** — perfil profissional e histórico de formação.
+- **[Credly](https://www.credly.com/users/andre-antonio-da-silva-queiroz)** —
+  20 badges digitais verificáveis.
+- **Coursera / SoloLearn / outras plataformas** — histórico de cursos e
+  certificados hospedados em cada plataforma.
+
+Quando uma formação tem página individual de credencial (ex.: registro
+de conquista do Coursera ou badge do Credly), ela é linkada no
+`links.md` do registro e no campo `url_credencial` — a página do curso
+comprova que a formação existe, não que ela foi concluída.
+
 ## Números
 
 | Métrica | Valor |

@@ -44,6 +44,22 @@ This is a personal portfolio, not a collaborative directory of
 contributors' achievements. Others are welcome to explore, share, fork
 and suggest corrections to existing information.
 
+## Public profiles & credentials
+
+Every record in this catalog comes from a real learning experience.
+These public profiles let you verify the journey independently:
+
+- **LinkedIn** — professional profile and learning history.
+- **[Credly](https://www.credly.com/users/andre-antonio-da-silva-queiroz)** —
+  20 verifiable digital badges.
+- **Coursera / SoloLearn / other platforms** — course history and
+  certificates hosted on each platform.
+
+Where a program has an individual credential page (e.g. a Coursera
+accomplishment record or Credly badge), it is linked in the record's
+`links.md` and `url_credencial` field — the course page alone proves the
+program exists, not that it was completed.
+
 ## Why this project
 
 Most catalogs list courses by name and institution only. This one is

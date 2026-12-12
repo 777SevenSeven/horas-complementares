@@ -50,6 +50,8 @@ page. When in doubt, omit the field or use `desconhecido`.
 | `avaliacao_pratica` | string | How the practical assessment works. |
 | `laboratorio` | boolean | Whether there is a practical lab/environment. |
 | `certificado_verificavel` | boolean | Whether the certificate has online verification. |
+| `url_credencial` | string | Optional. Link to the maintainer's own credential/verification page for this program (e.g. a Coursera accomplishment record, a Credly badge). `url` points to the course page; this points to *your* proof. |
+| `evidence_preview` | string | Optional. Path to a publication-safe certificate preview (redacted, no personal data). Never commit original certificates or PDFs. |
 | `evento_pai` | object or null | Events only. `{titulo: string, catalogado: bool}` — the event that hosted the activity; `catalogado: true` if it has its own record in `events/`. `null` if standalone. |
 | `pre_requisitos` | string | Declared prerequisites. |
 | `concluido_por_mim` | boolean | `true` when the maintainer completed the program. |
