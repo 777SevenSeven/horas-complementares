@@ -26,16 +26,16 @@ currículo, mudando de área ou buscando uma especialização.
 | Eventos (palestras, hackathons, game jams) | 5 |
 | Instituições | 25 |
 | Badges digitais (Credly) | 20 |
-| Gratuitos | 87 |
-| Conteúdo grátis, certificado pago | 17 |
-| Pagos | 4 |
+| Gratuitos | 96 |
+| Conteúdo grátis, certificado pago | 10 |
+| Pagos | 2 |
 
 ## Qualidade dos dados
 
 | Indicador | Valor |
 |---|---|
-| Registros verificados (link oficial confirmado) | 2 |
-| Aguardando verificação | 111 |
+| Registros verificados (link oficial confirmado) | 4 |
+| Aguardando verificação | 109 |
 | Com duração informada | 32 |
 
 ## Explore o catálogo
@@ -53,15 +53,16 @@ currículo, mudando de área ou buscando uma especialização.
 | Engenharia de software | 2 | [explorar](collections/areas/engenharia-software.md) |
 
 Outros recortes: [por custo](collections/custos/) ·
+[por faixa de preço](collections/precos/) ·
 [por duração](collections/duracao/) · [por idioma](collections/idiomas/) ·
 [eventos](collections/eventos/) · [trilhas](collections/trilhas/)
 
 ## Destaques
 
 - **Google AI Professional Certificate** (natureza `A`) —
-  [registro](courses/google/conteudo-gratuito-certificado-pago/google-ai-professional-certificate/README.md)
+  [registro](courses/google/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
 - **Especialização em Design Gráfico** (Domestika, natureza `B`) —
-  [registro](courses/domestika/pago/especializacao-design-grafico/README.md)
+  [registro](courses/domestika/pago/preco-desconhecido/especializacao-design-grafico/README.md)
 - **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
   [registro](courses/digital-innovation-one/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
 - **HackaSun 2024** — 1º lugar, Categoria 02 —
@@ -79,10 +80,13 @@ Outros recortes: [por custo](collections/custos/) ·
 ## Estrutura
 
 ```
-courses/<instituicao>/<custo>/<curso>/
+courses/<instituicao>/gratuito/<curso>/
     README.md        apresentação amigável do curso
     metadata.yml     dados estruturados (fonte da verdade)
     links.md         links oficiais
+
+courses/<instituicao>/<custo>/<faixa_preco>/<curso>/
+    idem — cursos pagos e certificados pagos, agrupados por preço
 
 events/<evento>/                  palestras, hackathons, game jams
     README.md · metadata.yml · links.md
@@ -90,7 +94,7 @@ events/<evento>/                  palestras, hackathons, game jams
 companies/<instituicao>/README.md   diretório de instituições
 badges/credly/<badge>.yml           badges digitais (Credly)
 collections/                        índices navegáveis gerados
-    areas/    custos/    duracao/    idiomas/    eventos/    trilhas/
+    areas/    custos/    precos/    duracao/    idiomas/    eventos/    trilhas/
 scripts/                            automação e geração de índices
 schemas/                            modelos e validação dos metadados
 CATALOG.md        índice geral (gerado)
@@ -105,6 +109,20 @@ CONTRIBUTING.md   como contribuir
 | `gratuito` | curso e certificado sem custo |
 | `pago` | há custo para cursar e/ou certificado |
 | `conteudo-gratuito-certificado-pago` | conteúdo auditável grátis; certificado exige pagamento |
+
+Cursos não gratuitos ficam em uma subpasta de **faixa de preço**:
+
+| Pasta | Preço de referência (BRL) |
+|---|---|
+| `ate-50-reais` | até R$ 50 |
+| `50-a-150-reais` | R$ 50 a R$ 150 |
+| `150-a-400-reais` | R$ 150 a R$ 400 |
+| `400-a-1000-reais` | R$ 400 a R$ 1.000 |
+| `acima-de-1000-reais` | acima de R$ 1.000 |
+| `preco-desconhecido` | preço varia ou ainda não confirmado |
+
+O campo `faixa_preco` do `metadata.yml` deve ser igual ao nome da
+subpasta. Preços mudam — confirme na página oficial antes de decidir.
 
 ### Natureza da formação
 

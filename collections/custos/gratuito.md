@@ -13,6 +13,7 @@
 | [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](../../courses/escola-trabalhador-4-0/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
 | [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](../../courses/escola-trabalhador-4-0/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
 | [7. Copilot (fluencIA — módulo 6/6)](../../courses/escola-trabalhador-4-0/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
+| [Angular](../../courses/sololearn/gratuito/angular/README.md) | SoloLearn | C | a-verificar |
 | [Artificial Intelligence Certification Course](../../courses/programming-hub/gratuito/artificial-intelligence/README.md) | Programming Hub | C | a-verificar |
 | [Atendimento ao Público](../../courses/fundacao-bradesco/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Blockchain and Cryptocurrency](../../courses/programming-hero/gratuito/blockchain-e-criptomoedas/README.md) | Programming Hero | C | a-verificar |
@@ -39,7 +40,10 @@
 | [Execução de Alta Performance](../../courses/fundacao-estudar/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | D | a-verificar |
 | [Fundamentals Certification Course](../../courses/programming-hub/gratuito/fundamentos-de-programacao/README.md) | Programming Hub | C | a-verificar |
 | [Fundamentos da Sustentabilidade em Tecnologia](../../courses/escola-trabalhador-4-0/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | a-verificar |
+| [Fundamentos de Data Science e Inteligência Artificial](../../courses/data-science-academy/gratuito/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | verificado |
+| [Fundamentos de Engenharia de Dados](../../courses/data-science-academy/gratuito/fundamentos-engenharia-de-dados/README.md) | Data Science Academy | C | verificado |
 | [Gathering Information (OSINT)](../../courses/hackerx/gratuito/osint-gathering-information/README.md) | HackerX | C | a-verificar |
+| [Generative AI in Practice](../../courses/sololearn/gratuito/genai-in-practice/README.md) | SoloLearn | C | a-verificar |
 | [Google Ads Measurement Certification Course](../../courses/programming-hub/gratuito/google-ads-measurement/README.md) | Programming Hub | C | a-verificar |
 | [Google Display Ads Certification Course](../../courses/programming-hub/gratuito/google-display-ads/README.md) | Programming Hub | C | a-verificar |
 | [Google Shopping Ads Certification Course](../../courses/programming-hub/gratuito/google-shopping-ads/README.md) | Programming Hub | C | a-verificar |
@@ -49,6 +53,7 @@
 | [HTML Certification Course](../../courses/programming-hub/gratuito/html/README.md) | Programming Hub | C | a-verificar |
 | [Imersão Front-End](../../courses/alura/gratuito/imersao-frontend-alura/README.md) | Alura | D | a-verificar |
 | [Inteligência Emocional na Prática](../../courses/fundacao-estudar/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | a-verificar |
+| [Introduction to LLMs](../../courses/sololearn/gratuito/intro-llms/README.md) | SoloLearn | C | a-verificar |
 | [IPv4 & Networking Certification Course](../../courses/programming-hub/gratuito/ipv4-e-networking/README.md) | Programming Hub | C | a-verificar |
 | [IT Basics Certification Course](../../courses/programming-hub/gratuito/it-basics/README.md) | Programming Hub | C | a-verificar |
 | [JavaScript](../../courses/mimo/gratuito/javascript-mimo/README.md) | MIMO | C | a-verificar |
@@ -66,6 +71,8 @@
 | [Network Technician (career path)](../../courses/cisco-netacad/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | a-verificar |
 | [Next.js Certification Course](../../courses/programming-hub/gratuito/nextjs/README.md) | Programming Hub | C | a-verificar |
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/gratuito/nfts/README.md) | Programming Hub | C | a-verificar |
+| [Project Planning with AI](../../courses/sololearn/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | a-verificar |
+| [Prompt Engineering](../../courses/sololearn/gratuito/prompt-engineering/README.md) | SoloLearn | C | a-verificar |
 | [Python 3 Certification Course](../../courses/programming-hub/gratuito/python-3/README.md) | Programming Hub | C | a-verificar |
 | [Python Certification Course](../../courses/programming-hub/gratuito/python/README.md) | Programming Hub | C | a-verificar |
 | [Python Essentials 1](../../courses/cisco-netacad/gratuito/python-essentials-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
@@ -77,7 +84,9 @@
 | [SASS Certification Course](../../courses/programming-hub/gratuito/sass/README.md) | Programming Hub | C | a-verificar |
 | [Semana do Zero ao Programador Contratado](../../courses/dev-em-dobro/gratuito/semana-zero-ao-programador/README.md) | Dev em Dobro | D | a-verificar |
 | [SEO Certification Course](../../courses/programming-hub/gratuito/seo/README.md) | Programming Hub | C | a-verificar |
+| [SEO with AI](../../courses/sololearn/gratuito/seo-with-ai/README.md) | SoloLearn | C | a-verificar |
 | [Social Media Marketing Certification Course](../../courses/programming-hub/gratuito/social-media-marketing/README.md) | Programming Hub | C | a-verificar |
+| [Social Media Marketing with AI](../../courses/sololearn/gratuito/social-media-marketing-with-ai/README.md) | SoloLearn | C | a-verificar |
 | [Software Engineering Certification Course](../../courses/programming-hub/gratuito/software-engineering/README.md) | Programming Hub | C | a-verificar |
 | [Software Testing Certification Course](../../courses/programming-hub/gratuito/software-testing/README.md) | Programming Hub | C | a-verificar |
 | [SQL Certification Course](../../courses/programming-hub/gratuito/sql/README.md) | Programming Hub | C | a-verificar |

@@ -4,10 +4,12 @@ Obrigado pelo interesse em manter o catálogo aberto.
 
 ## Regras de contribuição
 
-1. **Uma pasta por formação**: cursos em
-   `courses/<instituicao>/<custo>/<curso>/` e eventos em `events/<evento>/`,
-   cada uma com `metadata.yml`, `README.md` e `links.md`. Não edite
-   `CATALOG.md`, `catalog.json` nem `collections/` — são gerados.
+1. **Uma pasta por formação**: cursos gratuitos em
+   `courses/<instituicao>/gratuito/<curso>/`; pagos e certificado pago em
+   `courses/<instituicao>/<custo>/<faixa_preco>/<curso>/`; eventos em
+   `events/<evento>/` — cada uma com `metadata.yml`, `README.md` e
+   `links.md`. Não edite `CATALOG.md`, `catalog.json` nem `collections/`
+   — são gerados.
 2. **Nunca envie certificados, PDFs, prints ou imagens.** O repositório leva
    metadados e links oficiais apenas.
 3. **Não inclua dados pessoais**: nome completo, CPF, código de verificação,
@@ -30,6 +32,10 @@ Obrigado pelo interesse em manter o catálogo aberto.
   crie o slug em kebab-case.
 - `<custo>`: `gratuito`, `pago` ou
   `conteudo-gratuito-certificado-pago`.
+- `<faixa_preco>` (só para custo ≠ `gratuito`): `ate-50-reais`,
+  `50-a-150-reais`, `150-a-400-reais`, `400-a-1000-reais`,
+  `acima-de-1000-reais` ou `preco-desconhecido`. Deve ser igual ao campo
+  `faixa_preco` do `metadata.yml`.
 - `<curso>` / `<evento>`: slug único em kebab-case — deve ser igual ao
   campo `id` do `metadata.yml`.
 

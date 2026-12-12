@@ -1,7 +1,9 @@
 # Esquema do registro
 
-Cursos ficam em `courses/<instituicao>/<custo>/<curso>/` e eventos em
-`events/<evento>/` — ambos com três arquivos:
+Cursos ficam em `courses/<instituicao>/gratuito/<curso>/` (gratuitos) ou
+`courses/<instituicao>/<custo>/<faixa_preco>/<curso>/` (pagos e
+certificado pago) e eventos em `events/<evento>/` — ambos com três
+arquivos:
 
 - `metadata.yml` — dados estruturados (fonte da verdade)
 - `README.md` — apresentação amigável
@@ -37,6 +39,7 @@ oficial. Na dúvida, omitir ou usar `desconhecido`.
 | `nivel` | string | Nível declarado (iniciante, intermediário, avançado). |
 | `modalidade` | string | `online`, `presencial`, `hibrido`, `desconhecido`. |
 | `subcategoria` | string | Refinamento livre dentro da área (ex.: `react`, `seo`, `ethical-hacking`). |
+| `faixa_preco` | string | Obrigatória quando `custo` ≠ `gratuito`; igual ao nome da subpasta de preço: `ate-50-reais`, `50-a-150-reais`, `150-a-400-reais`, `400-a-1000-reais`, `acima-de-1000-reais` ou `preco-desconhecido`. Valores em BRL de referência. |
 | `preparatorio_para` | string | O que a formação prepara (ex.: certificação, cargo, prova). |
 | `avaliacao_pratica` | string | Como a avaliação prática acontece. |
 | `laboratorio` | boolean | Indica se há laboratório/ambiente prático. |
@@ -71,8 +74,10 @@ Localização correspondente:
 
 - Nunca incluir nome completo, códigos de verificação, QR codes, datas de
   nascimento ou imagens de certificado.
-- O caminho físico do curso é `courses/<instituicao>/<custo>/<id>/` — o
-  slug da instituição é derivado do campo `instituicao` (kebab-case).
+- O caminho físico do curso é `courses/<instituicao>/gratuito/<id>/` para
+  gratuitos ou `courses/<instituicao>/<custo>/<faixa_preco>/<id>/` para os
+  demais — o slug da instituição é derivado do campo `instituicao`
+  (kebab-case). `faixa_preco` no metadata deve coincidir com a subpasta.
   Eventos usam `events/<id>/` (sem subpastas de custo).
 - Eventos são registros com `natureza: E` — mesmos campos, pasta própria.
 - Índices (`CATALOG.md`, `catalog.json`, `companies/`, `collections/`)

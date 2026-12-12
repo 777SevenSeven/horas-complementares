@@ -2,7 +2,7 @@
 
 Índice gerado automaticamente em 2026-12-12. Não edite à mão — edite os `metadata.yml` em `courses/` e `events/` e rode `scripts/build_catalog.py`.
 
-Organização física: `courses/<instituicao>/<custo>/<curso>/` (`gratuito`, `pago`, `conteudo-gratuito-certificado-pago`) e `events/<evento>/`.
+Organização física: `courses/<instituicao>/gratuito/<curso>/` e `courses/<instituicao>/<custo>/<faixa_preco>/<curso>/` (`pago`, `conteudo-gratuito-certificado-pago`), e `events/<evento>/`.
 
 ## cloud (cursos)
 
@@ -11,7 +11,7 @@ Organização física: `courses/<instituicao>/<custo>/<curso>/` (`gratuito`, `pa
 | [1. Conceitos básicos de IA generativa (Azure)](courses/escola-trabalhador-4-0/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | gratuito | a-verificar |
 | [2. Conceitos básicos do Serviço OpenAI do Azure](courses/escola-trabalhador-4-0/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | gratuito | a-verificar |
 | [3. Conceitos básicos da IA generativa responsável](courses/escola-trabalhador-4-0/gratuito/azure-ia-generativa-responsavel/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | gratuito | a-verificar |
-| [Secure your Cloud Data](courses/microsoft/conteudo-gratuito-certificado-pago/secure-your-cloud-data/README.md) | Microsoft / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Secure your Cloud Data](courses/microsoft/conteudo-gratuito-certificado-pago/50-a-150-reais/secure-your-cloud-data/README.md) | Microsoft / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
 
 ## dados-ia (cursos)
 
@@ -23,23 +23,23 @@ Organização física: `courses/<instituicao>/<custo>/<curso>/` (`gratuito`, `pa
 | [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](courses/escola-trabalhador-4-0/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | gratuito | a-verificar |
 | [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](courses/escola-trabalhador-4-0/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | gratuito | a-verificar |
 | [7. Copilot (fluencIA — módulo 6/6)](courses/escola-trabalhador-4-0/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | gratuito | a-verificar |
-| [AI Fundamentals](courses/google/conteudo-gratuito-certificado-pago/ai-fundamentals-google/README.md) | Google / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [AI Fundamentals](courses/google/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
 | [Artificial Intelligence Certification Course](courses/programming-hub/gratuito/artificial-intelligence/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [ChatGPT Certification Course](courses/programming-hub/gratuito/chatgpt/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Data Science Certification Course](courses/programming-hub/gratuito/data-science/README.md) | Programming Hub | C | gratuito | a-verificar |
-| [Ethical and Regulatory Implications of Generative AI](courses/microsoft/conteudo-gratuito-certificado-pago/ethical-genai-microsoft/README.md) | Microsoft / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [Fundamentos de Data Science e Inteligência Artificial](courses/data-science-academy/pago/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | pago | a-verificar |
-| [Fundamentos de Engenharia de Dados](courses/data-science-academy/pago/fundamentos-engenharia-de-dados/README.md) | Data Science Academy | C | pago | a-verificar |
-| [GenAI for Everyone](courses/starweaver/conteudo-gratuito-certificado-pago/genai-for-everyone/README.md) | Starweaver / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [GenAI in Data Analytics](courses/meta/conteudo-gratuito-certificado-pago/genai-in-data-analytics/README.md) | Meta / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [Generative AI in Practice](courses/sololearn/conteudo-gratuito-certificado-pago/genai-in-practice/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [Google AI Professional Certificate](courses/google/conteudo-gratuito-certificado-pago/google-ai-professional-certificate/README.md) | Google / Coursera | A | conteudo-gratuito-certificado-pago | a-verificar |
-| [Introduction to Data Management](courses/meta/conteudo-gratuito-certificado-pago/intro-data-management-meta/README.md) | Meta / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [Introduction to Generative AI](courses/google/conteudo-gratuito-certificado-pago/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [Introduction to LLMs](courses/sololearn/conteudo-gratuito-certificado-pago/intro-llms/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Ethical and Regulatory Implications of Generative AI](courses/microsoft/conteudo-gratuito-certificado-pago/50-a-150-reais/ethical-genai-microsoft/README.md) | Microsoft / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Fundamentos de Data Science e Inteligência Artificial](courses/data-science-academy/gratuito/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | gratuito | verificado |
+| [Fundamentos de Engenharia de Dados](courses/data-science-academy/gratuito/fundamentos-engenharia-de-dados/README.md) | Data Science Academy | C | gratuito | verificado |
+| [GenAI for Everyone](courses/starweaver/conteudo-gratuito-certificado-pago/50-a-150-reais/genai-for-everyone/README.md) | Starweaver / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [GenAI in Data Analytics](courses/meta/conteudo-gratuito-certificado-pago/50-a-150-reais/genai-in-data-analytics/README.md) | Meta / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Generative AI in Practice](courses/sololearn/gratuito/genai-in-practice/README.md) | SoloLearn | C | gratuito | a-verificar |
+| [Google AI Professional Certificate](courses/google/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md) | Google / Coursera | A | conteudo-gratuito-certificado-pago | a-verificar |
+| [Introduction to Data Management](courses/meta/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-data-management-meta/README.md) | Meta / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Introduction to Generative AI](courses/google/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Introduction to LLMs](courses/sololearn/gratuito/intro-llms/README.md) | SoloLearn | C | gratuito | a-verificar |
 | [Machine Learning Certification Course](courses/programming-hub/gratuito/machine-learning/README.md) | Programming Hub | C | gratuito | a-verificar |
-| [Project Planning with AI](courses/sololearn/conteudo-gratuito-certificado-pago/project-planning-with-ai/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [Prompt Engineering](courses/sololearn/conteudo-gratuito-certificado-pago/prompt-engineering/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Project Planning with AI](courses/sololearn/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | gratuito | a-verificar |
+| [Prompt Engineering](courses/sololearn/gratuito/prompt-engineering/README.md) | SoloLearn | C | gratuito | a-verificar |
 | [RDBMS Certification Course](courses/programming-hub/gratuito/rdbms/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Robotic Process Automation Certification Course](courses/programming-hub/gratuito/robotic-process-automation/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [SQL Certification Course](courses/programming-hub/gratuito/sql/README.md) | Programming Hub | C | gratuito | a-verificar |
@@ -56,19 +56,19 @@ Organização física: `courses/<instituicao>/<custo>/<curso>/` (`gratuito`, `pa
 
 | Curso | Instituição | Natureza | Custo | Status |
 |---|---|---|---|---|
-| [Design de logos: do conceito à apresentação](courses/domestika/pago/design-de-logos/README.md) | Domestika | C | pago | a-verificar |
+| [Design de logos: do conceito à apresentação](courses/domestika/pago/preco-desconhecido/design-de-logos/README.md) | Domestika | C | pago | a-verificar |
 | [Digital Marketing Advanced Certification Course](courses/programming-hub/gratuito/digital-marketing-avancado/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Digital Marketing Certification Course](courses/programming-hub/gratuito/digital-marketing/README.md) | Programming Hub | C | gratuito | a-verificar |
-| [Especialização em Design Gráfico e Comunicação Visual](courses/domestika/pago/especializacao-design-grafico/README.md) | Domestika | B | pago | a-verificar |
+| [Especialização em Design Gráfico e Comunicação Visual](courses/domestika/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | B | pago | a-verificar |
 | [Google Ads Measurement Certification Course](courses/programming-hub/gratuito/google-ads-measurement/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Google Display Ads Certification Course](courses/programming-hub/gratuito/google-display-ads/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Google Shopping Ads Certification Course](courses/programming-hub/gratuito/google-shopping-ads/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Google Video Ads Certification Course](courses/programming-hub/gratuito/google-video-ads/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Growth Hacking Certification Course](courses/programming-hub/gratuito/growth-hacking/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [SEO Certification Course](courses/programming-hub/gratuito/seo/README.md) | Programming Hub | C | gratuito | a-verificar |
-| [SEO with AI](courses/sololearn/conteudo-gratuito-certificado-pago/seo-with-ai/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [SEO with AI](courses/sololearn/gratuito/seo-with-ai/README.md) | SoloLearn | C | gratuito | a-verificar |
 | [Social Media Marketing Certification Course](courses/programming-hub/gratuito/social-media-marketing/README.md) | Programming Hub | C | gratuito | a-verificar |
-| [Social Media Marketing with AI](courses/sololearn/conteudo-gratuito-certificado-pago/social-media-marketing-with-ai/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Social Media Marketing with AI](courses/sololearn/gratuito/social-media-marketing-with-ai/README.md) | SoloLearn | C | gratuito | a-verificar |
 | [UI/Ux Certification Course](courses/programming-hub/gratuito/ui-ux/README.md) | Programming Hub | C | gratuito | a-verificar |
 
 ## outros (cursos)
@@ -91,8 +91,8 @@ Organização física: `courses/<instituicao>/<custo>/<curso>/` (`gratuito`, `pa
 | Curso | Instituição | Natureza | Custo | Status |
 |---|---|---|---|---|
 | [Atendimento ao Público](courses/fundacao-bradesco/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | gratuito | a-verificar |
-| [Foundations of Project Management](courses/google/conteudo-gratuito-certificado-pago/foundations-of-project-management/README.md) | Google / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
-| [How to Manage a Remote Team](courses/gitlab/conteudo-gratuito-certificado-pago/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Foundations of Project Management](courses/google/conteudo-gratuito-certificado-pago/50-a-150-reais/foundations-of-project-management/README.md) | Google / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [How to Manage a Remote Team](courses/gitlab/conteudo-gratuito-certificado-pago/50-a-150-reais/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | conteudo-gratuito-certificado-pago | a-verificar |
 | [Trilha de Conhecimento Administração no Século 21](courses/fundacao-bradesco/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | C | gratuito | a-verificar |
 | [Trilha de Conhecimento Aprimoramento Profissional](courses/fundacao-bradesco/gratuito/aprimoramento-profissional/README.md) | Fundação Bradesco — Escola Virtual | C | gratuito | a-verificar |
 | [Trilha de Conhecimento Transformação Digital e Inovação](courses/fundacao-bradesco/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | C | gratuito | a-verificar |
@@ -136,7 +136,7 @@ Organização física: `courses/<instituicao>/<custo>/<curso>/` (`gratuito`, `pa
 
 | Curso | Instituição | Natureza | Custo | Status |
 |---|---|---|---|---|
-| [Angular](courses/sololearn/conteudo-gratuito-certificado-pago/angular/README.md) | SoloLearn | C | conteudo-gratuito-certificado-pago | a-verificar |
+| [Angular](courses/sololearn/gratuito/angular/README.md) | SoloLearn | C | gratuito | a-verificar |
 | [Bootstrap Framework Certification Course](courses/programming-hub/gratuito/bootstrap/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Build a Website Certification Course](courses/programming-hub/gratuito/building-a-website/README.md) | Programming Hub | C | gratuito | a-verificar |
 | [Bulma CSS Certification Course](courses/programming-hub/gratuito/bulma-css/README.md) | Programming Hub | C | gratuito | a-verificar |

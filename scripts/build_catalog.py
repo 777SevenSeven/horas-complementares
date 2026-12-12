@@ -3,13 +3,14 @@
 """Gera todos os índices do catálogo a partir dos metadata.yml.
 
 Varre:
-  courses/<instituicao>/<custo>/<curso>/metadata.yml   -> cursos
-  events/<evento>/metadata.yml                        -> eventos
+  courses/<instituicao>/gratuito/<curso>/metadata.yml            -> cursos gratuitos
+  courses/<instituicao>/<custo>/<faixa_preco>/<curso>/metadata.yml -> pagos
+  events/<evento>/metadata.yml                                 -> eventos
 
 Gera:
   catalog.json, CATALOG.md
   companies/<instituicao>/README.md
-  collections/{areas,custos,duracao,idiomas,eventos}/
+  collections/{areas,custos,precos,duracao,idiomas,eventos}/
 
 Uso:  python scripts/build_catalog.py
 Requer: PyYAML (pip install pyyaml)
@@ -32,6 +33,8 @@ NATUREZAS = {"A", "B", "C", "D", "E"}
 CUSTOS = {"gratuito", "pago", "conteudo-gratuito-certificado-pago"}
 STATUS = {"a-verificar", "verificado"}
 CUSTO_DIRS = {"gratuito", "pago", "conteudo-gratuito-certificado-pago", "desconhecido"}
+FAIXAS = {"ate-50-reais", "50-a-150-reais", "150-a-400-reais",
+          "400-a-1000-reais", "acima-de-1000-reais", "preco-desconhecido"}
 
 NATUREZA_LABEL = {"A": "A — certificação profissional de mercado",
                   "B": "B — especialização ou formação longa",
@@ -40,6 +43,10 @@ NATUREZA_LABEL = {"A": "A — certificação profissional de mercado",
                   "E": "E — palestra, webinar ou evento"}
 CUSTO_LABEL = {"gratuito": "Gratuito", "pago": "Pago",
                "conteudo-gratuito-certificado-pago": "Conteúdo gratuito, certificado pago"}
+FAIXA_LABEL = {"ate-50-reais": "Até R$ 50", "50-a-150-reais": "R$ 50 a R$ 150",
+               "150-a-400-reais": "R$ 150 a R$ 400", "400-a-1000-reais": "R$ 400 a R$ 1.000",
+               "acima-de-1000-reais": "Acima de R$ 1.000",
+               "preco-desconhecido": "Preço a confirmar"}
 
 
 def load_dir(base, kind, expected_parts, errors, records):
@@ -67,9 +74,21 @@ def load_dir(base, kind, expected_parts, errors, records):
                                    ("custo", CUSTOS), ("status", STATUS)):
                 if rec.get(field) not in allowed:
                     errors.append(f"{rel}: {field} inválido '{rec.get(field)}'")
-            if kind == "curso" and (len(parts) != 5 or parts[2] not in CUSTO_DIRS
-                                    or parts[3] != rec.get("id")):
-                errors.append(f"{rel}: caminho deve ser courses/<instituicao>/<custo>/<id>/metadata.yml")
+            if kind == "curso":
+                if len(parts) == 5:
+                    ok = (parts[2] == "gratuito" and parts[3] == rec.get("id")
+                          and not rec.get("faixa_preco"))
+                elif len(parts) == 6:
+                    ok = (parts[2] in CUSTO_DIRS - {"gratuito"}
+                          and parts[3] in FAIXAS
+                          and parts[4] == rec.get("id")
+                          and rec.get("faixa_preco") == parts[3])
+                else:
+                    ok = False
+                if not ok:
+                    errors.append(f"{rel}: caminho deve ser "
+                                  "courses/<inst>/gratuito/<id>/ ou "
+                                  "courses/<inst>/<custo>/<faixa>/<id>/")
             if kind == "evento" and (len(parts) != 3 or parts[1] != rec.get("id")):
                 errors.append(f"{rel}: caminho deve ser events/<id>/metadata.yml")
             if rec.get("url") is None and rec.get("status") == "verificado":
@@ -81,6 +100,8 @@ def load_dir(base, kind, expected_parts, errors, records):
             rec["caminho"] = "/".join(parts[:-1]) + "/README.md"
             if kind == "curso":
                 rec["instituicao_dir"], rec["custo_dir"] = parts[1], parts[2]
+                if len(parts) == 6:
+                    rec["faixa_preco_dir"] = parts[3]
             records.append(rec)
 
 
@@ -165,8 +186,9 @@ def main():
              f"Índice gerado automaticamente em {generated}. Não edite à mão — "
              "edite os `metadata.yml` em `courses/` e `events/` e rode "
              "`scripts/build_catalog.py`.", "",
-             "Organização física: `courses/<instituicao>/<custo>/<curso>/` "
-             "(`gratuito`, `pago`, `conteudo-gratuito-certificado-pago`) e "
+             "Organização física: `courses/<instituicao>/gratuito/<curso>/` e "
+             "`courses/<instituicao>/<custo>/<faixa_preco>/<curso>/` "
+             "(`pago`, `conteudo-gratuito-certificado-pago`), e "
              "`events/<evento>/`.", ""]
     by_area = {}
     for r in courses:
@@ -208,7 +230,7 @@ def main():
 
     # collections/
     col = os.path.join(ROOT, "collections")
-    for sub in ("areas", "custos", "duracao", "idiomas"):
+    for sub in ("areas", "custos", "precos", "duracao", "idiomas"):
         d = os.path.join(col, sub)
         if os.path.isdir(d):
             import shutil
@@ -226,6 +248,11 @@ def main():
         sel = [r for r in courses if r["custo"] == c]
         wcol("custos", c + ".md", _simple_index(f"Custo: {CUSTO_LABEL[c]}", "", sel,
                                               os.path.join(col, "custos")))
+    for f in sorted({r.get("faixa_preco") for r in courses if r.get("faixa_preco")}):
+        sel = [r for r in courses if r.get("faixa_preco") == f]
+        wcol("precos", f + ".md", _simple_index(f"Faixa de preço: {FAIXA_LABEL.get(f, f)}",
+                                              "Cursos pagos e certificados pagos por faixa de preço.",
+                                              sel, os.path.join(col, "precos")))
     for b in ["ate-5-horas", "5-a-20-horas", "20-a-50-horas", "mais-de-50-horas", "desconhecido"]:
         sel = [r for r in all_items if dur_bucket(r) == b]
         wcol("duracao", b + ".md", _simple_index(f"Duração: {DUR_LABEL[b]}", "", sel,

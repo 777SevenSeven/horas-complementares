@@ -35,6 +35,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -45,9 +46,10 @@
       "concluido_por_mim": true,
       "subcategoria": "ia",
       "tipo": "curso",
-      "caminho": "courses/google/conteudo-gratuito-certificado-pago/ai-fundamentals-google/README.md",
+      "caminho": "courses/google/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md",
       "instituicao_dir": "google",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "analise-estatistica",
@@ -78,7 +80,7 @@
       "area": "web",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -89,9 +91,9 @@
       "concluido_por_mim": true,
       "subcategoria": "angular",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/angular/README.md",
+      "caminho": "courses/sololearn/gratuito/angular/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "aprimoramento-profissional",
@@ -548,6 +550,7 @@
       "natureza": "C",
       "idioma": "pt",
       "custo": "pago",
+      "faixa_preco": "preco-desconhecido",
       "certificado": "certificado-de-conclusao",
       "url": null,
       "status": "a-verificar",
@@ -558,9 +561,10 @@
       "concluido_por_mim": true,
       "subcategoria": "design-grafico",
       "tipo": "curso",
-      "caminho": "courses/domestika/pago/design-de-logos/README.md",
+      "caminho": "courses/domestika/pago/preco-desconhecido/design-de-logos/README.md",
       "instituicao_dir": "domestika",
-      "custo_dir": "pago"
+      "custo_dir": "pago",
+      "faixa_preco_dir": "preco-desconhecido"
     },
     {
       "id": "digital-marketing",
@@ -679,6 +683,7 @@
       "natureza": "B",
       "idioma": "pt",
       "custo": "pago",
+      "faixa_preco": "preco-desconhecido",
       "certificado": "certificado-de-conclusao",
       "url": null,
       "status": "a-verificar",
@@ -690,9 +695,10 @@
       "concluido_por_mim": true,
       "subcategoria": "design-grafico",
       "tipo": "curso",
-      "caminho": "courses/domestika/pago/especializacao-design-grafico/README.md",
+      "caminho": "courses/domestika/pago/preco-desconhecido/especializacao-design-grafico/README.md",
       "instituicao_dir": "domestika",
-      "custo_dir": "pago"
+      "custo_dir": "pago",
+      "faixa_preco_dir": "preco-desconhecido"
     },
     {
       "id": "ethical-genai-microsoft",
@@ -702,6 +708,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -712,9 +719,10 @@
       "concluido_por_mim": true,
       "subcategoria": "etica-em-ia",
       "tipo": "curso",
-      "caminho": "courses/microsoft/conteudo-gratuito-certificado-pago/ethical-genai-microsoft/README.md",
+      "caminho": "courses/microsoft/conteudo-gratuito-certificado-pago/50-a-150-reais/ethical-genai-microsoft/README.md",
       "instituicao_dir": "microsoft",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "ethical-hacker-cisco",
@@ -974,6 +982,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -984,9 +993,10 @@
       "concluido_por_mim": true,
       "subcategoria": "gestao-de-projetos",
       "tipo": "curso",
-      "caminho": "courses/google/conteudo-gratuito-certificado-pago/foundations-of-project-management/README.md",
+      "caminho": "courses/google/conteudo-gratuito-certificado-pago/50-a-150-reais/foundations-of-project-management/README.md",
       "instituicao_dir": "google",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "fundamentos-data-science-e-ia",
@@ -995,10 +1005,10 @@
       "area": "dados-ia",
       "natureza": "C",
       "idioma": "pt",
-      "custo": "pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-conclusao-verificavel",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.datascienceacademy.com.br/course/fundamentos-de-data-science-e-inteligencia-artificial",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/DataScience & AI.pdf"
       ],
@@ -1007,9 +1017,9 @@
       "duracao": "24 horas",
       "subcategoria": "data-science",
       "tipo": "curso",
-      "caminho": "courses/data-science-academy/pago/fundamentos-data-science-e-ia/README.md",
+      "caminho": "courses/data-science-academy/gratuito/fundamentos-data-science-e-ia/README.md",
       "instituicao_dir": "data-science-academy",
-      "custo_dir": "pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "fundamentos-de-programacao",
@@ -1040,10 +1050,10 @@
       "area": "dados-ia",
       "natureza": "C",
       "idioma": "pt",
-      "custo": "pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-conclusao-verificavel",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.datascienceacademy.com.br/course/fundamentos-de-engenharia-de-dados",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/Data Engineering.pdf"
       ],
@@ -1052,9 +1062,9 @@
       "duracao": "24 horas",
       "subcategoria": "data-engineering",
       "tipo": "curso",
-      "caminho": "courses/data-science-academy/pago/fundamentos-engenharia-de-dados/README.md",
+      "caminho": "courses/data-science-academy/gratuito/fundamentos-engenharia-de-dados/README.md",
       "instituicao_dir": "data-science-academy",
-      "custo_dir": "pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "genai-for-everyone",
@@ -1064,6 +1074,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -1074,9 +1085,10 @@
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
       "tipo": "curso",
-      "caminho": "courses/starweaver/conteudo-gratuito-certificado-pago/genai-for-everyone/README.md",
+      "caminho": "courses/starweaver/conteudo-gratuito-certificado-pago/50-a-150-reais/genai-for-everyone/README.md",
       "instituicao_dir": "starweaver",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "genai-in-data-analytics",
@@ -1086,6 +1098,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -1096,9 +1109,10 @@
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa/dados",
       "tipo": "curso",
-      "caminho": "courses/meta/conteudo-gratuito-certificado-pago/genai-in-data-analytics/README.md",
+      "caminho": "courses/meta/conteudo-gratuito-certificado-pago/50-a-150-reais/genai-in-data-analytics/README.md",
       "instituicao_dir": "meta",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "genai-in-practice",
@@ -1107,7 +1121,7 @@
       "area": "dados-ia",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -1118,9 +1132,9 @@
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/genai-in-practice/README.md",
+      "caminho": "courses/sololearn/gratuito/genai-in-practice/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "google-ads-measurement",
@@ -1152,6 +1166,7 @@
       "natureza": "A",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "preco-desconhecido",
       "certificado": "certificado-profissional-coursera",
       "url": null,
       "status": "a-verificar",
@@ -1163,9 +1178,10 @@
       "duracao": "8 cursos",
       "subcategoria": "ia",
       "tipo": "curso",
-      "caminho": "courses/google/conteudo-gratuito-certificado-pago/google-ai-professional-certificate/README.md",
+      "caminho": "courses/google/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md",
       "instituicao_dir": "google",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "preco-desconhecido"
     },
     {
       "id": "google-display-ads",
@@ -1305,6 +1321,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -1315,9 +1332,10 @@
       "concluido_por_mim": true,
       "subcategoria": "lideranca",
       "tipo": "curso",
-      "caminho": "courses/gitlab/conteudo-gratuito-certificado-pago/how-to-manage-a-remote-team/README.md",
+      "caminho": "courses/gitlab/conteudo-gratuito-certificado-pago/50-a-150-reais/how-to-manage-a-remote-team/README.md",
       "instituicao_dir": "gitlab",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "html",
@@ -1417,6 +1435,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -1427,9 +1446,10 @@
       "concluido_por_mim": true,
       "subcategoria": "gestao-de-dados",
       "tipo": "curso",
-      "caminho": "courses/meta/conteudo-gratuito-certificado-pago/intro-data-management-meta/README.md",
+      "caminho": "courses/meta/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-data-management-meta/README.md",
       "instituicao_dir": "meta",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "intro-generative-ai-google",
@@ -1439,6 +1459,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -1449,9 +1470,10 @@
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
       "tipo": "curso",
-      "caminho": "courses/google/conteudo-gratuito-certificado-pago/intro-generative-ai-google/README.md",
+      "caminho": "courses/google/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md",
       "instituicao_dir": "google",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "intro-llms",
@@ -1460,7 +1482,7 @@
       "area": "dados-ia",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -1471,9 +1493,9 @@
       "concluido_por_mim": true,
       "subcategoria": "llms",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/intro-llms/README.md",
+      "caminho": "courses/sololearn/gratuito/intro-llms/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "ipv4-e-networking",
@@ -1922,7 +1944,7 @@
       "area": "dados-ia",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -1933,9 +1955,9 @@
       "concluido_por_mim": true,
       "subcategoria": "ia-aplicada",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/project-planning-with-ai/README.md",
+      "caminho": "courses/sololearn/gratuito/project-planning-with-ai/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "prompt-engineering",
@@ -1944,7 +1966,7 @@
       "area": "dados-ia",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -1955,9 +1977,9 @@
       "concluido_por_mim": true,
       "subcategoria": "prompt-engineering",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/prompt-engineering/README.md",
+      "caminho": "courses/sololearn/gratuito/prompt-engineering/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "python",
@@ -2165,6 +2187,7 @@
       "natureza": "C",
       "idioma": "en",
       "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
       "certificado": "certificado-de-curso-coursera",
       "url": null,
       "status": "a-verificar",
@@ -2175,9 +2198,10 @@
       "concluido_por_mim": true,
       "subcategoria": "seguranca-em-cloud",
       "tipo": "curso",
-      "caminho": "courses/microsoft/conteudo-gratuito-certificado-pago/secure-your-cloud-data/README.md",
+      "caminho": "courses/microsoft/conteudo-gratuito-certificado-pago/50-a-150-reais/secure-your-cloud-data/README.md",
       "instituicao_dir": "microsoft",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "seguranca-da-informacao",
@@ -2255,7 +2279,7 @@
       "area": "marketing-design",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -2266,9 +2290,9 @@
       "concluido_por_mim": true,
       "subcategoria": "seo/ia",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/seo-with-ai/README.md",
+      "caminho": "courses/sololearn/gratuito/seo-with-ai/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "social-media-marketing",
@@ -2299,7 +2323,7 @@
       "area": "marketing-design",
       "natureza": "C",
       "idioma": "en",
-      "custo": "conteudo-gratuito-certificado-pago",
+      "custo": "gratuito",
       "certificado": "certificado-de-curso",
       "url": null,
       "status": "a-verificar",
@@ -2310,9 +2334,9 @@
       "concluido_por_mim": true,
       "subcategoria": "redes-sociais/ia",
       "tipo": "curso",
-      "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/social-media-marketing-with-ai/README.md",
+      "caminho": "courses/sololearn/gratuito/social-media-marketing-with-ai/README.md",
       "instituicao_dir": "sololearn",
-      "custo_dir": "conteudo-gratuito-certificado-pago"
+      "custo_dir": "gratuito"
     },
     {
       "id": "software-engineering",

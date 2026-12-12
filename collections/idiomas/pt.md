@@ -16,12 +16,12 @@
 | [Atendimento ao Público](../../courses/fundacao-bradesco/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | Digital Innovation One (parceria Riachuelo) | D | a-verificar |
 | [Comunicação Assertiva no Trabalho](../../courses/fundacao-estudar/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | D | a-verificar |
-| [Design de logos: do conceito à apresentação](../../courses/domestika/pago/design-de-logos/README.md) | Domestika | C | a-verificar |
-| [Especialização em Design Gráfico e Comunicação Visual](../../courses/domestika/pago/especializacao-design-grafico/README.md) | Domestika | B | a-verificar |
+| [Design de logos: do conceito à apresentação](../../courses/domestika/pago/preco-desconhecido/design-de-logos/README.md) | Domestika | C | a-verificar |
+| [Especialização em Design Gráfico e Comunicação Visual](../../courses/domestika/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | B | a-verificar |
 | [Execução de Alta Performance](../../courses/fundacao-estudar/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | D | a-verificar |
 | [Fundamentos da Sustentabilidade em Tecnologia](../../courses/escola-trabalhador-4-0/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | a-verificar |
-| [Fundamentos de Data Science e Inteligência Artificial](../../courses/data-science-academy/pago/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | a-verificar |
-| [Fundamentos de Engenharia de Dados](../../courses/data-science-academy/pago/fundamentos-engenharia-de-dados/README.md) | Data Science Academy | C | a-verificar |
+| [Fundamentos de Data Science e Inteligência Artificial](../../courses/data-science-academy/gratuito/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | verificado |
+| [Fundamentos de Engenharia de Dados](../../courses/data-science-academy/gratuito/fundamentos-engenharia-de-dados/README.md) | Data Science Academy | C | verificado |
 | [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior) (evento)](../../events/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | a-verificar |
 | [Imersão Front-End](../../courses/alura/gratuito/imersao-frontend-alura/README.md) | Alura | D | a-verificar |
 | [Inteligência Emocional na Prática](../../courses/fundacao-estudar/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | a-verificar |

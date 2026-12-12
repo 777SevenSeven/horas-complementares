@@ -4,7 +4,7 @@ Formações catalogadas nesta área.
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
-| [Angular](../../courses/sololearn/conteudo-gratuito-certificado-pago/angular/README.md) | SoloLearn | C | a-verificar |
+| [Angular](../../courses/sololearn/gratuito/angular/README.md) | SoloLearn | C | a-verificar |
 | [Bootstrap Framework Certification Course](../../courses/programming-hub/gratuito/bootstrap/README.md) | Programming Hub | C | a-verificar |
 | [Build a Website Certification Course](../../courses/programming-hub/gratuito/building-a-website/README.md) | Programming Hub | C | a-verificar |
 | [Bulma CSS Certification Course](../../courses/programming-hub/gratuito/bulma-css/README.md) | Programming Hub | C | a-verificar |
