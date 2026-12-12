@@ -15,27 +15,30 @@ currículo, mudando de área ou buscando uma especialização.
 
 | Métrica | Valor |
 |---|---|
-| Formações catalogadas | 114 |
+| Cursos catalogados | 108 |
+| Eventos (palestras, hackathons, game jams) | 5 |
 | Instituições | 25 |
 | Badges digitais (Credly) | 20 |
-| Gratuitas | 93 |
+| Gratuitos | 87 |
 | Conteúdo grátis, certificado pago | 17 |
-| Pagas | 4 |
+| Pagos | 4 |
 
 ## Navegação rápida
 
-- [`CATALOG.md`](CATALOG.md) — todos os cursos por área
+- [`CATALOG.md`](CATALOG.md) — todos os cursos e eventos
 - [`catalog.json`](catalog.json) — dados completos para filtragem
+- [`courses/`](courses/) — formações por instituição e custo
+- [`events/`](events/) — palestras, hackathons e eventos
 - [`companies/`](companies/) — formações por instituição
 - [`collections/`](collections/) — recortes por área, custo, duração,
-  idioma e trilhas
+  idioma, eventos e trilhas
 - [`badges/`](badges/) — badges digitais (Credly)
 
 ## Áreas de conhecimento
 
-`programacao` (11) · `web` (20) · `dados-ia` (28) · `seguranca-redes` (17)
-· `cloud` (4) · `engenharia-software` (2) · `produto-gestao` (7) ·
-`marketing-design` (14) · `outros` (11)
+`dados-ia` (27) · `web` (20) · `seguranca-redes` (17) ·
+`marketing-design` (14) · `outros` (10) · `programacao` (8) ·
+`produto-gestao` (6) · `cloud` (4) · `engenharia-software` (2)
 
 Detalhes em [`collections/areas/`](collections/areas/).
 
@@ -52,7 +55,7 @@ Lista completa em [`companies/`](companies/).
 
 ## Gratuitos e pagos
 
-- [`collections/custos/gratuito.md`](collections/custos/gratuito.md) — 93
+- [`collections/custos/gratuito.md`](collections/custos/gratuito.md) — 87
 - [`collections/custos/conteudo-gratuito-certificado-pago.md`](collections/custos/conteudo-gratuito-certificado-pago.md) — 17
 - [`collections/custos/pago.md`](collections/custos/pago.md) — 4
 
@@ -64,12 +67,18 @@ courses/<instituicao>/<custo>/<curso>/
     metadata.yml     dados estruturados (fonte da verdade)
     links.md         links oficiais
 
+events/<evento>/                  palestras, hackathons, game jams
+    README.md · metadata.yml · links.md
+
 companies/<instituicao>/README.md   diretório de instituições
 badges/credly/<badge>.yml           badges digitais (Credly)
 collections/                        índices navegáveis gerados
-    areas/    custos/    duracao/    idiomas/    trilhas/
-CATALOG.md        índice geral por área (gerado)
+    areas/    custos/    duracao/    idiomas/    eventos/    trilhas/
+scripts/                            automação e geração de índices
+schemas/                            modelos e validação dos metadados
+CATALOG.md        índice geral (gerado)
 catalog.json      catálogo completo em JSON (gerado)
+CONTRIBUTING.md   como contribuir
 ```
 
 ### Custo (subpasta de `courses/`)
@@ -98,9 +107,9 @@ catalog.json      catálogo completo em JSON (gerado)
 
 ## Como contribuir
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: uma pasta por curso em
-`courses/<instituicao>/<custo>/<curso>/`, sem PDFs, prints ou dados
-pessoais. Índices são gerados — nunca editados à mão.
+Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: uma pasta por formação em
+`courses/` ou `events/`, sem PDFs, prints ou dados pessoais. Índices são
+gerados — nunca editados à mão.
 
 ## Critérios de catalogação
 
@@ -110,7 +119,8 @@ pessoais. Índices são gerados — nunca editados à mão.
   oficial.
 - Sem duração, preço ou link inventados — na dúvida, `desconhecido` ou
   `a-verificar`.
-- Badges digitais ficam separadas dos cursos em `badges/`.
+- Eventos ficam em `events/`; badges digitais em `badges/` — nunca
+  misturados com cursos.
 
 ## Privacidade
 

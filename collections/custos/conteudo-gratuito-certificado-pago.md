@@ -1,8 +1,6 @@
 # Custo: Conteúdo gratuito, certificado pago
 
-
-
-## Conteúdo gratuito, certificado pago
+## Todos
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|

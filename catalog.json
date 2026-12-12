@@ -1,7 +1,9 @@
 {
   "gerado_em": "2026-12-12",
-  "total": 114,
-  "cursos": [
+  "total": 113,
+  "cursos": 108,
+  "eventos": 5,
+  "itens": [
     {
       "id": "administracao-no-seculo-21",
       "titulo": "Trilha de Conhecimento Administração no Século 21",
@@ -20,6 +22,7 @@
       "concluido_por_mim": true,
       "duracao": "62 horas",
       "subcategoria": "administracao",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/administracao-no-seculo-21/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -41,6 +44,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia",
+      "tipo": "curso",
       "caminho": "courses/google/conteudo-gratuito-certificado-pago/ai-fundamentals-google/README.md",
       "instituicao_dir": "google",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -62,6 +66,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "estatistica",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/analise-estatistica/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -83,6 +88,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "angular",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/angular/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -105,6 +111,7 @@
       "concluido_por_mim": true,
       "duracao": "48 horas",
       "subcategoria": "desenvolvimento-profissional",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/aprimoramento-profissional/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -126,6 +133,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/artificial-intelligence/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -148,6 +156,7 @@
       "concluido_por_mim": true,
       "duracao": "10 horas",
       "subcategoria": "atendimento",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/atendimento-ao-publico/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -170,6 +179,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "azure/ia-generativa",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/azure-conceitos-ia-generativa/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -192,6 +202,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "azure/ia-responsavel",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/azure-ia-generativa-responsavel/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -214,6 +225,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "azure/openai",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/azure-openai/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -235,6 +247,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "blockchain",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/blockchain/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -256,6 +269,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "blockchain",
+      "tipo": "curso",
       "caminho": "courses/programming-hero/gratuito/blockchain-e-criptomoedas/README.md",
       "instituicao_dir": "programming-hero",
       "custo_dir": "gratuito"
@@ -278,6 +292,7 @@
       "concluido_por_mim": true,
       "duracao": "40 horas",
       "subcategoria": "bootcamp",
+      "tipo": "curso",
       "caminho": "courses/digital-innovation-one/gratuito/bootcamp-riachuelo-ciberseguranca/README.md",
       "instituicao_dir": "digital-innovation-one",
       "custo_dir": "gratuito"
@@ -299,6 +314,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "framework-css",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/bootstrap/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -320,6 +336,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "sites",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/building-a-website/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -341,6 +358,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "framework-css",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/bulma-css/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -362,6 +380,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "c",
+      "tipo": "curso",
       "caminho": "courses/programming-hero/gratuito/c-programming/README.md",
       "instituicao_dir": "programming-hero",
       "custo_dir": "gratuito"
@@ -383,6 +402,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/chatgpt/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -404,6 +424,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "redes",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/computer-networks/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -426,6 +447,7 @@
       "concluido_por_mim": true,
       "duracao": "7 horas",
       "subcategoria": "comunicacao",
+      "tipo": "curso",
       "caminho": "courses/fundacao-estudar/gratuito/comunicacao-assertiva/README.md",
       "instituicao_dir": "fundacao-estudar",
       "custo_dir": "gratuito"
@@ -447,6 +469,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "criptografia",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/cryptography/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -468,6 +491,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "css",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/css/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -489,6 +513,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "cybersecurity",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/cybersecurity/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -510,6 +535,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "data-science",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/data-science/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -531,6 +557,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "design-grafico",
+      "tipo": "curso",
       "caminho": "courses/domestika/pago/design-de-logos/README.md",
       "instituicao_dir": "domestika",
       "custo_dir": "pago"
@@ -552,6 +579,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "marketing-digital",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/digital-marketing/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -573,6 +601,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "marketing-digital",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/digital-marketing-avancado/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -595,9 +624,8 @@
       "concluido_por_mim": true,
       "duracao": "08–10/08/2024",
       "subcategoria": "hackathon/edtech",
-      "caminho": "courses/goethe-institut/gratuito/edtech-hackathon-2024/README.md",
-      "instituicao_dir": "goethe-institut",
-      "custo_dir": "gratuito"
+      "tipo": "evento",
+      "caminho": "events/edtech-hackathon-2024/README.md"
     },
     {
       "id": "english-for-it-1",
@@ -616,6 +644,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "idiomas/ingles",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/english-for-it-1/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -637,6 +666,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "idiomas/ingles",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/english-for-it-2/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -659,6 +689,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "design-grafico",
+      "tipo": "curso",
       "caminho": "courses/domestika/pago/especializacao-design-grafico/README.md",
       "instituicao_dir": "domestika",
       "custo_dir": "pago"
@@ -680,6 +711,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "etica-em-ia",
+      "tipo": "curso",
       "caminho": "courses/microsoft/conteudo-gratuito-certificado-pago/ethical-genai-microsoft/README.md",
       "instituicao_dir": "microsoft",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -701,6 +733,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ethical-hacking",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/ethical-hacker-cisco/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -722,6 +755,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ethical-hacking",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/ethical-hacking/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -743,6 +777,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ethical-hacking",
+      "tipo": "curso",
       "caminho": "courses/hackerx/gratuito/ethical-hacking-e-cybersecurity/README.md",
       "instituicao_dir": "hackerx",
       "custo_dir": "gratuito"
@@ -765,6 +800,7 @@
       "concluido_por_mim": true,
       "duracao": "2h30",
       "subcategoria": "produtividade",
+      "tipo": "curso",
       "caminho": "courses/fundacao-estudar/gratuito/execucao-de-alta-performance/README.md",
       "instituicao_dir": "fundacao-estudar",
       "custo_dir": "gratuito"
@@ -787,6 +823,7 @@
       "concluido_por_mim": true,
       "duracao": "40 horas",
       "subcategoria": "financas",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/financas/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -809,6 +846,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "fluencia-em-ia",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/fluencia-bing-chat/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -831,6 +869,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "fluencia-em-ia",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/fluencia-copilot/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -853,6 +892,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "fluencia-em-ia",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/fluencia-etica-em-ia/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -875,6 +915,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "fluencia-em-ia",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/fluencia-evolucao-buscas-online/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -897,6 +938,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "fluencia-em-ia",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/fluencia-ia-generativa/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -919,6 +961,7 @@
       "concluido_por_mim": true,
       "duracao": "30 minutos",
       "subcategoria": "fluencia-em-ia",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/fluencia-inteligencia-artificial/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -940,6 +983,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "gestao-de-projetos",
+      "tipo": "curso",
       "caminho": "courses/google/conteudo-gratuito-certificado-pago/foundations-of-project-management/README.md",
       "instituicao_dir": "google",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -962,6 +1006,7 @@
       "concluido_por_mim": true,
       "duracao": "24 horas",
       "subcategoria": "data-science",
+      "tipo": "curso",
       "caminho": "courses/data-science-academy/pago/fundamentos-data-science-e-ia/README.md",
       "instituicao_dir": "data-science-academy",
       "custo_dir": "pago"
@@ -983,6 +1028,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "fundamentos",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/fundamentos-de-programacao/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1005,6 +1051,7 @@
       "concluido_por_mim": true,
       "duracao": "24 horas",
       "subcategoria": "data-engineering",
+      "tipo": "curso",
       "caminho": "courses/data-science-academy/pago/fundamentos-engenharia-de-dados/README.md",
       "instituicao_dir": "data-science-academy",
       "custo_dir": "pago"
@@ -1026,6 +1073,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
+      "tipo": "curso",
       "caminho": "courses/starweaver/conteudo-gratuito-certificado-pago/genai-for-everyone/README.md",
       "instituicao_dir": "starweaver",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1047,6 +1095,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa/dados",
+      "tipo": "curso",
       "caminho": "courses/meta/conteudo-gratuito-certificado-pago/genai-in-data-analytics/README.md",
       "instituicao_dir": "meta",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1068,6 +1117,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/genai-in-practice/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1089,6 +1139,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "google-ads",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/google-ads-measurement/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1111,6 +1162,7 @@
       "concluido_por_mim": true,
       "duracao": "8 cursos",
       "subcategoria": "ia",
+      "tipo": "curso",
       "caminho": "courses/google/conteudo-gratuito-certificado-pago/google-ai-professional-certificate/README.md",
       "instituicao_dir": "google",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1132,6 +1184,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "google-ads",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/google-display-ads/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1153,6 +1206,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "google-ads",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/google-shopping-ads/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1174,6 +1228,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "google-ads",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/google-video-ads/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1195,6 +1250,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "growth",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/growth-hacking/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1216,9 +1272,8 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "hackathon",
-      "caminho": "courses/prefeitura-assai/gratuito/hackasun-2024/README.md",
-      "instituicao_dir": "prefeitura-assai",
-      "custo_dir": "gratuito"
+      "tipo": "evento",
+      "caminho": "events/hackasun-2024/README.md"
     },
     {
       "id": "hacking-avancado",
@@ -1237,6 +1292,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ethical-hacking",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/hacking-avancado/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1258,6 +1314,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "lideranca",
+      "tipo": "curso",
       "caminho": "courses/gitlab/conteudo-gratuito-certificado-pago/how-to-manage-a-remote-team/README.md",
       "instituicao_dir": "gitlab",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1279,6 +1336,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "html",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/html/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1300,6 +1358,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "imersao",
+      "tipo": "curso",
       "caminho": "courses/alura/gratuito/imersao-frontend-alura/README.md",
       "instituicao_dir": "alura",
       "custo_dir": "gratuito"
@@ -1322,6 +1381,7 @@
       "concluido_por_mim": true,
       "duracao": "6 horas",
       "subcategoria": "inteligencia-emocional",
+      "tipo": "curso",
       "caminho": "courses/fundacao-estudar/gratuito/inteligencia-emocional-pratica/README.md",
       "instituicao_dir": "fundacao-estudar",
       "custo_dir": "gratuito"
@@ -1344,6 +1404,7 @@
       "concluido_por_mim": true,
       "duracao": "24 horas",
       "subcategoria": "inteligencia-emocional",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/inteligencia-emocional-trilha/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -1365,6 +1426,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "gestao-de-dados",
+      "tipo": "curso",
       "caminho": "courses/meta/conteudo-gratuito-certificado-pago/intro-data-management-meta/README.md",
       "instituicao_dir": "meta",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1386,6 +1448,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia-generativa",
+      "tipo": "curso",
       "caminho": "courses/google/conteudo-gratuito-certificado-pago/intro-generative-ai-google/README.md",
       "instituicao_dir": "google",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1407,6 +1470,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "llms",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/intro-llms/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1428,6 +1492,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "redes",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/ipv4-e-networking/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1449,6 +1514,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "fundamentos-de-ti",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/it-basics/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1470,6 +1536,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "javascript",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/javascript/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1492,6 +1559,7 @@
       "concluido_por_mim": true,
       "duracao": "aproximadamente 300 horas",
       "subcategoria": "algoritmos",
+      "tipo": "curso",
       "caminho": "courses/freecodecamp/gratuito/javascript-algorithms-e-estruturas-de-dados/README.md",
       "instituicao_dir": "freecodecamp",
       "custo_dir": "gratuito"
@@ -1513,6 +1581,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "javascript",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/javascript-avancado/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1534,6 +1603,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "javascript",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/javascript-essentials-1/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -1555,6 +1625,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "javascript",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/javascript-essentials-2/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -1576,6 +1647,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "javascript",
+      "tipo": "curso",
       "caminho": "courses/mimo/gratuito/javascript-mimo/README.md",
       "instituicao_dir": "mimo",
       "custo_dir": "gratuito"
@@ -1597,6 +1669,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "cybersecurity/carreira",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/junior-cybersecurity-analyst/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -1618,6 +1691,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "html",
+      "tipo": "curso",
       "caminho": "courses/codeliber/gratuito/learn-html-codeliber/README.md",
       "instituicao_dir": "codeliber",
       "custo_dir": "gratuito"
@@ -1639,6 +1713,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "javascript",
+      "tipo": "curso",
       "caminho": "courses/codeliber/gratuito/learn-js-codeliber/README.md",
       "instituicao_dir": "codeliber",
       "custo_dir": "gratuito"
@@ -1660,6 +1735,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "machine-learning",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/machine-learning/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1681,29 +1757,9 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "blockchain/criptomoedas",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/make-your-own-cryptocurrency/README.md",
       "instituicao_dir": "programming-hub",
-      "custo_dir": "gratuito"
-    },
-    {
-      "id": "mapa-dev-guia",
-      "titulo": "MAPA.dev — guia de estudos do zero ao primeiro emprego em programação",
-      "instituicao": "Dev em Dobro",
-      "area": "programacao",
-      "natureza": "D",
-      "idioma": "pt",
-      "custo": "gratuito",
-      "certificado": "material-de-estudo-sem-certificado",
-      "url": null,
-      "status": "a-verificar",
-      "origem": [
-        "Course Certificates/Front-End/palestras e imersões/MAPADEV.pdf"
-      ],
-      "verificado_em": "2026-12-12",
-      "concluido_por_mim": true,
-      "subcategoria": "guia/roadmap",
-      "caminho": "courses/dev-em-dobro/gratuito/mapa-dev-guia/README.md",
-      "instituicao_dir": "dev-em-dobro",
       "custo_dir": "gratuito"
     },
     {
@@ -1724,6 +1780,7 @@
       "concluido_por_mim": true,
       "duracao": "8 horas",
       "subcategoria": "python",
+      "tipo": "curso",
       "caminho": "courses/utfpr/gratuito/minicurso-python-utfpr/README.md",
       "instituicao_dir": "utfpr",
       "custo_dir": "gratuito"
@@ -1745,6 +1802,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "redes/carreira",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/network-technician/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -1766,6 +1824,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "nextjs",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/nextjs/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1787,6 +1846,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "blockchain/nft",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/nfts/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1808,6 +1868,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "osint",
+      "tipo": "curso",
       "caminho": "courses/hackerx/gratuito/osint-gathering-information/README.md",
       "instituicao_dir": "hackerx",
       "custo_dir": "gratuito"
@@ -1830,9 +1891,8 @@
       "concluido_por_mim": true,
       "duracao": "1h30",
       "subcategoria": "palestra",
-      "caminho": "courses/utfpr/gratuito/palestra-secomp-ia/README.md",
-      "instituicao_dir": "utfpr",
-      "custo_dir": "gratuito"
+      "tipo": "evento",
+      "caminho": "events/palestra-secomp-ia/README.md"
     },
     {
       "id": "podcast-vendas-enterprise-econodata",
@@ -1852,9 +1912,8 @@
       "concluido_por_mim": true,
       "duracao": "1 hora",
       "subcategoria": "vendas/podcast",
-      "caminho": "courses/econodata/gratuito/podcast-vendas-enterprise-econodata/README.md",
-      "instituicao_dir": "econodata",
-      "custo_dir": "gratuito"
+      "tipo": "evento",
+      "caminho": "events/podcast-vendas-enterprise-econodata/README.md"
     },
     {
       "id": "project-planning-with-ai",
@@ -1873,6 +1932,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ia-aplicada",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/project-planning-with-ai/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1894,6 +1954,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "prompt-engineering",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/prompt-engineering/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -1915,6 +1976,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "python",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/python/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1936,6 +1998,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "python",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/python-3/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -1957,6 +2020,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "python",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/python-essentials-1/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -1978,6 +2042,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "python",
+      "tipo": "curso",
       "caminho": "courses/cisco-netacad/gratuito/python-essentials-2/README.md",
       "instituicao_dir": "cisco-netacad",
       "custo_dir": "gratuito"
@@ -1999,6 +2064,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "bancos-de-dados",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/rdbms/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2020,6 +2086,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "react",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/react/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2041,6 +2108,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "html/css",
+      "tipo": "curso",
       "caminho": "courses/freecodecamp/gratuito/responsive-web-design/README.md",
       "instituicao_dir": "freecodecamp",
       "custo_dir": "gratuito"
@@ -2062,6 +2130,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "automacao",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/robotic-process-automation/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2083,6 +2152,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "pre-processadores-css",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/sass/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2104,6 +2174,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "seguranca-em-cloud",
+      "tipo": "curso",
       "caminho": "courses/microsoft/conteudo-gratuito-certificado-pago/secure-your-cloud-data/README.md",
       "instituicao_dir": "microsoft",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -2126,6 +2197,7 @@
       "concluido_por_mim": true,
       "duracao": "14 horas",
       "subcategoria": "seguranca-da-informacao",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/seguranca-da-informacao/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -2149,6 +2221,7 @@
       "concluido_por_mim": true,
       "duracao": "10 horas",
       "subcategoria": "imersao/html-css-js",
+      "tipo": "curso",
       "caminho": "courses/dev-em-dobro/gratuito/semana-zero-ao-programador/README.md",
       "instituicao_dir": "dev-em-dobro",
       "custo_dir": "gratuito"
@@ -2170,6 +2243,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "seo",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/seo/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2191,6 +2265,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "seo/ia",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/seo-with-ai/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -2212,6 +2287,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "redes-sociais",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/social-media-marketing/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2233,6 +2309,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "redes-sociais/ia",
+      "tipo": "curso",
       "caminho": "courses/sololearn/conteudo-gratuito-certificado-pago/social-media-marketing-with-ai/README.md",
       "instituicao_dir": "sololearn",
       "custo_dir": "conteudo-gratuito-certificado-pago"
@@ -2254,6 +2331,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "engenharia-de-software",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/software-engineering/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2275,6 +2353,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "qa",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/software-testing/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2296,6 +2375,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "sql",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/sql/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2318,6 +2398,7 @@
       "concluido_por_mim": true,
       "duracao": "4 horas",
       "subcategoria": "comunicacao",
+      "tipo": "curso",
       "caminho": "courses/fundacao-estudar/gratuito/storytelling-de-impacto/README.md",
       "instituicao_dir": "fundacao-estudar",
       "custo_dir": "gratuito"
@@ -2340,6 +2421,7 @@
       "concluido_por_mim": true,
       "duracao": "3 horas",
       "subcategoria": "sustentabilidade",
+      "tipo": "curso",
       "caminho": "courses/escola-trabalhador-4-0/gratuito/sustentabilidade-em-tecnologia/README.md",
       "instituicao_dir": "escola-trabalhador-4-0",
       "custo_dir": "gratuito"
@@ -2362,6 +2444,7 @@
       "concluido_por_mim": true,
       "duracao": "34 horas",
       "subcategoria": "inovacao",
+      "tipo": "curso",
       "caminho": "courses/fundacao-bradesco/gratuito/transformacao-digital-e-inovacao/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "custo_dir": "gratuito"
@@ -2383,6 +2466,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "ui-ux",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/ui-ux/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"
@@ -2405,9 +2489,8 @@
       "concluido_por_mim": true,
       "duracao": "22 horas",
       "subcategoria": "game-jam",
-      "caminho": "courses/utfpr/gratuito/utfgame-jam-2024/README.md",
-      "instituicao_dir": "utfpr",
-      "custo_dir": "gratuito"
+      "tipo": "evento",
+      "caminho": "events/utfgame-jam-2024/README.md"
     },
     {
       "id": "wordpress",
@@ -2426,6 +2509,7 @@
       "verificado_em": "2026-12-12",
       "concluido_por_mim": true,
       "subcategoria": "cms",
+      "tipo": "curso",
       "caminho": "courses/programming-hub/gratuito/wordpress/README.md",
       "instituicao_dir": "programming-hub",
       "custo_dir": "gratuito"

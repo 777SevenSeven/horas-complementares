@@ -1,4 +1,4 @@
-# Digital Innovation One
+# Digital Innovation One (parceria Riachuelo)
 
 Instituição catalogada no Horas Complementares — 1 formação(ões).
 

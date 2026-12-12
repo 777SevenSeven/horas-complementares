@@ -2,8 +2,6 @@
 
 Formações catalogadas nesta área.
 
-## cloud
-
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
 | [1. Conceitos básicos de IA generativa (Azure)](../../courses/escola-trabalhador-4-0/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |

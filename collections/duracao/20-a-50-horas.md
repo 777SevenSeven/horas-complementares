@@ -1,8 +1,6 @@
 # Duração: 20 a 50 horas
 
-
-
-## 20 a 50 horas
+## 20-a-50-horas
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
@@ -13,4 +11,4 @@
 | [Trilha de Conhecimento Finanças](../../courses/fundacao-bradesco/gratuito/financas/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Trilha de Conhecimento Inteligência Emocional](../../courses/fundacao-bradesco/gratuito/inteligencia-emocional-trilha/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Trilha de Conhecimento Transformação Digital e Inovação](../../courses/fundacao-bradesco/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
-| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos](../../courses/utfpr/gratuito/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos (evento)](../../events/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |

@@ -1,8 +1,6 @@
 # Duração: Mais de 50 horas
 
-
-
-## Mais de 50 horas
+## mais-de-50-horas
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|

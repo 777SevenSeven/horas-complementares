@@ -1,8 +1,6 @@
-# Custo: Pagos
+# Custo: Pago
 
-
-
-## Pagos
+## Todos
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|

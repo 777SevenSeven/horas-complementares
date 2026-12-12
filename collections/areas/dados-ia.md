@@ -2,8 +2,6 @@
 
 Formações catalogadas nesta área.
 
-## dados-ia
-
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
 | [2. Inteligência Artificial (fluencIA — módulo 1/6)](../../courses/escola-trabalhador-4-0/gratuito/fluencia-inteligencia-artificial/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
@@ -27,7 +25,7 @@ Formações catalogadas nesta área.
 | [Introduction to Generative AI](../../courses/google/conteudo-gratuito-certificado-pago/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | a-verificar |
 | [Introduction to LLMs](../../courses/sololearn/conteudo-gratuito-certificado-pago/intro-llms/README.md) | SoloLearn | C | a-verificar |
 | [Machine Learning Certification Course](../../courses/programming-hub/gratuito/machine-learning/README.md) | Programming Hub | C | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"](../../courses/utfpr/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
 | [Project Planning with AI](../../courses/sololearn/conteudo-gratuito-certificado-pago/project-planning-with-ai/README.md) | SoloLearn | C | a-verificar |
 | [Prompt Engineering](../../courses/sololearn/conteudo-gratuito-certificado-pago/prompt-engineering/README.md) | SoloLearn | C | a-verificar |
 | [RDBMS Certification Course](../../courses/programming-hub/gratuito/rdbms/README.md) | Programming Hub | C | a-verificar |

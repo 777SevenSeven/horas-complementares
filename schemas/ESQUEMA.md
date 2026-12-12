@@ -1,7 +1,7 @@
 # Esquema do registro
 
-Cada curso é uma pasta em
-`courses/<instituicao>/<custo>/<curso>/` com três arquivos:
+Cursos ficam em `courses/<instituicao>/<custo>/<curso>/` e eventos em
+`events/<evento>/` — ambos com três arquivos:
 
 - `metadata.yml` — dados estruturados (fonte da verdade)
 - `README.md` — apresentação amigável
@@ -71,7 +71,9 @@ Localização correspondente:
 
 - Nunca incluir nome completo, códigos de verificação, QR codes, datas de
   nascimento ou imagens de certificado.
-- O caminho físico é `courses/<instituicao>/<custo>/<id>/` — o slug da
-  instituição é derivado do campo `instituicao` (kebab-case).
+- O caminho físico do curso é `courses/<instituicao>/<custo>/<id>/` — o
+  slug da instituição é derivado do campo `instituicao` (kebab-case).
+  Eventos usam `events/<id>/` (sem subpastas de custo).
+- Eventos são registros com `natureza: E` — mesmos campos, pasta própria.
 - Índices (`CATALOG.md`, `catalog.json`, `companies/`, `collections/`)
   são gerados — não editar manualmente.

@@ -2,8 +2,6 @@
 
 Formações catalogadas nesta área.
 
-## seguranca-redes
-
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
 | [Blockchain and Cryptocurrency](../../courses/programming-hero/gratuito/blockchain-e-criptomoedas/README.md) | Programming Hero | C | a-verificar |

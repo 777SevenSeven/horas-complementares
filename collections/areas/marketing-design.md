@@ -2,8 +2,6 @@
 
 Formações catalogadas nesta área.
 
-## marketing-design
-
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
 | [Design de logos: do conceito à apresentação](../../courses/domestika/pago/design-de-logos/README.md) | Domestika | C | a-verificar |

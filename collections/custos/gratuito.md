@@ -1,8 +1,6 @@
-# Custo: Gratuitos
+# Custo: Gratuito
 
-
-
-## Gratuitos
+## Todos
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
@@ -31,7 +29,6 @@
 | [CSS Certification Course](../../courses/programming-hub/gratuito/css/README.md) | Programming Hub | C | a-verificar |
 | [CyberSecurity Certification Course](../../courses/programming-hub/gratuito/cybersecurity/README.md) | Programming Hub | C | a-verificar |
 | [Data Science Certification Course](../../courses/programming-hub/gratuito/data-science/README.md) | Programming Hub | C | a-verificar |
-| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)](../../courses/goethe-institut/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
 | [Digital Marketing Advanced Certification Course](../../courses/programming-hub/gratuito/digital-marketing-avancado/README.md) | Programming Hub | C | a-verificar |
 | [Digital Marketing Certification Course](../../courses/programming-hub/gratuito/digital-marketing/README.md) | Programming Hub | C | a-verificar |
 | [English for IT 1](../../courses/cisco-netacad/gratuito/english-for-it-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
@@ -48,7 +45,6 @@
 | [Google Shopping Ads Certification Course](../../courses/programming-hub/gratuito/google-shopping-ads/README.md) | Programming Hub | C | a-verificar |
 | [Google Video Ads Certification Course](../../courses/programming-hub/gratuito/google-video-ads/README.md) | Programming Hub | C | a-verificar |
 | [Growth Hacking Certification Course](../../courses/programming-hub/gratuito/growth-hacking/README.md) | Programming Hub | C | a-verificar |
-| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)](../../courses/prefeitura-assai/gratuito/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | a-verificar |
 | [Hacking Advanced Certification Course](../../courses/programming-hub/gratuito/hacking-avancado/README.md) | Programming Hub | C | a-verificar |
 | [HTML Certification Course](../../courses/programming-hub/gratuito/html/README.md) | Programming Hub | C | a-verificar |
 | [Imersão Front-End](../../courses/alura/gratuito/imersao-frontend-alura/README.md) | Alura | D | a-verificar |
@@ -66,13 +62,10 @@
 | [Learn HTML](../../courses/codeliber/gratuito/learn-html-codeliber/README.md) | Codeliber | C | a-verificar |
 | [Machine Learning Certification Course](../../courses/programming-hub/gratuito/machine-learning/README.md) | Programming Hub | C | a-verificar |
 | [Make Your Own Cryptocurrency Certification Course](../../courses/programming-hub/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | a-verificar |
-| [MAPA.dev — guia de estudos do zero ao primeiro emprego em programação](../../courses/dev-em-dobro/gratuito/mapa-dev-guia/README.md) | Dev em Dobro | D | a-verificar |
 | [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/gratuito/minicurso-python-utfpr/README.md) | UTFPR — Campus Cornélio Procópio | D | a-verificar |
 | [Network Technician (career path)](../../courses/cisco-netacad/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | a-verificar |
 | [Next.js Certification Course](../../courses/programming-hub/gratuito/nextjs/README.md) | Programming Hub | C | a-verificar |
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/gratuito/nfts/README.md) | Programming Hub | C | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"](../../courses/utfpr/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
-| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas](../../courses/econodata/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
 | [Python 3 Certification Course](../../courses/programming-hub/gratuito/python-3/README.md) | Programming Hub | C | a-verificar |
 | [Python Certification Course](../../courses/programming-hub/gratuito/python/README.md) | Programming Hub | C | a-verificar |
 | [Python Essentials 1](../../courses/cisco-netacad/gratuito/python-essentials-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
@@ -97,5 +90,4 @@
 | [Trilha de Conhecimento Segurança da Informação](../../courses/fundacao-bradesco/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Trilha de Conhecimento Transformação Digital e Inovação](../../courses/fundacao-bradesco/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [UI/Ux Certification Course](../../courses/programming-hub/gratuito/ui-ux/README.md) | Programming Hub | C | a-verificar |
-| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos](../../courses/utfpr/gratuito/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
 | [WordPress Development Certification Course](../../courses/programming-hub/gratuito/wordpress/README.md) | Programming Hub | C | a-verificar |

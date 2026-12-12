@@ -1,8 +1,6 @@
 # Duração: Até 5 horas
 
-
-
-## Até 5 horas
+## ate-5-horas
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
@@ -16,5 +14,5 @@
 | [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](../../courses/escola-trabalhador-4-0/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
 | [7. Copilot (fluencIA — módulo 6/6)](../../courses/escola-trabalhador-4-0/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
 | [Fundamentos da Sustentabilidade em Tecnologia](../../courses/escola-trabalhador-4-0/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | a-verificar |
-| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas](../../courses/econodata/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
+| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (evento)](../../events/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
 | [Storytelling de Impacto](../../courses/fundacao-estudar/gratuito/storytelling-de-impacto/README.md) | Fundação Estudar | D | a-verificar |

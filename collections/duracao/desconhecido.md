@@ -1,8 +1,6 @@
 # Duração: Duração desconhecida
 
-
-
-## Duração desconhecida
+## desconhecido
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
@@ -22,7 +20,7 @@
 | [CyberSecurity Certification Course](../../courses/programming-hub/gratuito/cybersecurity/README.md) | Programming Hub | C | a-verificar |
 | [Data Science Certification Course](../../courses/programming-hub/gratuito/data-science/README.md) | Programming Hub | C | a-verificar |
 | [Design de logos: do conceito à apresentação](../../courses/domestika/pago/design-de-logos/README.md) | Domestika | C | a-verificar |
-| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)](../../courses/goethe-institut/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
+| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon) (evento)](../../events/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
 | [Digital Marketing Advanced Certification Course](../../courses/programming-hub/gratuito/digital-marketing-avancado/README.md) | Programming Hub | C | a-verificar |
 | [Digital Marketing Certification Course](../../courses/programming-hub/gratuito/digital-marketing/README.md) | Programming Hub | C | a-verificar |
 | [English for IT 1](../../courses/cisco-netacad/gratuito/english-for-it-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
@@ -45,7 +43,7 @@
 | [Google Shopping Ads Certification Course](../../courses/programming-hub/gratuito/google-shopping-ads/README.md) | Programming Hub | C | a-verificar |
 | [Google Video Ads Certification Course](../../courses/programming-hub/gratuito/google-video-ads/README.md) | Programming Hub | C | a-verificar |
 | [Growth Hacking Certification Course](../../courses/programming-hub/gratuito/growth-hacking/README.md) | Programming Hub | C | a-verificar |
-| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)](../../courses/prefeitura-assai/gratuito/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | a-verificar |
+| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior) (evento)](../../events/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | a-verificar |
 | [Hacking Advanced Certification Course](../../courses/programming-hub/gratuito/hacking-avancado/README.md) | Programming Hub | C | a-verificar |
 | [How to Manage a Remote Team](../../courses/gitlab/conteudo-gratuito-certificado-pago/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | a-verificar |
 | [HTML Certification Course](../../courses/programming-hub/gratuito/html/README.md) | Programming Hub | C | a-verificar |
@@ -65,11 +63,10 @@
 | [Learn HTML](../../courses/codeliber/gratuito/learn-html-codeliber/README.md) | Codeliber | C | a-verificar |
 | [Machine Learning Certification Course](../../courses/programming-hub/gratuito/machine-learning/README.md) | Programming Hub | C | a-verificar |
 | [Make Your Own Cryptocurrency Certification Course](../../courses/programming-hub/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | a-verificar |
-| [MAPA.dev — guia de estudos do zero ao primeiro emprego em programação](../../courses/dev-em-dobro/gratuito/mapa-dev-guia/README.md) | Dev em Dobro | D | a-verificar |
 | [Network Technician (career path)](../../courses/cisco-netacad/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | a-verificar |
 | [Next.js Certification Course](../../courses/programming-hub/gratuito/nextjs/README.md) | Programming Hub | C | a-verificar |
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/gratuito/nfts/README.md) | Programming Hub | C | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"](../../courses/utfpr/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
 | [Project Planning with AI](../../courses/sololearn/conteudo-gratuito-certificado-pago/project-planning-with-ai/README.md) | SoloLearn | C | a-verificar |
 | [Prompt Engineering](../../courses/sololearn/conteudo-gratuito-certificado-pago/prompt-engineering/README.md) | SoloLearn | C | a-verificar |
 | [Python 3 Certification Course](../../courses/programming-hub/gratuito/python-3/README.md) | Programming Hub | C | a-verificar |

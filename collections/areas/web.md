@@ -2,8 +2,6 @@
 
 Formações catalogadas nesta área.
 
-## web
-
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
 | [Angular](../../courses/sololearn/conteudo-gratuito-certificado-pago/angular/README.md) | SoloLearn | C | a-verificar |

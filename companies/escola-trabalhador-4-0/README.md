@@ -1,4 +1,4 @@
-# Escola do Trabalhador 4.0
+# Escola do Trabalhador 4.0 (MTE/Microsoft)
 
 Instituição catalogada no Horas Complementares — 10 formação(ões).
 

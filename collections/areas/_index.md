@@ -1,3 +1,3 @@
 # Índice por área
 
-Gerado automaticamente.
+Gerado automaticamente por `scripts/build_catalog.py`.

@@ -4,8 +4,9 @@ Obrigado pelo interesse em manter o catálogo aberto.
 
 ## Regras de contribuição
 
-1. **Uma pasta por curso** em `courses/<instituicao>/<custo>/<curso>/`,
-   contendo `metadata.yml`, `README.md` e `links.md`. Não edite
+1. **Uma pasta por formação**: cursos em
+   `courses/<instituicao>/<custo>/<curso>/` e eventos em `events/<evento>/`,
+   cada uma com `metadata.yml`, `README.md` e `links.md`. Não edite
    `CATALOG.md`, `catalog.json` nem `collections/` — são gerados.
 2. **Nunca envie certificados, PDFs, prints ou imagens.** O repositório leva
    metadados e links oficiais apenas.
@@ -18,6 +19,9 @@ Obrigado pelo interesse em manter o catálogo aberto.
    Documentação e descrições em português.
 6. Duplicatas (mesmo curso em formatos diferentes, mesmo evento em duas
    emissões) viram um único registro.
+7. **Eventos** (palestras, webinars, hackathons, game jams, podcasts) vão
+   para `events/`, nunca para `courses/` — mesmo quando emitidos por uma
+   instituição já catalogada.
 
 ## Escolhendo os diretórios
 
@@ -26,24 +30,26 @@ Obrigado pelo interesse em manter o catálogo aberto.
   crie o slug em kebab-case.
 - `<custo>`: `gratuito`, `pago` ou
   `conteudo-gratuito-certificado-pago`.
-- `<curso>`: slug único do curso em kebab-case — deve ser igual ao campo
-  `id` do `metadata.yml`.
+- `<curso>` / `<evento>`: slug único em kebab-case — deve ser igual ao
+  campo `id` do `metadata.yml`.
 
-## Arquivos da pasta do curso
+## Arquivos da pasta
 
-- `metadata.yml` — fonte da verdade. Campos em [ESQUEMA.md](ESQUEMA.md).
+- `metadata.yml` — fonte da verdade. Campos em
+  [schemas/ESQUEMA.md](schemas/ESQUEMA.md).
 - `README.md` — apresentação amigável (pode ser gerada a partir do
   metadata; edite à mão se quiser texto próprio).
 - `links.md` — links oficiais e de verificação. Nunca inclua códigos de
   verificação pessoais nem QR codes.
 
-## `companies/` e `collections/`
+## `companies/`, `collections/` e `badges/`
 
-São índices gerados a partir dos `metadata.yml`. Para contribuições,
-basta adicionar a pasta do curso — os mantenedores regeneram os índices.
+São índices gerados a partir dos `metadata.yml` (badges via
+`scripts/import_credly.py`). Para contribuições, basta adicionar a pasta
+da formação — os mantenedores regeneram os índices.
 
 ## Fluxo
 
-1. Crie `courses/<instituicao>/<custo>/<curso>/` com os três arquivos.
+1. Crie a pasta da formação com os três arquivos.
 2. Abra um pull request descrevendo a fonte dos metadados.
-3. Um mantenedor revisa e roda `tools/build_catalog.py` antes do merge.
+3. Um mantenedor revisa e roda `scripts/build_catalog.py` antes do merge.

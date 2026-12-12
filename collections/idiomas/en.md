@@ -1,7 +1,5 @@
 # Idioma: en
 
-
-
 ## en
 
 | Formação | Instituição | Natureza | Status |
@@ -21,7 +19,7 @@
 | [CSS Certification Course](../../courses/programming-hub/gratuito/css/README.md) | Programming Hub | C | a-verificar |
 | [CyberSecurity Certification Course](../../courses/programming-hub/gratuito/cybersecurity/README.md) | Programming Hub | C | a-verificar |
 | [Data Science Certification Course](../../courses/programming-hub/gratuito/data-science/README.md) | Programming Hub | C | a-verificar |
-| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)](../../courses/goethe-institut/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
+| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon) (evento)](../../events/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
 | [Digital Marketing Advanced Certification Course](../../courses/programming-hub/gratuito/digital-marketing-avancado/README.md) | Programming Hub | C | a-verificar |
 | [Digital Marketing Certification Course](../../courses/programming-hub/gratuito/digital-marketing/README.md) | Programming Hub | C | a-verificar |
 | [English for IT 1](../../courses/cisco-netacad/gratuito/english-for-it-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |

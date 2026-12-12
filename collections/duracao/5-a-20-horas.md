@@ -1,8 +1,6 @@
 # Duração: 5 a 20 horas
 
-
-
-## 5 a 20 horas
+## 5-a-20-horas
 
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|

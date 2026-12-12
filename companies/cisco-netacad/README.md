@@ -1,4 +1,4 @@
-# Cisco Networking Academy / OpenEDG
+# Cisco Networking Academy
 
 Instituição catalogada no Horas Complementares — 9 formação(ões).
 

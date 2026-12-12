@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Importa badges do perfil público do Credly para badges/.
 
-Uso:  python tools/import_credly.py [usuario_credly]
+Uso:  python scripts/import_credly.py [usuario_credly]
 Padrão: andre-antonio-da-silva-queiroz
 
 Fonte: endpoint público não oficial
