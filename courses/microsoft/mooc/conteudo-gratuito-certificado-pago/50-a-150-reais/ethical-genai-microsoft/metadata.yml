@@ -9,8 +9,8 @@ custo: conteudo-gratuito-certificado-pago
 faixa_preco: 50-a-150-reais
 preparacao_para: desconhecido
 certificado: certificado-de-curso-coursera
-url: null
-status: a-verificar
+url: https://www.coursera.org/learn/ethical-and-regulatory-implications-of-generative-ai
+status: verificado
 origem:
 - Course Certificates/AI/Ethics/EthicInAI.pdf
 verificado_em: 2026-12-12

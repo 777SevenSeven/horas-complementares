@@ -1,5 +1,5 @@
 # Links
 
-- Official: to be verified
+- Official: https://www.netacad.com/career-paths/network-technician
 
 _Verification codes and personal data are not published._

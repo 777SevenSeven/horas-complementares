@@ -15,8 +15,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-trilha",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/trilhas-de-conhecimento",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Administration/Administration_Certificate.pdf"
       ],
@@ -42,8 +42,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/google-ai-fundamentals",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/IA - Google.pdf"
       ],
@@ -68,8 +68,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/Estatistical Analysis Certification.jpeg"
       ],
@@ -93,8 +93,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/angular",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript Framework/Angular/Angular_Certification.jpeg"
       ],
@@ -118,8 +118,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-trilha",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/trilhas-de-conhecimento",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Professional_Enhancement_Certificate.pdf"
       ],
@@ -144,8 +144,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Artificial Intelligence.jpeg"
       ],
@@ -169,8 +169,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/cursos/atendimento-ao-publico",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Clients/Atendimento_Ao_Cliente_Certificado.pdf"
       ],
@@ -195,8 +195,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Cloud/Azure/Certificate 1 - Azure.pdf"
       ],
@@ -221,8 +221,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Cloud/Azure/Certificate 3 - Azure.pdf"
       ],
@@ -247,8 +247,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Cloud/Azure/Certificate 2 - Azure.pdf"
       ],
@@ -273,8 +273,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/BlockChain/BlockChain.jpeg"
       ],
@@ -298,8 +298,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://app.programming-hero.com/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/BlockChain/BlockChain&CryptoCurrency-Certification.jpeg"
       ],
@@ -323,8 +323,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-bootcamp",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.dio.me/bootcamp/riachuelo-ciberseguranca",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/CyberSecurity-DIO.png"
       ],
@@ -349,8 +349,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/certificate.jpeg"
       ],
@@ -374,8 +374,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/Certificate HTML-CSS.jpeg"
       ],
@@ -399,8 +399,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/certificate-Bulma-CSS.jpeg"
       ],
@@ -424,8 +424,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://app.programming-hero.com/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/Back-End/C & C++/C.jpeg"
       ],
@@ -449,8 +449,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/ChatGPT.jpeg"
       ],
@@ -474,8 +474,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/Redes/Computer-Networking.jpeg"
       ],
@@ -499,8 +499,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://lp.napratica.org.br/comunicacao-assertiva-no-trabalho",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Execucao-de-alta-performance/Assertive-Communication-Certification.jpeg"
       ],
@@ -525,8 +525,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Criptography.jpeg"
       ],
@@ -550,8 +550,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/certificateCSS.jpeg"
       ],
@@ -575,8 +575,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/CiberSecurity.jpeg"
       ],
@@ -600,8 +600,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/DataScience Certification.jpeg"
       ],
@@ -626,8 +626,8 @@
       "faixa_preco": "preco-desconhecido",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.domestika.org/pt/courses/1049-design-de-logos-do-conceito-a-apresentacao",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Design/Logo Design/Certificate.pdf"
       ],
@@ -652,8 +652,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Digital Marketing Certification.jpeg"
       ],
@@ -677,8 +677,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Advanced Digital Marketing Certification.jpeg"
       ],
@@ -703,8 +703,8 @@
       "categoria": "competicao",
       "evento_pai": null,
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://edtechhack.org/pt",
+      "status": "verificado",
       "origem": [
         "Competitions/Certificado_EdTechHackathon.pdf"
       ],
@@ -729,8 +729,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/english-for-it1",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Languages/English/English_For_IT_Certification.pdf"
       ],
@@ -754,8 +754,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/english-for-it2",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Languages/English/Advanced_English_For_IT_Certification.pdf"
       ],
@@ -780,8 +780,8 @@
       "faixa_preco": "preco-desconhecido",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.domestika.org/pt/courses/5642-especializacao-em-design-grafico-e-comunicacao-visual",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Design/Design Gráfico/certificate.pdf",
         "Course Certificates/Design/Design Gráfico/Graphic Design - Certificate.png"
@@ -808,8 +808,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/ethical-and-regulatory-implications-of-generative-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Ethics/EthicInAI.pdf"
       ],
@@ -834,8 +834,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificate-of-course-completion",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/ethical-hacker",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacker.pdf"
       ],
@@ -859,8 +859,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacking.jpeg"
       ],
@@ -884,8 +884,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://play.google.com/store/apps/details?id=hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacking & CyberSecurity.jpeg"
       ],
@@ -909,8 +909,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://lp.napratica.org.br/execucao-alta-performance",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Execucao-de-alta-performance/Execucao-de-alta-performance-certificado.jpeg"
       ],
@@ -935,8 +935,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-trilha",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/trilhas-de-conhecimento",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Finances/Finances Certificate.pdf"
       ],
@@ -961,8 +961,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Certificado 4 - fluencIA.pdf"
       ],
@@ -987,8 +987,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Certificado 6 - fluencIA.pdf"
       ],
@@ -1013,8 +1013,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Certificado 5 - fluencIA.pdf"
       ],
@@ -1039,8 +1039,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Certificado 3 - fluencIA.pdf"
       ],
@@ -1065,8 +1065,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Certificado 2 - fluencIA.pdf"
       ],
@@ -1091,8 +1091,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Certificado 1 - fluencIA.pdf"
       ],
@@ -1118,8 +1118,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/project-management-foundations",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Project Management/Coursera 05V16BSDJRW6.pdf"
       ],
@@ -1170,8 +1170,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Programming-in-general/Fundamentals.jpeg"
       ],
@@ -1222,8 +1222,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/genai-for-everyone",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/IAForEveryone.pdf"
       ],
@@ -1249,8 +1249,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/genai-in-data-analytics",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/GenAIDataAnalytics.pdf"
       ],
@@ -1275,8 +1275,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/genai-in-practice",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Generative_AI/Generative_AI_Certification.jpeg"
       ],
@@ -1300,8 +1300,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Ads/Google Ads Measurement Certification.jpeg"
       ],
@@ -1326,8 +1326,8 @@
       "faixa_preco": "preco-desconhecido",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-profissional-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/professional-certificates/google-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/GoogleAI.pdf"
       ],
@@ -1353,8 +1353,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Ads/Google Display Ads Certification.jpeg"
       ],
@@ -1378,8 +1378,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Ads/Google Shopping Ads Certification.jpeg"
       ],
@@ -1403,8 +1403,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Ads/Google Video Ads Certification.jpeg"
       ],
@@ -1428,8 +1428,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Growth Hacking/Growth-Hacking.jpeg"
       ],
@@ -1457,8 +1457,8 @@
         "catalogado": false
       },
       "certificado": "certificado-de-participacao-vencedor",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://valedosol.assai.pr.gov.br/hackasun",
+      "status": "verificado",
       "origem": [
         "Competitions/Certificado_Categoria_02_André.pdf"
       ],
@@ -1482,8 +1482,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Advanced Ethical Hacking Certification.jpeg"
       ],
@@ -1508,8 +1508,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/remote-team-management",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/ManageTeam.pdf"
       ],
@@ -1534,8 +1534,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/HTML.jpeg"
       ],
@@ -1559,8 +1559,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.alura.com.br/imersao-front-end",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/palestras e imersões/Alura - Imersão Front End Certificado.pdf"
       ],
@@ -1584,8 +1584,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://lp.napratica.org.br/inteligencia-emocional",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/InteligenciaEmocional/InteligenciaEmocional.jpeg"
       ],
@@ -1610,8 +1610,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-trilha",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/trilhas-de-conhecimento/inteligencia-emocional",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/InteligenciaEmocional/Emotional_Intelligence_Certificate.pdf"
       ],
@@ -1637,8 +1637,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/introduction-to-data-management",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/DataManagement.pdf"
       ],
@@ -1664,8 +1664,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/introduction-to-generative-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Generative_AI/IntroToGenAIGoogle.pdf"
       ],
@@ -1690,8 +1690,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/llms-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Prompt/LLM_Certification.jpeg"
       ],
@@ -1715,8 +1715,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/Redes/IPv4 & Networking.jpeg"
       ],
@@ -1740,8 +1740,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/TI/IT-Basics.jpeg"
       ],
@@ -1765,8 +1765,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/Javascript/certificate.jpeg"
       ],
@@ -1816,8 +1816,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/Javascript/Javascript-Advanced.jpeg"
       ],
@@ -1841,8 +1841,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/javascript-essentials-1",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript/JavaScript_Certificate.pdf"
       ],
@@ -1866,8 +1866,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/javascript-essentials-2",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript/JavaScript_Certification.pdf"
       ],
@@ -1891,8 +1891,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://mimo.org/courses/learn-javascript",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript/certificado Javascript - MIMO.jpg"
       ],
@@ -1916,8 +1916,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificate-of-completion",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/career-paths/cybersecurity",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Junior CyberSecurity Analyst.pdf"
       ],
@@ -1941,8 +1941,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://codeliber.com/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/certificado HTML.png"
       ],
@@ -1966,8 +1966,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://codeliber.com/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/Javascript/certificate.png"
       ],
@@ -1991,8 +1991,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Machine Learning.jpeg"
       ],
@@ -2016,8 +2016,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/BlockChain/Cryptocurrency.jpeg"
       ],
@@ -2067,8 +2067,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificate-of-completion",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/career-paths/network-technician",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/Redes/Network Technician.pdf"
       ],
@@ -2092,8 +2092,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript Framework/Next.js/Next.js Certification.jpeg"
       ],
@@ -2117,8 +2117,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/BlockChain/NFT.jpeg"
       ],
@@ -2142,8 +2142,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://play.google.com/store/apps/details?id=hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/OSINT/Gathering Information Certificate.png"
       ],
@@ -2198,8 +2198,8 @@
       "categoria": "webinar",
       "evento_pai": null,
       "certificado": "certificado-de-participacao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://prospecte.econodata.com.br/podcast-vendas-enterprise",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Sell/How to win big clients and accelerate your company’s growth.pdf"
       ],
@@ -2224,8 +2224,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/planning-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Prompt/Project_Planning_With_AI_Certification.jpeg"
       ],
@@ -2249,8 +2249,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/ai-prompting",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Prompt/Prompt_Engineering_Certification.jpeg"
       ],
@@ -2274,8 +2274,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Python/Python Main/Python.jpeg"
       ],
@@ -2299,8 +2299,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Python/Python Main/Python 3.jpeg"
       ],
@@ -2324,8 +2324,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/python-essentials-1",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Python/Python Main/Python_Certificate.pdf"
       ],
@@ -2349,8 +2349,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.netacad.com/courses/python-essentials-2",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Python/Python Main/PythonAdvanced_Certificate.pdf"
       ],
@@ -2374,8 +2374,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/RDBMS Certification.jpeg"
       ],
@@ -2399,8 +2399,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript Framework/React/React.js Certification.jpeg"
       ],
@@ -2449,8 +2449,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Robotic Process Automation.jpeg"
       ],
@@ -2474,8 +2474,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/CSS Pre-processor and framework/Sass.jpeg"
       ],
@@ -2500,8 +2500,8 @@
       "faixa_preco": "50-a-150-reais",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.coursera.org/learn/secure-your-cloud-data",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Cloud/Azure/MicrosoftCloudSecure.pdf"
       ],
@@ -2526,8 +2526,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-trilha",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/trilhas-de-conhecimento",
+      "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Certificado_Segurança_da_Informacao_Bradesco.pdf"
       ],
@@ -2579,8 +2579,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/SEO/SEO Certificate Programming Hub.jpeg"
       ],
@@ -2604,8 +2604,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/seo-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Prompt/SEO_With_AI.jpeg"
       ],
@@ -2629,8 +2629,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Marketing/Marketing Digital/Social Media/Social Media Marketing Certification.jpeg"
       ],
@@ -2654,8 +2654,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.sololearn.com/en/learn/courses/sm-ai",
+      "status": "verificado",
       "origem": [
         "Course Certificates/AI/Prompt/Social_Media_Marketing_With_AI.jpeg"
       ],
@@ -2679,8 +2679,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Software/Software-Engineering/Software-Engineering.jpeg"
       ],
@@ -2704,8 +2704,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Software/QA/Software Testing.jpeg"
       ],
@@ -2729,8 +2729,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Data/SQL.jpeg"
       ],
@@ -2754,8 +2754,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://lp.napratica.org.br/storytelling-de-impacto",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/StoryTelling/StoryTelling.jpeg"
       ],
@@ -2780,8 +2780,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://ead.escoladotrabalhador40.com.br/",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Sustentability/Sustentabilidade-Tecnologica.pdf"
       ],
@@ -2806,8 +2806,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-trilha",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://www.ev.org.br/trilhas-de-conhecimento",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Innovation/Innovation_Certificate.pdf"
       ],
@@ -2832,8 +2832,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/UIUX/UI-UX/certificate.jpeg"
       ],
@@ -2887,8 +2887,8 @@
       "custo": "gratuito",
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
-      "url": null,
-      "status": "a-verificar",
+      "url": "https://programminghub.io/courses",
+      "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/CMS/Wordpress/Wordpress.jpeg"
       ],

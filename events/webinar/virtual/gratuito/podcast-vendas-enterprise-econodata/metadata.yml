@@ -9,8 +9,8 @@ modalidade: virtual
 categoria: webinar
 evento_pai: null
 certificado: "certificado-de-participacao"
-url: null
-status: a-verificar
+url: https://prospecte.econodata.com.br/podcast-vendas-enterprise
+status: verificado
 origem:
   - "Course Certificates/Marketing/Sell/How to win big clients and accelerate your company’s growth.pdf"
 verificado_em: 2026-12-12

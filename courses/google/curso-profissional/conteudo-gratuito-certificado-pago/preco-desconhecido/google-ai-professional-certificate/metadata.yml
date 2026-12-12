@@ -9,8 +9,8 @@ custo: conteudo-gratuito-certificado-pago
 faixa_preco: preco-desconhecido
 preparacao_para: desconhecido
 certificado: certificado-profissional-coursera
-url: null
-status: a-verificar
+url: https://www.coursera.org/professional-certificates/google-ai
+status: verificado
 origem:
 - Course Certificates/AI/GoogleAI.pdf
 verificado_em: 2026-12-12

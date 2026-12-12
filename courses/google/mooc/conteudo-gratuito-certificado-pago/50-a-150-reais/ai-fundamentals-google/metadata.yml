@@ -9,8 +9,8 @@ custo: conteudo-gratuito-certificado-pago
 faixa_preco: 50-a-150-reais
 preparacao_para: desconhecido
 certificado: certificado-de-curso-coursera
-url: null
-status: a-verificar
+url: https://www.coursera.org/learn/google-ai-fundamentals
+status: verificado
 origem:
 - Course Certificates/AI/IA - Google.pdf
 verificado_em: 2026-12-12

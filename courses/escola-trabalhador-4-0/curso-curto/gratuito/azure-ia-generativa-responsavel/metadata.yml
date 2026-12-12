@@ -8,8 +8,8 @@ idioma: pt
 custo: gratuito
 preparacao_para: desconhecido
 certificado: "certificado-de-conclusao"
-url: null
-status: a-verificar
+url: https://ead.escoladotrabalhador40.com.br/
+status: verificado
 origem:
   - "Course Certificates/Cloud/Azure/Certificate 3 - Azure.pdf"
 verificado_em: 2026-12-12

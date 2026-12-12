@@ -9,8 +9,8 @@ modalidade: presencial
 categoria: competicao
 evento_pai: null
 certificado: "certificado-de-participacao"
-url: null
-status: a-verificar
+url: https://edtechhack.org/pt
+status: verificado
 origem:
   - "Competitions/Certificado_EdTechHackathon.pdf"
 verificado_em: 2026-12-12

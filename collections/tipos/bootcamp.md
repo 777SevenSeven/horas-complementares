@@ -6,4 +6,4 @@ Courses grouped by format.
 
 | Program | Institution | Nature | Status |
 |---|---|---|---|
-| [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | Digital Innovation One (parceria Riachuelo) | D | a-verificar |
+| [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | Digital Innovation One (parceria Riachuelo) | D | verificado |

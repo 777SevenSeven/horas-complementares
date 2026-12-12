@@ -11,8 +11,8 @@ evento_pai:
   titulo: "EXPOASA 2024 (Assaí/PR)"
   catalogado: false
 certificado: "certificado-de-participacao-vencedor"
-url: null
-status: a-verificar
+url: https://valedosol.assai.pr.gov.br/hackasun
+status: verificado
 origem:
   - "Competitions/Certificado_Categoria_02_André.pdf"
 verificado_em: 2026-12-12

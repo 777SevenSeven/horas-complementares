@@ -1,5 +1,5 @@
 # Links
 
-- Official: to be verified
+- Official: https://mimo.org/courses/learn-javascript
 
 _Verification codes and personal data are not published._

@@ -8,8 +8,8 @@ idioma: en
 custo: gratuito
 preparacao_para: desconhecido
 certificado: "certificate-of-course-completion"
-url: null
-status: a-verificar
+url: https://www.netacad.com/courses/ethical-hacker
+status: verificado
 origem:
   - "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacker.pdf"
 verificado_em: 2026-12-12
