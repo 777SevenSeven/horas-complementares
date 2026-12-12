@@ -50,8 +50,8 @@ Cada registro deste catálogo nasce de uma experiência real de
 aprendizagem. Estes perfis públicos permitem verificar a trajetória de
 forma independente:
 
-- **LinkedIn** — perfil profissional e histórico de formação (link a
-  ser adicionado).
+- **[LinkedIn](https://www.linkedin.com/in/andre-queirozz/)** —
+  perfil profissional e histórico de formação.
 - **[Credly](https://www.credly.com/users/andre-antonio-da-silva-queiroz)** —
   20 badges digitais verificáveis.
 - **[Coursera](https://www.coursera.org/)** — histórico de cursos e

@@ -49,8 +49,8 @@ and suggest corrections to existing information.
 Every record in this catalog comes from a real learning experience.
 These public profiles let you verify the journey independently:
 
-- **LinkedIn** — professional profile and learning history (link to
-  be added).
+- **[LinkedIn](https://www.linkedin.com/in/andre-queirozz/)** —
+  professional profile and learning history.
 - **[Credly](https://www.credly.com/users/andre-antonio-da-silva-queiroz)** —
   20 verifiable digital badges.
 - **[Coursera](https://www.coursera.org/)** — course history and
