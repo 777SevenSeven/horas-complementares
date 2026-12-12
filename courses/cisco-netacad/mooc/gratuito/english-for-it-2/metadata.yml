@@ -9,6 +9,7 @@ custo: gratuito
 preparacao_para: desconhecido
 certificado: "statement-of-achievement (credencial de estudante)"
 url: https://www.netacad.com/courses/english-for-it2
+url_credencial: https://www.credly.com/badges/710abda1-bf40-4106-8d8d-8ca57be4eb94
 status: verificado
 origem:
   - "Course Certificates/Personal-Improvement/Languages/English/Advanced_English_For_IT_Certification.pdf"

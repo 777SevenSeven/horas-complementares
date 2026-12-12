@@ -9,6 +9,7 @@ custo: gratuito
 preparacao_para: desconhecido
 certificado: "certificacao-de-desenvolvedor"
 url: "https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8"
+url_credencial: https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8
 status: verificado
 origem:
   - "Course Certificates/Front-End/Javascript/certificate (2).png"

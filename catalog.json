@@ -43,6 +43,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
       "url": "https://www.coursera.org/learn/google-ai-fundamentals",
+      "url_credencial": "https://www.credly.com/badges/5f96be0c-7ff3-4ca5-96fe-2b084900085f",
       "status": "verificado",
       "origem": [
         "Course Certificates/AI/IA - Google.pdf"
@@ -730,6 +731,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
       "url": "https://www.netacad.com/courses/english-for-it1",
+      "url_credencial": "https://www.credly.com/badges/74f4f600-855b-4e0d-baba-c90b42169fb0",
       "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Languages/English/English_For_IT_Certification.pdf"
@@ -755,6 +757,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
       "url": "https://www.netacad.com/courses/english-for-it2",
+      "url_credencial": "https://www.credly.com/badges/710abda1-bf40-4106-8d8d-8ca57be4eb94",
       "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Languages/English/Advanced_English_For_IT_Certification.pdf"
@@ -835,6 +838,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificate-of-course-completion",
       "url": "https://www.netacad.com/courses/ethical-hacker",
+      "url_credencial": "https://www.credly.com/badges/4f4e92b6-f5d3-42c2-a3ae-3893b4441cfb",
       "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacker.pdf"
@@ -1792,6 +1796,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificacao-de-desenvolvedor",
       "url": "https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8",
+      "url_credencial": "https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8",
       "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/Javascript/certificate (2).png"
@@ -1843,6 +1848,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
       "url": "https://www.netacad.com/courses/javascript-essentials-1",
+      "url_credencial": "https://www.credly.com/badges/c2762b28-deec-40b1-a9d2-b4bf36c3b67f",
       "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript/JavaScript_Certificate.pdf"
@@ -1868,6 +1874,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
       "url": "https://www.netacad.com/courses/javascript-essentials-2",
+      "url_credencial": "https://www.credly.com/badges/f35b8292-01ba-4bae-890f-126b8cd0c494",
       "status": "verificado",
       "origem": [
         "Course Certificates/Web Development/Javascript/JavaScript_Certification.pdf"
@@ -1918,6 +1925,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificate-of-completion",
       "url": "https://www.netacad.com/career-paths/cybersecurity",
+      "url_credencial": "https://www.credly.com/badges/f9927d0f-9574-4548-9ed2-bf7f2388dbf1",
       "status": "verificado",
       "origem": [
         "Course Certificates/IT/CyberSecurity/Ethical Hacking/Junior CyberSecurity Analyst.pdf"
@@ -2069,6 +2077,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificate-of-completion",
       "url": "https://www.netacad.com/career-paths/network-technician",
+      "url_credencial": "https://www.credly.com/badges/60f9d471-00ac-4483-830b-9f43cb85cc83",
       "status": "verificado",
       "origem": [
         "Course Certificates/IT/Redes/Network Technician.pdf"
@@ -2326,6 +2335,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
       "url": "https://www.netacad.com/courses/python-essentials-1",
+      "url_credencial": "https://www.credly.com/badges/dce613b5-fb91-4481-8f2c-e96a7663fca8",
       "status": "verificado",
       "origem": [
         "Course Certificates/Python/Python Main/Python_Certificate.pdf"
@@ -2351,6 +2361,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "statement-of-achievement (credencial de estudante)",
       "url": "https://www.netacad.com/courses/python-essentials-2",
+      "url_credencial": "https://www.credly.com/badges/d391a109-84f0-4085-b197-9c566771624c",
       "status": "verificado",
       "origem": [
         "Course Certificates/Python/Python Main/PythonAdvanced_Certificate.pdf"
@@ -2426,6 +2437,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificacao-de-desenvolvedor",
       "url": "https://freecodecamp.org/certification/777SevenSeven/responsive-web-design",
+      "url_credencial": "https://freecodecamp.org/certification/777SevenSeven/responsive-web-design",
       "status": "verificado",
       "origem": [
         "Course Certificates/Front-End/HTML-CSS/Captura de tela 2024-01-03 225810.png"

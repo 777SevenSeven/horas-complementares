@@ -9,6 +9,7 @@ custo: gratuito
 preparacao_para: desconhecido
 certificado: "certificate-of-completion"
 url: https://www.netacad.com/career-paths/cybersecurity
+url_credencial: https://www.credly.com/badges/f9927d0f-9574-4548-9ed2-bf7f2388dbf1
 status: verificado
 origem:
   - "Course Certificates/IT/CyberSecurity/Ethical Hacking/Junior CyberSecurity Analyst.pdf"

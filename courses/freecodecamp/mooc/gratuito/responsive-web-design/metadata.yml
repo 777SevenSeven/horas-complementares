@@ -9,6 +9,7 @@ custo: gratuito
 preparacao_para: desconhecido
 certificado: "certificacao-de-desenvolvedor"
 url: "https://freecodecamp.org/certification/777SevenSeven/responsive-web-design"
+url_credencial: https://freecodecamp.org/certification/777SevenSeven/responsive-web-design
 status: verificado
 origem:
   - "Course Certificates/Front-End/HTML-CSS/Captura de tela 2024-01-03 225810.png"
