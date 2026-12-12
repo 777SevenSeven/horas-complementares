@@ -8,8 +8,9 @@
 - **Language:** en
 - **Certificate:** statement-of-achievement (credencial de estudante)
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.netacad.com/courses/english-for-it2
+- **Credential:** https://www.credly.com/badges/710abda1-bf40-4106-8d8d-8ca57be4eb94
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

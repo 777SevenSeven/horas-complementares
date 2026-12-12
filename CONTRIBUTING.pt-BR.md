@@ -26,10 +26,11 @@ Pull requests que **corrijam ou melhorem registros existentes**:
 
 ## Ao corrigir um registro
 
-1. Edite apenas o `metadata.yml`, `README.md` e/ou `links.md` da pasta
-   da formação.
-2. Não edite `CATALOG.md`, `catalog.json`, `companies/` nem
-   `collections/` — são gerados.
+1. Edite o `metadata.yml` da pasta da formação.
+2. Edite apenas o `metadata.yml` — o `README.md` e o `links.md` do
+   registro são gerados por `scripts/gen_readmes.py`, e `CATALOG.md`,
+   `catalog.json`, `companies/` e `collections/` por
+   `scripts/build_catalog.py`. Não edite arquivos gerados.
 3. Não invente dados. Duração, preço, nível e pré-requisitos só entram
    se constarem no documento ou na página oficial da instituição. Na
    dúvida, omita o campo ou use `desconhecido`.

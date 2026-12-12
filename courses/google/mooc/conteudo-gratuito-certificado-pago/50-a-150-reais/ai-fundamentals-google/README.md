@@ -4,13 +4,13 @@
 - **Area:** `dados-ia` · `ia`
 - **Nature:** C — technical course or MOOC
 - **Type:** MOOC
-- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`)
-- **Price range:** `50-a-150-reais` (R$ 50 to R$ 150)
+- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`) · R$ 50 to R$ 150
 - **Language:** en
 - **Certificate:** certificado-de-curso-coursera
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.coursera.org/learn/google-ai-fundamentals
+- **Credential:** https://www.credly.com/badges/5f96be0c-7ff3-4ca5-96fe-2b084900085f
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

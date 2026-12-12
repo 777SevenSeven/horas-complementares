@@ -8,8 +8,9 @@
 - **Language:** en
 - **Certificate:** statement-of-achievement (credencial de estudante)
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.netacad.com/courses/python-essentials-1
+- **Credential:** https://www.credly.com/badges/dce613b5-fb91-4481-8f2c-e96a7663fca8
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

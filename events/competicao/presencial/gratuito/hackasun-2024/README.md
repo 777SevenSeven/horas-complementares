@@ -3,14 +3,15 @@
 - **Institution:** Prefeitura Municipal de Assaí/PR
 - **Area:** `programacao` · `hackathon`
 - **Nature:** E — lecture, webinar or event
-- **Modality:** in person
+- **Modality:** In person
 - **Category:** Competition
+- **Parent event:** EXPOASA 2024 (Assaí/PR) (not cataloged)
 - **Cost:** Free (`gratuito`)
 - **Language:** pt
 - **Certificate:** certificado-de-participacao-vencedor
-- **Parent event:** EXPOASA 2024 (Assaí/PR) (not cataloged)
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Preparation for:** to be confirmed
+- **Status:** `verified`
+- **Official link:** https://valedosol.assai.pr.gov.br/hackasun
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

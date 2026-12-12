@@ -15,6 +15,7 @@
 | [7. Copilot (fluencIA — módulo 6/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
 | [Atendimento ao Público](../../courses/fundacao-bradesco/mooc/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | verificado |
 | [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | Digital Innovation One (parceria Riachuelo) | D | verificado |
+| [CC50 — CS50's Introduction to Computer Science (Harvard)](../../courses/fundacao-estudar/mooc/gratuito/cc50-harvard-cs50/README.md) | Fundação Estudar | C | verificado |
 | [Comunicação Assertiva no Trabalho](../../courses/fundacao-estudar/curso-curto/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | D | verificado |
 | [Design de logos: do conceito à apresentação](../../courses/domestika/mooc/pago/preco-desconhecido/design-de-logos/README.md) | Domestika | C | verificado |
 | [Especialização em Design Gráfico e Comunicação Visual](../../courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | B | verificado |

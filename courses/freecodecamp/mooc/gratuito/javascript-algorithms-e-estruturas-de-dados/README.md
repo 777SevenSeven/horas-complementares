@@ -11,6 +11,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8
+- **Credential:** https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

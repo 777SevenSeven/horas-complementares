@@ -4,13 +4,12 @@
 - **Area:** `produto-gestao` · `lideranca`
 - **Nature:** C — technical course or MOOC
 - **Type:** MOOC
-- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`)
-- **Price range:** `50-a-150-reais` (R$ 50 to R$ 150)
+- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`) · R$ 50 to R$ 150
 - **Language:** en
 - **Certificate:** certificado-de-curso-coursera
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.coursera.org/learn/remote-team-management
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

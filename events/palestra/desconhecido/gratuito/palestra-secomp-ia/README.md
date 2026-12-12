@@ -3,13 +3,14 @@
 - **Institution:** UTFPR — Campus Cornélio Procópio
 - **Area:** `dados-ia` · `palestra`
 - **Nature:** E — lecture, webinar or event
-- **Modality:** unknown
+- **Modality:** Modality unknown
 - **Category:** Lecture
+- **Parent event:** SECOMP 2024 — Semana da Computação UTFPR (not cataloged)
 - **Cost:** Free (`gratuito`)
 - **Duration:** 1h30
 - **Language:** pt
 - **Certificate:** certificado-de-participacao
-- **Parent event:** SECOMP 2024 — Semana da Computação UTFPR (not cataloged)
+- **Preparation for:** to be confirmed
 - **Status:** `to verify`
 - **Official link:** to be verified
 - **Completed by me:** yes

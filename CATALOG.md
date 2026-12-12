@@ -102,6 +102,7 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 | Course | Institution | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
 | [C Programming](courses/programming-hero/mooc/gratuito/c-programming/README.md) | Programming Hero | C | MOOC | gratuito | verificado |
+| [CC50 — CS50's Introduction to Computer Science (Harvard)](courses/fundacao-estudar/mooc/gratuito/cc50-harvard-cs50/README.md) | Fundação Estudar | C | MOOC | gratuito | verificado |
 | [Fundamentals Certification Course](courses/programming-hub/mooc/gratuito/fundamentos-de-programacao/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [JavaScript Algorithms and Data Structures (Beta)](courses/freecodecamp/mooc/gratuito/javascript-algorithms-e-estruturas-de-dados/README.md) | freeCodeCamp | C | MOOC | gratuito | verificado |
 | [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | UTFPR — Campus Cornélio Procópio | D | Intensive | gratuito | a-verificar |
@@ -125,6 +126,7 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 | [Ethical Hacking Certification Course](courses/programming-hub/mooc/gratuito/ethical-hacking/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [Gathering Information (OSINT)](courses/hackerx/mooc/gratuito/osint-gathering-information/README.md) | HackerX | C | MOOC | gratuito | verificado |
 | [Hacking Advanced Certification Course](courses/programming-hub/mooc/gratuito/hacking-avancado/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
+| [Introduction to Cybersecurity](courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy / OpenEDG | C | MOOC | gratuito | verificado |
 | [IPv4 & Networking Certification Course](courses/programming-hub/mooc/gratuito/ipv4-e-networking/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [Junior Cybersecurity Analyst (career path)](courses/cisco-netacad/trilha/gratuito/junior-cybersecurity-analyst/README.md) | Cisco Networking Academy / OpenEDG | B | Learning path | gratuito | verificado |
 | [Make Your Own Cryptocurrency Certification Course](courses/programming-hub/mooc/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | MOOC | gratuito | verificado |

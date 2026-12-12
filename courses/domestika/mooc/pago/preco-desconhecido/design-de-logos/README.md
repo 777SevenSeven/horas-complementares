@@ -4,13 +4,12 @@
 - **Area:** `marketing-design` · `design-grafico`
 - **Nature:** C — technical course or MOOC
 - **Type:** MOOC
-- **Cost:** Paid (`pago`)
-- **Price range:** `preco-desconhecido` (to be confirmed)
+- **Cost:** Paid (`pago`) · Price to be confirmed
 - **Language:** pt
 - **Certificate:** certificado-de-conclusao
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.domestika.org/pt/courses/1049-design-de-logos-do-conceito-a-apresentacao
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

@@ -26,6 +26,7 @@ Courses by certification or program goal.
 | [Build a Website Certification Course](../../courses/programming-hub/mooc/gratuito/building-a-website/README.md) | Programming Hub | C | verificado |
 | [Bulma CSS Certification Course](../../courses/programming-hub/mooc/gratuito/bulma-css/README.md) | Programming Hub | C | verificado |
 | [C Programming](../../courses/programming-hero/mooc/gratuito/c-programming/README.md) | Programming Hero | C | verificado |
+| [CC50 — CS50's Introduction to Computer Science (Harvard)](../../courses/fundacao-estudar/mooc/gratuito/cc50-harvard-cs50/README.md) | Fundação Estudar | C | verificado |
 | [ChatGPT Certification Course](../../courses/programming-hub/mooc/gratuito/chatgpt/README.md) | Programming Hub | C | verificado |
 | [Computer Networks Certification Course](../../courses/programming-hub/mooc/gratuito/computer-networks/README.md) | Programming Hub | C | verificado |
 | [Comunicação Assertiva no Trabalho](../../courses/fundacao-estudar/curso-curto/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | D | verificado |
@@ -64,6 +65,7 @@ Courses by certification or program goal.
 | [HTML Certification Course](../../courses/programming-hub/mooc/gratuito/html/README.md) | Programming Hub | C | verificado |
 | [Imersão Front-End](../../courses/alura/intensiva/gratuito/imersao-frontend-alura/README.md) | Alura | D | verificado |
 | [Inteligência Emocional na Prática](../../courses/fundacao-estudar/curso-curto/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | verificado |
+| [Introduction to Cybersecurity](../../courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Introduction to Data Management](../../courses/meta/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-data-management-meta/README.md) | Meta / Coursera | C | verificado |
 | [Introduction to Generative AI](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | verificado |
 | [Introduction to LLMs](../../courses/sololearn/mooc/gratuito/intro-llms/README.md) | SoloLearn | C | verificado |

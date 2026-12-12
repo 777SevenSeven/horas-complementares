@@ -3,13 +3,14 @@
 - **Institution:** UTFPR — Campus Cornélio Procópio
 - **Area:** `programacao` · `game-jam`
 - **Nature:** E — lecture, webinar or event
-- **Modality:** in person
+- **Modality:** In person
 - **Category:** Competition
+- **Parent event:** Semana da Computação UTFPR (SECOMP) (not cataloged)
 - **Cost:** Free (`gratuito`)
 - **Duration:** 22 horas
 - **Language:** pt
 - **Certificate:** certificado-de-participacao-vencedor
-- **Parent event:** Semana da Computação UTFPR (SECOMP) (not cataloged)
+- **Preparation for:** to be confirmed
 - **Status:** `to verify`
 - **Official link:** to be verified
 - **Completed by me:** yes

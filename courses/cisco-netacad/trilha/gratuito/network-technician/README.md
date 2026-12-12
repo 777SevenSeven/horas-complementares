@@ -8,8 +8,9 @@
 - **Language:** en
 - **Certificate:** certificate-of-completion
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.netacad.com/career-paths/network-technician
+- **Credential:** https://www.credly.com/badges/60f9d471-00ac-4483-830b-9f43cb85cc83
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

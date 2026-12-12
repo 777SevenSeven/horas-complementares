@@ -4,7 +4,7 @@
 *Personal learning portfolio & open educational catalog.*
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
-[![Cursos](https://img.shields.io/badge/cursos-108-informational)](CATALOG.md)
+[![Cursos](https://img.shields.io/badge/cursos-110-informational)](CATALOG.md)
 [![Eventos](https://img.shields.io/badge/eventos-5-informational)](events/)
 [![Instituições](https://img.shields.io/badge/instituições-25-informational)](companies/)
 [![Badges](https://img.shields.io/badge/badges_Credly-20-informational)](badges/)
@@ -73,11 +73,11 @@ comprova que a formação existe, não que ela foi concluída.
 
 | Métrica | Valor |
 |---|---|
-| Cursos catalogados | 108 |
+| Cursos catalogados | 110 |
 | Eventos (palestras, hackathons, game jams) | 5 |
 | Instituições | 25 |
 | Badges digitais (Credly) | 20 |
-| Gratuitos | 96 |
+| Gratuitos | 98 |
 | Conteúdo grátis, certificado pago | 10 |
 | Pagos | 2 |
 
@@ -87,10 +87,10 @@ comprova que a formação existe, não que ela foi concluída.
 |---|---:|---|
 | Dados e IA | 27 | [explorar](collections/areas/dados-ia.md) |
 | Web | 20 | [explorar](collections/areas/web.md) |
-| Segurança e redes | 17 | [explorar](collections/areas/seguranca-redes.md) |
+| Segurança e redes | 18 | [explorar](collections/areas/seguranca-redes.md) |
 | Marketing e design | 14 | [explorar](collections/areas/marketing-design.md) |
 | Outros | 10 | [explorar](collections/areas/outros.md) |
-| Programação | 8 | [explorar](collections/areas/programacao.md) |
+| Programação | 9 | [explorar](collections/areas/programacao.md) |
 | Produto e gestão | 6 | [explorar](collections/areas/produto-gestao.md) |
 | Cloud | 4 | [explorar](collections/areas/cloud.md) |
 | Engenharia de software | 2 | [explorar](collections/areas/engenharia-software.md) |

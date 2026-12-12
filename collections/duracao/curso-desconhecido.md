@@ -45,6 +45,7 @@
 | [How to Manage a Remote Team](../../courses/gitlab/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | verificado |
 | [HTML Certification Course](../../courses/programming-hub/mooc/gratuito/html/README.md) | Programming Hub | C | verificado |
 | [Imersão Front-End](../../courses/alura/intensiva/gratuito/imersao-frontend-alura/README.md) | Alura | D | verificado |
+| [Introduction to Cybersecurity](../../courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Introduction to Data Management](../../courses/meta/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-data-management-meta/README.md) | Meta / Coursera | C | verificado |
 | [Introduction to Generative AI](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | verificado |
 | [Introduction to LLMs](../../courses/sololearn/mooc/gratuito/intro-llms/README.md) | SoloLearn | C | verificado |

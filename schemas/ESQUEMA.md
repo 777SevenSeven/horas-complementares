@@ -93,4 +93,7 @@ Localização correspondente:
   `custo` e `faixa_preco` devem coincidir com as subpastas.
 - Eventos são registros com `natureza: E` — mesmos campos, pasta própria.
 - Índices (`CATALOG.md`, `catalog.json`, `companies/`, `collections/`)
-  são gerados — não editar manualmente.
+  são gerados por `scripts/build_catalog.py` — não editar manualmente.
+- O `README.md` e o `links.md` de cada registro também são gerados a
+  partir do `metadata.yml` por `scripts/gen_readmes.py` — não editar
+  manualmente; altere o metadata e rode os dois scripts.

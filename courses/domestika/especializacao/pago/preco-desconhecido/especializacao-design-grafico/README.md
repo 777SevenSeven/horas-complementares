@@ -4,13 +4,12 @@
 - **Area:** `marketing-design` · `design-grafico`
 - **Nature:** B — specialization or long program
 - **Type:** Specialization
-- **Cost:** Paid (`pago`)
-- **Price range:** `preco-desconhecido` (to be confirmed)
+- **Cost:** Paid (`pago`) · Price to be confirmed
 - **Language:** pt
 - **Certificate:** certificado-de-conclusao
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.domestika.org/pt/courses/5642-especializacao-em-design-grafico-e-comunicacao-visual
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

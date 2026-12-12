@@ -15,6 +15,7 @@ Programs cataloged in this area.
 | [Ethical Hacking Certification Course](../../courses/programming-hub/mooc/gratuito/ethical-hacking/README.md) | Programming Hub | C | verificado |
 | [Gathering Information (OSINT)](../../courses/hackerx/mooc/gratuito/osint-gathering-information/README.md) | HackerX | C | verificado |
 | [Hacking Advanced Certification Course](../../courses/programming-hub/mooc/gratuito/hacking-avancado/README.md) | Programming Hub | C | verificado |
+| [Introduction to Cybersecurity](../../courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [IPv4 & Networking Certification Course](../../courses/programming-hub/mooc/gratuito/ipv4-e-networking/README.md) | Programming Hub | C | verificado |
 | [Junior Cybersecurity Analyst (career path)](../../courses/cisco-netacad/trilha/gratuito/junior-cybersecurity-analyst/README.md) | Cisco Networking Academy / OpenEDG | B | verificado |
 | [Make Your Own Cryptocurrency Certification Course](../../courses/programming-hub/mooc/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | verificado |

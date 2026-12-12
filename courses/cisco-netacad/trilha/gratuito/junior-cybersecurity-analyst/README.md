@@ -8,8 +8,9 @@
 - **Language:** en
 - **Certificate:** certificate-of-completion
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.netacad.com/career-paths/cybersecurity
+- **Credential:** https://www.credly.com/badges/f9927d0f-9574-4548-9ed2-bf7f2388dbf1
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

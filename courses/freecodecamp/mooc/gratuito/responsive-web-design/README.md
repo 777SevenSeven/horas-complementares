@@ -10,6 +10,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://freecodecamp.org/certification/777SevenSeven/responsive-web-design
+- **Credential:** https://freecodecamp.org/certification/777SevenSeven/responsive-web-design
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

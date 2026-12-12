@@ -3,14 +3,15 @@
 - **Institution:** Econodata
 - **Area:** `produto-gestao` · `vendas/podcast`
 - **Nature:** E — lecture, webinar or event
-- **Modality:** virtual
+- **Modality:** Virtual
 - **Category:** Webinar
 - **Cost:** Free (`gratuito`)
 - **Duration:** 1 hora
 - **Language:** pt
 - **Certificate:** certificado-de-participacao
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Preparation for:** to be confirmed
+- **Status:** `verified`
+- **Official link:** https://prospecte.econodata.com.br/podcast-vendas-enterprise
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

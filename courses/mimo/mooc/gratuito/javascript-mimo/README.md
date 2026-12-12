@@ -8,8 +8,8 @@
 - **Language:** en
 - **Certificate:** certificado-de-conclusao
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://mimo.org/courses/learn-javascript
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

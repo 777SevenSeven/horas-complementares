@@ -1,0 +1,18 @@
+id: cc50-harvard-cs50
+titulo: "CC50 — CS50's Introduction to Computer Science (Harvard)"
+instituicao: "Fundação Estudar"
+area: programacao
+natureza: C
+tipo_formacao: mooc
+idioma: pt
+custo: gratuito
+preparacao_para: desconhecido
+certificado: certificado-de-conclusao
+url: https://www.estudarfora.org.br/cc50-v2/
+status: verificado
+origem: []
+verificado_em: 2026-12-12
+concluido_por_mim: true
+duracao: "25 horas"
+nivel: iniciante
+subcategoria: "cs50"

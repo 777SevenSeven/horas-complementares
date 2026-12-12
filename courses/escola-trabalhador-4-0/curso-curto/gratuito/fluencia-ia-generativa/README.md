@@ -9,8 +9,8 @@
 - **Language:** pt
 - **Certificate:** certificado-de-participacao
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://ead.escoladotrabalhador40.com.br/
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

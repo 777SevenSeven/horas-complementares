@@ -9,8 +9,8 @@
 - **Language:** pt
 - **Certificate:** certificado-de-curso
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.ev.org.br/cursos/atendimento-ao-publico
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

@@ -8,8 +8,9 @@
 - **Language:** en
 - **Certificate:** statement-of-achievement (credencial de estudante)
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.netacad.com/courses/javascript-essentials-2
+- **Credential:** https://www.credly.com/badges/f35b8292-01ba-4bae-890f-126b8cd0c494
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

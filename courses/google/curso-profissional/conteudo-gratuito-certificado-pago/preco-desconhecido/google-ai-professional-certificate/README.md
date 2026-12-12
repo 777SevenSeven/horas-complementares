@@ -4,14 +4,14 @@
 - **Area:** `dados-ia` · `ia`
 - **Nature:** A — professional market certification
 - **Type:** Professional course
-- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`)
-- **Price range:** `preco-desconhecido` (to be confirmed)
+- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`) · Price to be confirmed
 - **Duration:** 8 cursos
 - **Language:** en
 - **Certificate:** certificado-profissional-coursera
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://www.coursera.org/professional-certificates/google-ai
+- **Credential:** https://coursera.org/share/286da0c55b5a7b32b20a66a47fcdf0c5
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

@@ -8,8 +8,8 @@
 - **Language:** en
 - **Certificate:** certificado-de-conclusao
 - **Preparation for:** to be confirmed
-- **Status:** `to verify`
-- **Official link:** to be verified
+- **Status:** `verified`
+- **Official link:** https://play.google.com/store/apps/details?id=hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 
