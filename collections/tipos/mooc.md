@@ -52,6 +52,7 @@ Courses grouped by format.
 | [Introduction to Data Management](../../courses/meta/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-data-management-meta/README.md) | Meta / Coursera | C | verificado |
 | [Introduction to Generative AI](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | verificado |
 | [Introduction to LLMs](../../courses/sololearn/mooc/gratuito/intro-llms/README.md) | SoloLearn | C | verificado |
+| [Introduction to OSINT](../../courses/centri/mooc/gratuito/introduction-to-osint/README.md) | Centri | C | verificado |
 | [IPv4 & Networking Certification Course](../../courses/programming-hub/mooc/gratuito/ipv4-e-networking/README.md) | Programming Hub | C | verificado |
 | [IT Basics Certification Course](../../courses/programming-hub/mooc/gratuito/it-basics/README.md) | Programming Hub | C | verificado |
 | [JavaScript](../../courses/mimo/mooc/gratuito/javascript-mimo/README.md) | MIMO | C | verificado |
@@ -64,8 +65,11 @@ Courses grouped by format.
 | [Learn HTML](../../courses/codeliber/mooc/gratuito/learn-html-codeliber/README.md) | Codeliber | C | verificado |
 | [Machine Learning Certification Course](../../courses/programming-hub/mooc/gratuito/machine-learning/README.md) | Programming Hub | C | verificado |
 | [Make Your Own Cryptocurrency Certification Course](../../courses/programming-hub/mooc/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | verificado |
+| [Network Defense](../../courses/cisco-netacad/mooc/gratuito/network-defense/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Next.js Certification Course](../../courses/programming-hub/mooc/gratuito/nextjs/README.md) | Programming Hub | C | verificado |
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/mooc/gratuito/nfts/README.md) | Programming Hub | C | verificado |
+| [Open-source Intelligence](../../courses/basel-institute/mooc/gratuito/open-source-intelligence/README.md) | Basel Institute on Governance | C | verificado |
+| [Project Management Fundamentals](../../courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/project-management-fundamentals/README.md) | Microsoft / Coursera | C | verificado |
 | [Project Planning with AI](../../courses/sololearn/mooc/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | verificado |
 | [Prompt Engineering](../../courses/sololearn/mooc/gratuito/prompt-engineering/README.md) | SoloLearn | C | verificado |
 | [Python 3 Certification Course](../../courses/programming-hub/mooc/gratuito/python-3/README.md) | Programming Hub | C | verificado |

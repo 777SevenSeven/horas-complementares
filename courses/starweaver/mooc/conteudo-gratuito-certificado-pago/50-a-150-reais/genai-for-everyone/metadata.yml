@@ -10,6 +10,7 @@ faixa_preco: 50-a-150-reais
 preparacao_para: desconhecido
 certificado: certificado-de-curso-coursera
 url: https://www.coursera.org/learn/genai-for-everyone
+url_credencial: https://www.coursera.org/account/accomplishments/records/1UEYDDWZI55Q
 status: verificado
 origem:
 - Course Certificates/AI/IAForEveryone.pdf

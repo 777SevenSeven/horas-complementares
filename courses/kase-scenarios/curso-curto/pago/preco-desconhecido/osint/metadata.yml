@@ -1,0 +1,18 @@
+id: osint
+titulo: "OSINT"
+instituicao: "Kase Scenarios"
+area: seguranca-redes
+natureza: C
+tipo_formacao: curso-curto
+idioma: en
+custo: pago
+faixa_preco: preco-desconhecido
+preparacao_para: desconhecido
+certificado: certificado-de-conclusao
+url: https://courses.kasescenarios.com/
+url_credencial: https://courses.kasescenarios.com/certificates/6n3dmrurhx
+status: verificado
+origem: []
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "osint"

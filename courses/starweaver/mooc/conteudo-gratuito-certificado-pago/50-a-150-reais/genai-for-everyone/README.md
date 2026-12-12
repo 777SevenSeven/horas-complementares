@@ -10,6 +10,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://www.coursera.org/learn/genai-for-everyone
+- **Credential:** https://www.coursera.org/account/accomplishments/records/1UEYDDWZI55Q
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

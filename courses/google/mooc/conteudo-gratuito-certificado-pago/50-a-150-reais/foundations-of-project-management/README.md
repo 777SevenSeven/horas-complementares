@@ -10,6 +10,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://www.coursera.org/learn/project-management-foundations
+- **Credential:** https://www.coursera.org/account/accomplishments/records/05V16BSDJRW6
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

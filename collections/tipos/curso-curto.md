@@ -19,4 +19,5 @@ Courses grouped by format.
 | [Execução de Alta Performance](../../courses/fundacao-estudar/curso-curto/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | D | verificado |
 | [Fundamentos da Sustentabilidade em Tecnologia](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | verificado |
 | [Inteligência Emocional na Prática](../../courses/fundacao-estudar/curso-curto/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | verificado |
+| [OSINT](../../courses/kase-scenarios/curso-curto/pago/preco-desconhecido/osint/README.md) | Kase Scenarios | C | verificado |
 | [Storytelling de Impacto](../../courses/fundacao-estudar/curso-curto/gratuito/storytelling-de-impacto/README.md) | Fundação Estudar | D | verificado |

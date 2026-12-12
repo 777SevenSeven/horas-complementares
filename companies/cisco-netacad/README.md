@@ -1,6 +1,6 @@
 # Cisco Networking Academy
 
-Institution cataloged in Horas Complementares — 10 program(s).
+Institution cataloged in Horas Complementares — 11 program(s).
 
 | Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ Institution cataloged in Horas Complementares — 10 program(s).
 | [JavaScript Essentials 1](../../courses/cisco-netacad/mooc/gratuito/javascript-essentials-1/README.md) | web | C | MOOC | gratuito | verificado |
 | [JavaScript Essentials 2](../../courses/cisco-netacad/mooc/gratuito/javascript-essentials-2/README.md) | web | C | MOOC | gratuito | verificado |
 | [Junior Cybersecurity Analyst (career path)](../../courses/cisco-netacad/trilha/gratuito/junior-cybersecurity-analyst/README.md) | seguranca-redes | B | Learning path | gratuito | verificado |
+| [Network Defense](../../courses/cisco-netacad/mooc/gratuito/network-defense/README.md) | seguranca-redes | C | MOOC | gratuito | verificado |
 | [Network Technician (career path)](../../courses/cisco-netacad/trilha/gratuito/network-technician/README.md) | seguranca-redes | B | Learning path | gratuito | verificado |
 | [Python Essentials 1](../../courses/cisco-netacad/mooc/gratuito/python-essentials-1/README.md) | programacao | C | MOOC | gratuito | verificado |
 | [Python Essentials 2](../../courses/cisco-netacad/mooc/gratuito/python-essentials-2/README.md) | programacao | C | MOOC | gratuito | verificado |

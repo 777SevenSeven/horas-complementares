@@ -49,6 +49,7 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 
 | Course | Institution | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
+| [AI-Assisted Code Modernization with IBM](courses/proov/outro/gratuito/ai-assisted-code-modernization-ibm/README.md) | ProoV | C | Other | gratuito | verificado |
 | [Software Engineering Certification Course](courses/programming-hub/mooc/gratuito/software-engineering/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [Software Testing Certification Course](courses/programming-hub/mooc/gratuito/software-testing/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 
@@ -93,6 +94,7 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 | [Atendimento ao Público](courses/fundacao-bradesco/mooc/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | MOOC | gratuito | verificado |
 | [Foundations of Project Management](courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/foundations-of-project-management/README.md) | Google / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
 | [How to Manage a Remote Team](courses/gitlab/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
+| [Project Management Fundamentals](courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/project-management-fundamentals/README.md) | Microsoft / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
 | [Trilha de Conhecimento Administração no Século 21](courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
 | [Trilha de Conhecimento Aprimoramento Profissional](courses/fundacao-bradesco/trilha/gratuito/aprimoramento-profissional/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
 | [Trilha de Conhecimento Transformação Digital e Inovação](courses/fundacao-bradesco/trilha/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
@@ -124,14 +126,19 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 | [Ethical Hacker](courses/cisco-netacad/mooc/gratuito/ethical-hacker-cisco/README.md) | Cisco Networking Academy / OpenEDG | C | MOOC | gratuito | verificado |
 | [Ethical Hacking & CyberSecurity](courses/hackerx/mooc/gratuito/ethical-hacking-e-cybersecurity/README.md) | HackerX | C | MOOC | gratuito | verificado |
 | [Ethical Hacking Certification Course](courses/programming-hub/mooc/gratuito/ethical-hacking/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
+| [F1NDX — OSINT Training](courses/tracelabs/trilha/gratuito/f1ndx-osint-training/README.md) | Trace Labs / F1NDX | B | Learning path | gratuito | verificado |
 | [Gathering Information (OSINT)](courses/hackerx/mooc/gratuito/osint-gathering-information/README.md) | HackerX | C | MOOC | gratuito | verificado |
 | [Hacking Advanced Certification Course](courses/programming-hub/mooc/gratuito/hacking-avancado/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [Introduction to Cybersecurity](courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy / OpenEDG | C | MOOC | gratuito | verificado |
+| [Introduction to OSINT](courses/centri/mooc/gratuito/introduction-to-osint/README.md) | Centri | C | MOOC | gratuito | verificado |
 | [IPv4 & Networking Certification Course](courses/programming-hub/mooc/gratuito/ipv4-e-networking/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [Junior Cybersecurity Analyst (career path)](courses/cisco-netacad/trilha/gratuito/junior-cybersecurity-analyst/README.md) | Cisco Networking Academy / OpenEDG | B | Learning path | gratuito | verificado |
 | [Make Your Own Cryptocurrency Certification Course](courses/programming-hub/mooc/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
+| [Network Defense](courses/cisco-netacad/mooc/gratuito/network-defense/README.md) | Cisco Networking Academy / OpenEDG | C | MOOC | gratuito | verificado |
 | [Network Technician (career path)](courses/cisco-netacad/trilha/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | Learning path | gratuito | verificado |
 | [NFTs: Make Your Own NFT Certification Course](courses/programming-hub/mooc/gratuito/nfts/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
+| [Open-source Intelligence](courses/basel-institute/mooc/gratuito/open-source-intelligence/README.md) | Basel Institute on Governance | C | MOOC | gratuito | verificado |
+| [OSINT](courses/kase-scenarios/curso-curto/pago/preco-desconhecido/osint/README.md) | Kase Scenarios | C | Short course | pago | verificado |
 | [Trilha de Conhecimento Segurança da Informação](courses/fundacao-bradesco/trilha/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
 
 ## web (courses)

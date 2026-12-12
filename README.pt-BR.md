@@ -4,9 +4,9 @@
 *Personal learning portfolio & open educational catalog.*
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
-[![Cursos](https://img.shields.io/badge/cursos-110-informational)](CATALOG.md)
+[![Cursos](https://img.shields.io/badge/cursos-117-informational)](CATALOG.md)
 [![Eventos](https://img.shields.io/badge/eventos-5-informational)](events/)
-[![Instituições](https://img.shields.io/badge/instituições-25-informational)](companies/)
+[![Instituições](https://img.shields.io/badge/instituições-32-informational)](companies/)
 [![Badges](https://img.shields.io/badge/badges_Credly-20-informational)](badges/)
 [![Idioma](https://img.shields.io/badge/idioma-Português-green)](#)
 
@@ -73,13 +73,13 @@ comprova que a formação existe, não que ela foi concluída.
 
 | Métrica | Valor |
 |---|---|
-| Cursos catalogados | 110 |
+| Cursos catalogados | 117 |
 | Eventos (palestras, hackathons, game jams) | 5 |
-| Instituições | 25 |
+| Instituições | 32 |
 | Badges digitais (Credly) | 20 |
-| Gratuitos | 98 |
-| Conteúdo grátis, certificado pago | 10 |
-| Pagos | 2 |
+| Gratuitos | 103 |
+| Conteúdo grátis, certificado pago | 11 |
+| Pagos | 3 |
 
 ## Explore o catálogo
 
@@ -87,13 +87,13 @@ comprova que a formação existe, não que ela foi concluída.
 |---|---:|---|
 | Dados e IA | 27 | [explorar](collections/areas/dados-ia.md) |
 | Web | 20 | [explorar](collections/areas/web.md) |
-| Segurança e redes | 18 | [explorar](collections/areas/seguranca-redes.md) |
+| Segurança e redes | 23 | [explorar](collections/areas/seguranca-redes.md) |
 | Marketing e design | 14 | [explorar](collections/areas/marketing-design.md) |
 | Outros | 10 | [explorar](collections/areas/outros.md) |
 | Programação | 9 | [explorar](collections/areas/programacao.md) |
-| Produto e gestão | 6 | [explorar](collections/areas/produto-gestao.md) |
+| Produto e gestão | 7 | [explorar](collections/areas/produto-gestao.md) |
 | Cloud | 4 | [explorar](collections/areas/cloud.md) |
-| Engenharia de software | 2 | [explorar](collections/areas/engenharia-software.md) |
+| Engenharia de software | 3 | [explorar](collections/areas/engenharia-software.md) |
 
 Outros recortes: [por custo](collections/custos/) ·
 [por faixa de preço](collections/precos/) ·

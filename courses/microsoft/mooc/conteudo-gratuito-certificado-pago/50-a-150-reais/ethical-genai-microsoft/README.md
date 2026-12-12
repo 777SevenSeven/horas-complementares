@@ -10,6 +10,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://www.coursera.org/learn/ethical-and-regulatory-implications-of-generative-ai
+- **Credential:** https://www.coursera.org/account/accomplishments/records/XV8BM7CBM7GE
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

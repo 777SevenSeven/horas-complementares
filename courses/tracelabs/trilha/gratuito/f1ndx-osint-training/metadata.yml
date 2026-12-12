@@ -1,0 +1,17 @@
+id: f1ndx-osint-training
+titulo: "F1NDX — OSINT Training"
+instituicao: "Trace Labs / F1NDX"
+area: seguranca-redes
+natureza: B
+tipo_formacao: trilha
+idioma: en
+custo: gratuito
+preparacao_para: desconhecido
+certificado: "badge digital (cancred)"
+url: https://www.f1ndx.com/slides
+url_credencial: https://factory.cancred.ca/obv3/credentials/4138bc4a9ae7eead23b546e68cacd4132c3d9547
+status: verificado
+origem: []
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "osint"

@@ -1,7 +1,7 @@
 {
   "gerado_em": "2026-12-12",
-  "total": 115,
-  "cursos": 110,
+  "total": 122,
+  "cursos": 117,
   "eventos": 5,
   "itens": [
     {
@@ -28,6 +28,30 @@
       "caminho": "courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md",
       "instituicao_dir": "fundacao-bradesco",
       "tipo_dir": "trilha",
+      "custo_dir": "gratuito"
+    },
+    {
+      "id": "ai-assisted-code-modernization-ibm",
+      "titulo": "AI-Assisted Code Modernization with IBM",
+      "instituicao": "ProoV",
+      "area": "engenharia-software",
+      "natureza": "C",
+      "tipo_formacao": "outro",
+      "idioma": "en",
+      "custo": "gratuito",
+      "preparacao_para": "desconhecido",
+      "certificado": "certificado-de-conclusao",
+      "url": "https://goproov.com/explore/experience-legacy-fix",
+      "url_credencial": "https://projectstudy.in/verify/0d4bb21c3ab8c1846470de5bd270f788254da5ef62fe10b360733a11f76f31f9",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ai-assisted-development",
+      "tipo": "curso",
+      "caminho": "courses/proov/outro/gratuito/ai-assisted-code-modernization-ibm/README.md",
+      "instituicao_dir": "proov",
+      "tipo_dir": "outro",
       "custo_dir": "gratuito"
     },
     {
@@ -653,6 +677,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao",
       "url": "https://www.domestika.org/pt/courses/1049-design-de-logos-do-conceito-a-apresentacao",
+      "url_credencial": "https://www.domestika.org/pt/certificates/4de4b8eb1269f6031439bbfd9803ed53.pdf",
       "status": "verificado",
       "origem": [
         "Course Certificates/Design/Logo Design/Certificate.pdf"
@@ -837,6 +862,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
       "url": "https://www.coursera.org/learn/ethical-and-regulatory-implications-of-generative-ai",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/records/XV8BM7CBM7GE",
       "status": "verificado",
       "origem": [
         "Course Certificates/AI/Ethics/EthicInAI.pdf"
@@ -951,6 +977,30 @@
       "caminho": "courses/fundacao-estudar/curso-curto/gratuito/execucao-de-alta-performance/README.md",
       "instituicao_dir": "fundacao-estudar",
       "tipo_dir": "curso-curto",
+      "custo_dir": "gratuito"
+    },
+    {
+      "id": "f1ndx-osint-training",
+      "titulo": "F1NDX — OSINT Training",
+      "instituicao": "Trace Labs / F1NDX",
+      "area": "seguranca-redes",
+      "natureza": "B",
+      "tipo_formacao": "trilha",
+      "idioma": "en",
+      "custo": "gratuito",
+      "preparacao_para": "desconhecido",
+      "certificado": "badge digital (cancred)",
+      "url": "https://www.f1ndx.com/slides",
+      "url_credencial": "https://factory.cancred.ca/obv3/credentials/4138bc4a9ae7eead23b546e68cacd4132c3d9547",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "osint",
+      "tipo": "curso",
+      "caminho": "courses/tracelabs/trilha/gratuito/f1ndx-osint-training/README.md",
+      "instituicao_dir": "tracelabs",
+      "tipo_dir": "trilha",
       "custo_dir": "gratuito"
     },
     {
@@ -1148,6 +1198,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
       "url": "https://www.coursera.org/learn/project-management-foundations",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/records/05V16BSDJRW6",
       "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/Project Management/Coursera 05V16BSDJRW6.pdf"
@@ -1174,6 +1225,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao-verificavel",
       "url": "https://www.datascienceacademy.com.br/course/fundamentos-de-data-science-e-inteligencia-artificial",
+      "url_credencial": "https://www.datascienceacademy.com.br/certificate_v2/66bd6436f1588081cb08a019/user/6744d97d64c7b7ee2c0222b7",
       "status": "verificado",
       "origem": [
         "Course Certificates/Data/DataScience & AI.pdf"
@@ -1225,6 +1277,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-conclusao-verificavel",
       "url": "https://www.datascienceacademy.com.br/course/fundamentos-de-engenharia-de-dados",
+      "url_credencial": "https://www.datascienceacademy.com.br/certificate_v2/6400288ed95562f1e20b5169/user/6744d97d64c7b7ee2c0222b7",
       "status": "verificado",
       "origem": [
         "Course Certificates/Data/Data Engineering.pdf"
@@ -1252,6 +1305,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
       "url": "https://www.coursera.org/learn/genai-for-everyone",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/records/1UEYDDWZI55Q",
       "status": "verificado",
       "origem": [
         "Course Certificates/AI/IAForEveryone.pdf"
@@ -1356,7 +1410,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-profissional-coursera",
       "url": "https://www.coursera.org/professional-certificates/google-ai",
-      "url_credencial": "https://coursera.org/share/286da0c55b5a7b32b20a66a47fcdf0c5",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/specialization/H8Z15IVWFYGO",
       "status": "verificado",
       "origem": [
         "Course Certificates/AI/GoogleAI.pdf"
@@ -1539,6 +1593,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
       "url": "https://www.coursera.org/learn/remote-team-management",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/records/RX8HZMPPRYNE",
       "status": "verificado",
       "origem": [
         "Course Certificates/Personal-Improvement/ManageTeam.pdf"
@@ -1695,6 +1750,7 @@
       "preparacao_para": "desconhecido",
       "certificado": "certificado-de-curso-coursera",
       "url": "https://www.coursera.org/learn/introduction-to-generative-ai",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/records/V8JBQPTVPL9T",
       "status": "verificado",
       "origem": [
         "Course Certificates/AI/Generative_AI/IntroToGenAIGoogle.pdf"
@@ -1755,6 +1811,31 @@
       "tipo": "curso",
       "caminho": "courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md",
       "instituicao_dir": "cisco-netacad",
+      "tipo_dir": "mooc",
+      "custo_dir": "gratuito"
+    },
+    {
+      "id": "introduction-to-osint",
+      "titulo": "Introduction to OSINT",
+      "instituicao": "Centri",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "tipo_formacao": "mooc",
+      "idioma": "en",
+      "custo": "gratuito",
+      "preparacao_para": "desconhecido",
+      "certificado": "certificado-de-conclusao",
+      "url": "https://www.centri.org/courses/introduction-to-osint",
+      "url_credencial": "https://elearning.centri.org/home/certificate/171116254",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "5 horas",
+      "subcategoria": "osint",
+      "tipo": "curso",
+      "caminho": "courses/centri/mooc/gratuito/introduction-to-osint/README.md",
+      "instituicao_dir": "centri",
       "tipo_dir": "mooc",
       "custo_dir": "gratuito"
     },
@@ -2115,6 +2196,30 @@
       "custo_dir": "gratuito"
     },
     {
+      "id": "network-defense",
+      "titulo": "Network Defense",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "tipo_formacao": "mooc",
+      "idioma": "en",
+      "custo": "gratuito",
+      "preparacao_para": "desconhecido",
+      "certificado": "certificate-of-course-completion",
+      "url": "https://www.netacad.com/courses/network-defense",
+      "url_credencial": "https://www.credly.com/badges/f9bc597d-2de1-4855-9dea-946d4638aa2f",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "network-security",
+      "tipo": "curso",
+      "caminho": "courses/cisco-netacad/mooc/gratuito/network-defense/README.md",
+      "instituicao_dir": "cisco-netacad",
+      "tipo_dir": "mooc",
+      "custo_dir": "gratuito"
+    },
+    {
       "id": "network-technician",
       "titulo": "Network Technician (career path)",
       "instituicao": "Cisco Networking Academy / OpenEDG",
@@ -2189,6 +2294,57 @@
       "instituicao_dir": "programming-hub",
       "tipo_dir": "mooc",
       "custo_dir": "gratuito"
+    },
+    {
+      "id": "open-source-intelligence",
+      "titulo": "Open-source Intelligence",
+      "instituicao": "Basel Institute on Governance",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "tipo_formacao": "mooc",
+      "idioma": "en",
+      "custo": "gratuito",
+      "preparacao_para": "desconhecido",
+      "certificado": "certificado-de-conclusao",
+      "url": "https://learn.baselgovernance.org/course/view.php?id=38",
+      "url_credencial": "https://learn.baselgovernance.org/mod/customcert/view.php",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "4 horas",
+      "subcategoria": "osint",
+      "tipo": "curso",
+      "caminho": "courses/basel-institute/mooc/gratuito/open-source-intelligence/README.md",
+      "instituicao_dir": "basel-institute",
+      "tipo_dir": "mooc",
+      "custo_dir": "gratuito"
+    },
+    {
+      "id": "osint",
+      "titulo": "OSINT",
+      "instituicao": "Kase Scenarios",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "tipo_formacao": "curso-curto",
+      "idioma": "en",
+      "custo": "pago",
+      "faixa_preco": "preco-desconhecido",
+      "preparacao_para": "desconhecido",
+      "certificado": "certificado-de-conclusao",
+      "url": "https://courses.kasescenarios.com/",
+      "url_credencial": "https://courses.kasescenarios.com/certificates/6n3dmrurhx",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "osint",
+      "tipo": "curso",
+      "caminho": "courses/kase-scenarios/curso-curto/pago/preco-desconhecido/osint/README.md",
+      "instituicao_dir": "kase-scenarios",
+      "tipo_dir": "curso-curto",
+      "custo_dir": "pago",
+      "faixa_preco_dir": "preco-desconhecido"
     },
     {
       "id": "osint-gathering-information",
@@ -2271,6 +2427,34 @@
       "categoria_dir": "webinar",
       "modalidade_dir": "virtual",
       "custo_dir": "gratuito"
+    },
+    {
+      "id": "project-management-fundamentals",
+      "titulo": "Project Management Fundamentals",
+      "instituicao": "Microsoft / Coursera",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "tipo_formacao": "mooc",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "faixa_preco": "50-a-150-reais",
+      "preparacao_para": "desconhecido",
+      "certificado": "certificado-de-curso-coursera",
+      "url": "https://www.coursera.org/learn/project-management-fundamentals-microsoft",
+      "url_credencial": "https://www.coursera.org/account/accomplishments/records/PHQ3V0CV393C",
+      "status": "verificado",
+      "origem": [],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "16 horas",
+      "nivel": "iniciante",
+      "subcategoria": "project-management",
+      "tipo": "curso",
+      "caminho": "courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/project-management-fundamentals/README.md",
+      "instituicao_dir": "microsoft",
+      "tipo_dir": "mooc",
+      "custo_dir": "conteudo-gratuito-certificado-pago",
+      "faixa_preco_dir": "50-a-150-reais"
     },
     {
       "id": "project-planning-with-ai",

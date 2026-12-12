@@ -5,6 +5,7 @@
 | Program | Institution | Nature | Status |
 |---|---|---|---|
 | [AI Fundamentals](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | verificado |
+| [AI-Assisted Code Modernization with IBM](../../courses/proov/outro/gratuito/ai-assisted-code-modernization-ibm/README.md) | ProoV | C | verificado |
 | [Angular](../../courses/sololearn/mooc/gratuito/angular/README.md) | SoloLearn | C | verificado |
 | [Artificial Intelligence Certification Course](../../courses/programming-hub/mooc/gratuito/artificial-intelligence/README.md) | Programming Hub | C | verificado |
 | [Blockchain and Cryptocurrency](../../courses/programming-hero/mooc/gratuito/blockchain-e-criptomoedas/README.md) | Programming Hero | C | verificado |
@@ -29,6 +30,7 @@
 | [Ethical Hacker](../../courses/cisco-netacad/mooc/gratuito/ethical-hacker-cisco/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Ethical Hacking & CyberSecurity](../../courses/hackerx/mooc/gratuito/ethical-hacking-e-cybersecurity/README.md) | HackerX | C | verificado |
 | [Ethical Hacking Certification Course](../../courses/programming-hub/mooc/gratuito/ethical-hacking/README.md) | Programming Hub | C | verificado |
+| [F1NDX — OSINT Training](../../courses/tracelabs/trilha/gratuito/f1ndx-osint-training/README.md) | Trace Labs / F1NDX | B | verificado |
 | [Foundations of Project Management](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/foundations-of-project-management/README.md) | Google / Coursera | C | verificado |
 | [Fundamentals Certification Course](../../courses/programming-hub/mooc/gratuito/fundamentos-de-programacao/README.md) | Programming Hub | C | verificado |
 | [Gathering Information (OSINT)](../../courses/hackerx/mooc/gratuito/osint-gathering-information/README.md) | HackerX | C | verificado |
@@ -61,9 +63,11 @@
 | [Learn HTML](../../courses/codeliber/mooc/gratuito/learn-html-codeliber/README.md) | Codeliber | C | verificado |
 | [Machine Learning Certification Course](../../courses/programming-hub/mooc/gratuito/machine-learning/README.md) | Programming Hub | C | verificado |
 | [Make Your Own Cryptocurrency Certification Course](../../courses/programming-hub/mooc/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | verificado |
+| [Network Defense](../../courses/cisco-netacad/mooc/gratuito/network-defense/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Network Technician (career path)](../../courses/cisco-netacad/trilha/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | verificado |
 | [Next.js Certification Course](../../courses/programming-hub/mooc/gratuito/nextjs/README.md) | Programming Hub | C | verificado |
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/mooc/gratuito/nfts/README.md) | Programming Hub | C | verificado |
+| [OSINT](../../courses/kase-scenarios/curso-curto/pago/preco-desconhecido/osint/README.md) | Kase Scenarios | C | verificado |
 | [Project Planning with AI](../../courses/sololearn/mooc/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | verificado |
 | [Prompt Engineering](../../courses/sololearn/mooc/gratuito/prompt-engineering/README.md) | SoloLearn | C | verificado |
 | [Python 3 Certification Course](../../courses/programming-hub/mooc/gratuito/python-3/README.md) | Programming Hub | C | verificado |

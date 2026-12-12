@@ -4,9 +4,9 @@
 *Portfólio pessoal de aprendizagem e catálogo educacional aberto.*
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
-[![Courses](https://img.shields.io/badge/courses-110-informational)](CATALOG.md)
+[![Courses](https://img.shields.io/badge/courses-117-informational)](CATALOG.md)
 [![Events](https://img.shields.io/badge/events-5-informational)](collections/eventos/)
-[![Institutions](https://img.shields.io/badge/institutions-25-informational)](companies/)
+[![Institutions](https://img.shields.io/badge/institutions-32-informational)](companies/)
 [![Credly badges](https://img.shields.io/badge/credly_badges-20-informational)](badges/)
 [![Language](https://img.shields.io/badge/language-English_%2F_Português-green)](#)
 
@@ -88,13 +88,13 @@ it prepares you for a professional certification.
 |---|---:|---|
 | Data & AI | 27 | [explore](collections/areas/dados-ia.md) |
 | Web | 20 | [explore](collections/areas/web.md) |
-| Security & networks | 18 | [explore](collections/areas/seguranca-redes.md) |
+| Security & networks | 23 | [explore](collections/areas/seguranca-redes.md) |
 | Marketing & design | 14 | [explore](collections/areas/marketing-design.md) |
 | Other | 10 | [explore](collections/areas/outros.md) |
 | Programming | 9 | [explore](collections/areas/programacao.md) |
-| Product & management | 6 | [explore](collections/areas/produto-gestao.md) |
+| Product & management | 7 | [explore](collections/areas/produto-gestao.md) |
 | Cloud | 4 | [explore](collections/areas/cloud.md) |
-| Software engineering | 2 | [explore](collections/areas/engenharia-software.md) |
+| Software engineering | 3 | [explore](collections/areas/engenharia-software.md) |
 
 More slices: [by cost](collections/custos/) ·
 [by price range](collections/precos/) ·
@@ -123,13 +123,13 @@ More slices: [by cost](collections/custos/) ·
 
 | Metric | Value |
 |---|---|
-| Courses cataloged | 110 |
+| Courses cataloged | 117 |
 | Events (lectures, hackathons, game jams) | 5 |
-| Institutions | 25 |
+| Institutions | 32 |
 | Digital badges (Credly) | 20 |
-| Free | 98 |
-| Free content, paid certificate | 10 |
-| Paid | 2 |
+| Free | 103 |
+| Free content, paid certificate | 11 |
+| Paid | 3 |
 
 ## Quick navigation
 

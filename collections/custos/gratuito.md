@@ -13,6 +13,7 @@
 | [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
 | [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
 | [7. Copilot (fluencIA — módulo 6/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
+| [AI-Assisted Code Modernization with IBM](../../courses/proov/outro/gratuito/ai-assisted-code-modernization-ibm/README.md) | ProoV | C | verificado |
 | [Angular](../../courses/sololearn/mooc/gratuito/angular/README.md) | SoloLearn | C | verificado |
 | [Artificial Intelligence Certification Course](../../courses/programming-hub/mooc/gratuito/artificial-intelligence/README.md) | Programming Hub | C | verificado |
 | [Atendimento ao Público](../../courses/fundacao-bradesco/mooc/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | verificado |
@@ -39,6 +40,7 @@
 | [Ethical Hacking & CyberSecurity](../../courses/hackerx/mooc/gratuito/ethical-hacking-e-cybersecurity/README.md) | HackerX | C | verificado |
 | [Ethical Hacking Certification Course](../../courses/programming-hub/mooc/gratuito/ethical-hacking/README.md) | Programming Hub | C | verificado |
 | [Execução de Alta Performance](../../courses/fundacao-estudar/curso-curto/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | D | verificado |
+| [F1NDX — OSINT Training](../../courses/tracelabs/trilha/gratuito/f1ndx-osint-training/README.md) | Trace Labs / F1NDX | B | verificado |
 | [Fundamentals Certification Course](../../courses/programming-hub/mooc/gratuito/fundamentos-de-programacao/README.md) | Programming Hub | C | verificado |
 | [Fundamentos da Sustentabilidade em Tecnologia](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | verificado |
 | [Fundamentos de Data Science e Inteligência Artificial](../../courses/data-science-academy/mooc/gratuito/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | verificado |
@@ -56,6 +58,7 @@
 | [Inteligência Emocional na Prática](../../courses/fundacao-estudar/curso-curto/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | verificado |
 | [Introduction to Cybersecurity](../../courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Introduction to LLMs](../../courses/sololearn/mooc/gratuito/intro-llms/README.md) | SoloLearn | C | verificado |
+| [Introduction to OSINT](../../courses/centri/mooc/gratuito/introduction-to-osint/README.md) | Centri | C | verificado |
 | [IPv4 & Networking Certification Course](../../courses/programming-hub/mooc/gratuito/ipv4-e-networking/README.md) | Programming Hub | C | verificado |
 | [IT Basics Certification Course](../../courses/programming-hub/mooc/gratuito/it-basics/README.md) | Programming Hub | C | verificado |
 | [JavaScript](../../courses/mimo/mooc/gratuito/javascript-mimo/README.md) | MIMO | C | verificado |
@@ -70,9 +73,11 @@
 | [Machine Learning Certification Course](../../courses/programming-hub/mooc/gratuito/machine-learning/README.md) | Programming Hub | C | verificado |
 | [Make Your Own Cryptocurrency Certification Course](../../courses/programming-hub/mooc/gratuito/make-your-own-cryptocurrency/README.md) | Programming Hub | C | verificado |
 | [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | UTFPR — Campus Cornélio Procópio | D | a-verificar |
+| [Network Defense](../../courses/cisco-netacad/mooc/gratuito/network-defense/README.md) | Cisco Networking Academy / OpenEDG | C | verificado |
 | [Network Technician (career path)](../../courses/cisco-netacad/trilha/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | verificado |
 | [Next.js Certification Course](../../courses/programming-hub/mooc/gratuito/nextjs/README.md) | Programming Hub | C | verificado |
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/mooc/gratuito/nfts/README.md) | Programming Hub | C | verificado |
+| [Open-source Intelligence](../../courses/basel-institute/mooc/gratuito/open-source-intelligence/README.md) | Basel Institute on Governance | C | verificado |
 | [Project Planning with AI](../../courses/sololearn/mooc/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | verificado |
 | [Prompt Engineering](../../courses/sololearn/mooc/gratuito/prompt-engineering/README.md) | SoloLearn | C | verificado |
 | [Python 3 Certification Course](../../courses/programming-hub/mooc/gratuito/python-3/README.md) | Programming Hub | C | verificado |

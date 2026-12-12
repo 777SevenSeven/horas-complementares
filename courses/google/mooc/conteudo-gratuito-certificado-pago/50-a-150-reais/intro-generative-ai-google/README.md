@@ -10,6 +10,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://www.coursera.org/learn/introduction-to-generative-ai
+- **Credential:** https://www.coursera.org/account/accomplishments/records/V8JBQPTVPL9T
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

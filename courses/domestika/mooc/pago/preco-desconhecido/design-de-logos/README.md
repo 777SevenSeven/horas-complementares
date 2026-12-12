@@ -10,6 +10,7 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://www.domestika.org/pt/courses/1049-design-de-logos-do-conceito-a-apresentacao
+- **Credential:** https://www.domestika.org/pt/certificates/4de4b8eb1269f6031439bbfd9803ed53.pdf
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

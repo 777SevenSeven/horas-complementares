@@ -13,4 +13,5 @@
 | [How to Manage a Remote Team](../../courses/gitlab/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | verificado |
 | [Introduction to Data Management](../../courses/meta/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-data-management-meta/README.md) | Meta / Coursera | C | verificado |
 | [Introduction to Generative AI](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | verificado |
+| [Project Management Fundamentals](../../courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/project-management-fundamentals/README.md) | Microsoft / Coursera | C | verificado |
 | [Secure your Cloud Data](../../courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/secure-your-cloud-data/README.md) | Microsoft / Coursera | C | verificado |

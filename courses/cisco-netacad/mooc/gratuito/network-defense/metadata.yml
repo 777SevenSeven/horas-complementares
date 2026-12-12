@@ -1,0 +1,17 @@
+id: network-defense
+titulo: "Network Defense"
+instituicao: "Cisco Networking Academy / OpenEDG"
+area: seguranca-redes
+natureza: C
+tipo_formacao: mooc
+idioma: en
+custo: gratuito
+preparacao_para: desconhecido
+certificado: "certificate-of-course-completion"
+url: https://www.netacad.com/courses/network-defense
+url_credencial: https://www.credly.com/badges/f9bc597d-2de1-4855-9dea-946d4638aa2f
+status: verificado
+origem: []
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "network-security"
