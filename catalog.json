@@ -1,0 +1,2092 @@
+{
+  "gerado_em": "2026-12-12",
+  "total": 114,
+  "cursos": [
+    {
+      "id": "administracao-no-seculo-21",
+      "titulo": "Trilha de Conhecimento Administração no Século 21",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-trilha",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Administration/Administration_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "62 horas",
+      "subcategoria": "administracao"
+    },
+    {
+      "id": "ai-fundamentals-google",
+      "titulo": "AI Fundamentals",
+      "instituicao": "Google / Coursera",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/IA - Google.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia"
+    },
+    {
+      "id": "analise-estatistica",
+      "titulo": "Statistical Analysis Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/Estatistical Analysis Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "estatistica"
+    },
+    {
+      "id": "angular",
+      "titulo": "Angular",
+      "instituicao": "SoloLearn",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/Javascript Framework/Angular/Angular_Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "angular"
+    },
+    {
+      "id": "aprimoramento-profissional",
+      "titulo": "Trilha de Conhecimento Aprimoramento Profissional",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-trilha",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Professional_Enhancement_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "48 horas",
+      "subcategoria": "desenvolvimento-profissional"
+    },
+    {
+      "id": "artificial-intelligence",
+      "titulo": "Artificial Intelligence Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Artificial Intelligence.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia"
+    },
+    {
+      "id": "atendimento-ao-publico",
+      "titulo": "Atendimento ao Público",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Clients/Atendimento_Ao_Cliente_Certificado.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "10 horas",
+      "subcategoria": "atendimento"
+    },
+    {
+      "id": "azure-conceitos-ia-generativa",
+      "titulo": "1. Conceitos básicos de IA generativa (Azure)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "cloud",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Cloud/Azure/Certificate 1 - Azure.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "azure/ia-generativa"
+    },
+    {
+      "id": "azure-ia-generativa-responsavel",
+      "titulo": "3. Conceitos básicos da IA generativa responsável",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "cloud",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Cloud/Azure/Certificate 3 - Azure.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "azure/ia-responsavel"
+    },
+    {
+      "id": "azure-openai",
+      "titulo": "2. Conceitos básicos do Serviço OpenAI do Azure",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "cloud",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Cloud/Azure/Certificate 2 - Azure.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "azure/openai"
+    },
+    {
+      "id": "blockchain",
+      "titulo": "Blockchain Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/BlockChain/BlockChain.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "blockchain"
+    },
+    {
+      "id": "blockchain-e-criptomoedas",
+      "titulo": "Blockchain and Cryptocurrency",
+      "instituicao": "Programming Hero",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/BlockChain/BlockChain&CryptoCurrency-Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "blockchain"
+    },
+    {
+      "id": "bootcamp-riachuelo-ciberseguranca",
+      "titulo": "Bootcamp Riachuelo — Cibersegurança",
+      "instituicao": "Digital Innovation One (parceria Riachuelo)",
+      "area": "seguranca-redes",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-bootcamp",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/CyberSecurity-DIO.png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "40 horas",
+      "subcategoria": "bootcamp"
+    },
+    {
+      "id": "bootstrap",
+      "titulo": "Bootstrap Framework Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/certificate.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "framework-css"
+    },
+    {
+      "id": "building-a-website",
+      "titulo": "Build a Website Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/Certificate HTML-CSS.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "sites"
+    },
+    {
+      "id": "bulma-css",
+      "titulo": "Bulma CSS Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/certificate-Bulma-CSS.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "framework-css"
+    },
+    {
+      "id": "c-programming",
+      "titulo": "C Programming",
+      "instituicao": "Programming Hero",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/Back-End/C & C++/C.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "c"
+    },
+    {
+      "id": "chatgpt",
+      "titulo": "ChatGPT Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/ChatGPT.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia-generativa"
+    },
+    {
+      "id": "computer-networks",
+      "titulo": "Computer Networks Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/Redes/Computer-Networking.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "redes"
+    },
+    {
+      "id": "comunicacao-assertiva",
+      "titulo": "Comunicação Assertiva no Trabalho",
+      "instituicao": "Fundação Estudar",
+      "area": "outros",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Execucao-de-alta-performance/Assertive-Communication-Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "7 horas",
+      "subcategoria": "comunicacao"
+    },
+    {
+      "id": "cryptography",
+      "titulo": "Cryptography Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Criptography.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "criptografia"
+    },
+    {
+      "id": "css",
+      "titulo": "CSS Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/certificateCSS.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "css"
+    },
+    {
+      "id": "cybersecurity",
+      "titulo": "CyberSecurity Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/CiberSecurity.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "cybersecurity"
+    },
+    {
+      "id": "data-science",
+      "titulo": "Data Science Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/DataScience Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "data-science"
+    },
+    {
+      "id": "design-de-logos",
+      "titulo": "Design de logos: do conceito à apresentação",
+      "instituicao": "Domestika",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "pago",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Design/Logo Design/Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "design-grafico"
+    },
+    {
+      "id": "digital-marketing",
+      "titulo": "Digital Marketing Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Digital Marketing Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "marketing-digital"
+    },
+    {
+      "id": "digital-marketing-avancado",
+      "titulo": "Digital Marketing Advanced Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Advanced Digital Marketing Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "marketing-digital"
+    },
+    {
+      "id": "edtech-hackathon-2024",
+      "titulo": "Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)",
+      "instituicao": "Goethe-Institut / DWIH São Paulo",
+      "area": "outros",
+      "natureza": "E",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Competitions/Certificado_EdTechHackathon.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "08–10/08/2024",
+      "subcategoria": "hackathon/edtech"
+    },
+    {
+      "id": "english-for-it-1",
+      "titulo": "English for IT 1",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "outros",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "statement-of-achievement (credencial de estudante)",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Languages/English/English_For_IT_Certification.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "idiomas/ingles"
+    },
+    {
+      "id": "english-for-it-2",
+      "titulo": "English for IT 2",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "outros",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "statement-of-achievement (credencial de estudante)",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Languages/English/Advanced_English_For_IT_Certification.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "idiomas/ingles"
+    },
+    {
+      "id": "especializacao-design-grafico",
+      "titulo": "Especialização em Design Gráfico e Comunicação Visual",
+      "instituicao": "Domestika",
+      "area": "marketing-design",
+      "natureza": "B",
+      "idioma": "pt",
+      "custo": "pago",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Design/Design Gráfico/certificate.pdf",
+        "Course Certificates/Design/Design Gráfico/Graphic Design - Certificate.png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "design-grafico"
+    },
+    {
+      "id": "ethical-genai-microsoft",
+      "titulo": "Ethical and Regulatory Implications of Generative AI",
+      "instituicao": "Microsoft / Coursera",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Ethics/EthicInAI.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "etica-em-ia"
+    },
+    {
+      "id": "ethical-hacker-cisco",
+      "titulo": "Ethical Hacker",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificate-of-course-completion",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacker.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ethical-hacking"
+    },
+    {
+      "id": "ethical-hacking",
+      "titulo": "Ethical Hacking Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacking.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ethical-hacking"
+    },
+    {
+      "id": "ethical-hacking-e-cybersecurity",
+      "titulo": "Ethical Hacking & CyberSecurity",
+      "instituicao": "HackerX",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacking & CyberSecurity.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ethical-hacking"
+    },
+    {
+      "id": "execucao-de-alta-performance",
+      "titulo": "Execução de Alta Performance",
+      "instituicao": "Fundação Estudar",
+      "area": "outros",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Execucao-de-alta-performance/Execucao-de-alta-performance-certificado.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "2h30",
+      "subcategoria": "produtividade"
+    },
+    {
+      "id": "financas",
+      "titulo": "Trilha de Conhecimento Finanças",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "outros",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-trilha",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Finances/Finances Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "40 horas",
+      "subcategoria": "financas"
+    },
+    {
+      "id": "fluencia-bing-chat",
+      "titulo": "5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "dados-ia",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Certificado 4 - fluencIA.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "fluencia-em-ia"
+    },
+    {
+      "id": "fluencia-copilot",
+      "titulo": "7. Copilot (fluencIA — módulo 6/6)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "dados-ia",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Certificado 6 - fluencIA.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "fluencia-em-ia"
+    },
+    {
+      "id": "fluencia-etica-em-ia",
+      "titulo": "6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "dados-ia",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Certificado 5 - fluencIA.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "fluencia-em-ia"
+    },
+    {
+      "id": "fluencia-evolucao-buscas-online",
+      "titulo": "4. A evolução das buscas on-line (fluencIA — módulo 3/6)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "dados-ia",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Certificado 3 - fluencIA.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "fluencia-em-ia"
+    },
+    {
+      "id": "fluencia-ia-generativa",
+      "titulo": "3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "dados-ia",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Certificado 2 - fluencIA.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "fluencia-em-ia"
+    },
+    {
+      "id": "fluencia-inteligencia-artificial",
+      "titulo": "2. Inteligência Artificial (fluencIA — módulo 1/6)",
+      "instituicao": "Escola do Trabalhador 4.0 (MTE/Microsoft)",
+      "area": "dados-ia",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Certificado 1 - fluencIA.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "30 minutos",
+      "subcategoria": "fluencia-em-ia"
+    },
+    {
+      "id": "foundations-of-project-management",
+      "titulo": "Foundations of Project Management",
+      "instituicao": "Google / Coursera",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Project Management/Coursera 05V16BSDJRW6.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "gestao-de-projetos"
+    },
+    {
+      "id": "fundamentos-data-science-e-ia",
+      "titulo": "Fundamentos de Data Science e Inteligência Artificial",
+      "instituicao": "Data Science Academy",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "pago",
+      "certificado": "certificado-de-conclusao-verificavel",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/DataScience & AI.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "24 horas",
+      "subcategoria": "data-science"
+    },
+    {
+      "id": "fundamentos-de-programacao",
+      "titulo": "Fundamentals Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Programming-in-general/Fundamentals.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "fundamentos"
+    },
+    {
+      "id": "fundamentos-engenharia-de-dados",
+      "titulo": "Fundamentos de Engenharia de Dados",
+      "instituicao": "Data Science Academy",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "pago",
+      "certificado": "certificado-de-conclusao-verificavel",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/Data Engineering.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "24 horas",
+      "subcategoria": "data-engineering"
+    },
+    {
+      "id": "genai-for-everyone",
+      "titulo": "GenAI for Everyone",
+      "instituicao": "Starweaver / Coursera",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/IAForEveryone.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia-generativa"
+    },
+    {
+      "id": "genai-in-data-analytics",
+      "titulo": "GenAI in Data Analytics",
+      "instituicao": "Meta / Coursera",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/GenAIDataAnalytics.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia-generativa/dados"
+    },
+    {
+      "id": "genai-in-practice",
+      "titulo": "Generative AI in Practice",
+      "instituicao": "SoloLearn",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Generative_AI/Generative_AI_Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia-generativa"
+    },
+    {
+      "id": "google-ads-measurement",
+      "titulo": "Google Ads Measurement Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Ads/Google Ads Measurement Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "google-ads"
+    },
+    {
+      "id": "google-ai-professional-certificate",
+      "titulo": "Google AI Professional Certificate",
+      "instituicao": "Google / Coursera",
+      "area": "dados-ia",
+      "natureza": "A",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-profissional-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/GoogleAI.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "8 cursos",
+      "subcategoria": "ia"
+    },
+    {
+      "id": "google-display-ads",
+      "titulo": "Google Display Ads Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Ads/Google Display Ads Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "google-ads"
+    },
+    {
+      "id": "google-shopping-ads",
+      "titulo": "Google Shopping Ads Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Ads/Google Shopping Ads Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "google-ads"
+    },
+    {
+      "id": "google-video-ads",
+      "titulo": "Google Video Ads Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Ads/Google Video Ads Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "google-ads"
+    },
+    {
+      "id": "growth-hacking",
+      "titulo": "Growth Hacking Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Growth Hacking/Growth-Hacking.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "growth"
+    },
+    {
+      "id": "hackasun-2024",
+      "titulo": "HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)",
+      "instituicao": "Prefeitura Municipal de Assaí/PR",
+      "area": "programacao",
+      "natureza": "E",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao-vencedor",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Competitions/Certificado_Categoria_02_André.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "hackathon"
+    },
+    {
+      "id": "hacking-avancado",
+      "titulo": "Hacking Advanced Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Ethical Hacking/Advanced Ethical Hacking Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ethical-hacking"
+    },
+    {
+      "id": "how-to-manage-a-remote-team",
+      "titulo": "How to Manage a Remote Team",
+      "instituicao": "GitLab / Coursera",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/ManageTeam.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "lideranca"
+    },
+    {
+      "id": "html",
+      "titulo": "HTML Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/HTML.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "html"
+    },
+    {
+      "id": "imersao-frontend-alura",
+      "titulo": "Imersão Front-End",
+      "instituicao": "Alura",
+      "area": "web",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/palestras e imersões/Alura - Imersão Front End Certificado.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "imersao"
+    },
+    {
+      "id": "inteligencia-emocional-pratica",
+      "titulo": "Inteligência Emocional na Prática",
+      "instituicao": "Fundação Estudar",
+      "area": "outros",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/InteligenciaEmocional/InteligenciaEmocional.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "6 horas",
+      "subcategoria": "inteligencia-emocional"
+    },
+    {
+      "id": "inteligencia-emocional-trilha",
+      "titulo": "Trilha de Conhecimento Inteligência Emocional",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "outros",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-trilha",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/InteligenciaEmocional/Emotional_Intelligence_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "24 horas",
+      "subcategoria": "inteligencia-emocional"
+    },
+    {
+      "id": "intro-data-management-meta",
+      "titulo": "Introduction to Data Management",
+      "instituicao": "Meta / Coursera",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/DataManagement.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "gestao-de-dados"
+    },
+    {
+      "id": "intro-generative-ai-google",
+      "titulo": "Introduction to Generative AI",
+      "instituicao": "Google Cloud / Coursera",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Generative_AI/IntroToGenAIGoogle.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia-generativa"
+    },
+    {
+      "id": "intro-llms",
+      "titulo": "Introduction to LLMs",
+      "instituicao": "SoloLearn",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Prompt/LLM_Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "llms"
+    },
+    {
+      "id": "ipv4-e-networking",
+      "titulo": "IPv4 & Networking Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/Redes/IPv4 & Networking.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "redes"
+    },
+    {
+      "id": "it-basics",
+      "titulo": "IT Basics Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "outros",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/TI/IT-Basics.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "fundamentos-de-ti"
+    },
+    {
+      "id": "javascript",
+      "titulo": "JavaScript Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/Javascript/certificate.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "javascript"
+    },
+    {
+      "id": "javascript-algorithms-e-estruturas-de-dados",
+      "titulo": "JavaScript Algorithms and Data Structures (Beta)",
+      "instituicao": "freeCodeCamp",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificacao-de-desenvolvedor",
+      "url": "https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8",
+      "status": "verificado",
+      "origem": [
+        "Course Certificates/Front-End/Javascript/certificate (2).png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "aproximadamente 300 horas",
+      "subcategoria": "algoritmos"
+    },
+    {
+      "id": "javascript-avancado",
+      "titulo": "JavaScript Advanced Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/Javascript/Javascript-Advanced.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "javascript"
+    },
+    {
+      "id": "javascript-essentials-1",
+      "titulo": "JavaScript Essentials 1",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "statement-of-achievement (credencial de estudante)",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/Javascript/JavaScript_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "javascript"
+    },
+    {
+      "id": "javascript-essentials-2",
+      "titulo": "JavaScript Essentials 2",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "statement-of-achievement (credencial de estudante)",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/Javascript/JavaScript_Certification.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "javascript"
+    },
+    {
+      "id": "javascript-mimo",
+      "titulo": "JavaScript",
+      "instituicao": "MIMO",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/Javascript/certificado Javascript - MIMO.jpg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "javascript"
+    },
+    {
+      "id": "junior-cybersecurity-analyst",
+      "titulo": "Junior Cybersecurity Analyst (career path)",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "seguranca-redes",
+      "natureza": "B",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificate-of-completion",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Ethical Hacking/Junior CyberSecurity Analyst.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "cybersecurity/carreira"
+    },
+    {
+      "id": "learn-html-codeliber",
+      "titulo": "Learn HTML",
+      "instituicao": "Codeliber",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/certificado HTML.png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "html"
+    },
+    {
+      "id": "learn-js-codeliber",
+      "titulo": "JS Course (Learn JS)",
+      "instituicao": "Codeliber",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/Javascript/certificate.png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "javascript"
+    },
+    {
+      "id": "machine-learning",
+      "titulo": "Machine Learning Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Machine Learning.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "machine-learning"
+    },
+    {
+      "id": "make-your-own-cryptocurrency",
+      "titulo": "Make Your Own Cryptocurrency Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/BlockChain/Cryptocurrency.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "blockchain/criptomoedas"
+    },
+    {
+      "id": "mapa-dev-guia",
+      "titulo": "MAPA.dev — guia de estudos do zero ao primeiro emprego em programação",
+      "instituicao": "Dev em Dobro",
+      "area": "programacao",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "material-de-estudo-sem-certificado",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/palestras e imersões/MAPADEV.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "guia/roadmap"
+    },
+    {
+      "id": "minicurso-python-utfpr",
+      "titulo": "Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)",
+      "instituicao": "UTFPR — Campus Cornélio Procópio",
+      "area": "programacao",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Python/Machine Learning/NumPy & PyPandas.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "8 horas",
+      "subcategoria": "python"
+    },
+    {
+      "id": "network-technician",
+      "titulo": "Network Technician (career path)",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "seguranca-redes",
+      "natureza": "B",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificate-of-completion",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/Redes/Network Technician.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "redes/carreira"
+    },
+    {
+      "id": "nextjs",
+      "titulo": "Next.js Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/Javascript Framework/Next.js/Next.js Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "nextjs"
+    },
+    {
+      "id": "nfts",
+      "titulo": "NFTs: Make Your Own NFT Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/BlockChain/NFT.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "blockchain/nft"
+    },
+    {
+      "id": "osint-gathering-information",
+      "titulo": "Gathering Information (OSINT)",
+      "instituicao": "HackerX",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Ethical Hacking/OSINT/Gathering Information Certificate.png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "osint"
+    },
+    {
+      "id": "palestra-secomp-ia",
+      "titulo": "Palestra \"Desvendando a Inteligência Artificial: Da Promessa à Realidade\"",
+      "instituicao": "UTFPR — Campus Cornélio Procópio",
+      "area": "dados-ia",
+      "natureza": "E",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Complementary Hours/Cultural/Certificado Palestra_ Desvendando a Inteligência Artificial_ Da Promessa à Realidade (André Antônio da Silva Queiroz).pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "1h30",
+      "subcategoria": "palestra"
+    },
+    {
+      "id": "podcast-vendas-enterprise-econodata",
+      "titulo": "Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas",
+      "instituicao": "Econodata",
+      "area": "produto-gestao",
+      "natureza": "E",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Sell/How to win big clients and accelerate your company’s growth.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "1 hora",
+      "subcategoria": "vendas/podcast"
+    },
+    {
+      "id": "project-planning-with-ai",
+      "titulo": "Project Planning with AI",
+      "instituicao": "SoloLearn",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Prompt/Project_Planning_With_AI_Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ia-aplicada"
+    },
+    {
+      "id": "prompt-engineering",
+      "titulo": "Prompt Engineering",
+      "instituicao": "SoloLearn",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Prompt/Prompt_Engineering_Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "prompt-engineering"
+    },
+    {
+      "id": "python",
+      "titulo": "Python Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Python/Python Main/Python.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "python"
+    },
+    {
+      "id": "python-3",
+      "titulo": "Python 3 Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Python/Python Main/Python 3.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "python"
+    },
+    {
+      "id": "python-essentials-1",
+      "titulo": "Python Essentials 1",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "statement-of-achievement (credencial de estudante)",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Python/Python Main/Python_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "python"
+    },
+    {
+      "id": "python-essentials-2",
+      "titulo": "Python Essentials 2",
+      "instituicao": "Cisco Networking Academy / OpenEDG",
+      "area": "programacao",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "statement-of-achievement (credencial de estudante)",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Python/Python Main/PythonAdvanced_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "python"
+    },
+    {
+      "id": "rdbms",
+      "titulo": "RDBMS Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/RDBMS Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "bancos-de-dados"
+    },
+    {
+      "id": "react",
+      "titulo": "React Development Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/Javascript Framework/React/React.js Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "react"
+    },
+    {
+      "id": "responsive-web-design",
+      "titulo": "Responsive Web Design",
+      "instituicao": "freeCodeCamp",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificacao-de-desenvolvedor",
+      "url": "https://freecodecamp.org/certification/777SevenSeven/responsive-web-design",
+      "status": "verificado",
+      "origem": [
+        "Course Certificates/Front-End/HTML-CSS/Captura de tela 2024-01-03 225810.png"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "html/css"
+    },
+    {
+      "id": "robotic-process-automation",
+      "titulo": "Robotic Process Automation Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Robotic Process Automation.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "automacao"
+    },
+    {
+      "id": "sass",
+      "titulo": "SASS Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/CSS Pre-processor and framework/Sass.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "pre-processadores-css"
+    },
+    {
+      "id": "secure-your-cloud-data",
+      "titulo": "Secure your Cloud Data",
+      "instituicao": "Microsoft / Coursera",
+      "area": "cloud",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso-coursera",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Cloud/Azure/MicrosoftCloudSecure.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "seguranca-em-cloud"
+    },
+    {
+      "id": "seguranca-da-informacao",
+      "titulo": "Trilha de Conhecimento Segurança da Informação",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "seguranca-redes",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-trilha",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/IT/CyberSecurity/Certificado_Segurança_da_Informacao_Bradesco.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "14 horas",
+      "subcategoria": "seguranca-da-informacao"
+    },
+    {
+      "id": "semana-zero-ao-programador",
+      "titulo": "Semana do Zero ao Programador Contratado",
+      "instituicao": "Dev em Dobro",
+      "area": "web",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/palestras e imersões/Certificado DevEmDobro.jpeg",
+        "Course Certificates/Front-End/palestras e imersões/Certificado DevEmDobro.jpeg.jfif"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "10 horas",
+      "subcategoria": "imersao/html-css-js"
+    },
+    {
+      "id": "seo",
+      "titulo": "SEO Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/SEO/SEO Certificate Programming Hub.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "seo"
+    },
+    {
+      "id": "seo-with-ai",
+      "titulo": "SEO with AI",
+      "instituicao": "SoloLearn",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Prompt/SEO_With_AI.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "seo/ia"
+    },
+    {
+      "id": "social-media-marketing",
+      "titulo": "Social Media Marketing Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Marketing/Marketing Digital/Social Media/Social Media Marketing Certification.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "redes-sociais"
+    },
+    {
+      "id": "social-media-marketing-with-ai",
+      "titulo": "Social Media Marketing with AI",
+      "instituicao": "SoloLearn",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "conteudo-gratuito-certificado-pago",
+      "certificado": "certificado-de-curso",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/AI/Prompt/Social_Media_Marketing_With_AI.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "redes-sociais/ia"
+    },
+    {
+      "id": "software-engineering",
+      "titulo": "Software Engineering Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "engenharia-software",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Software/Software-Engineering/Software-Engineering.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "engenharia-de-software"
+    },
+    {
+      "id": "software-testing",
+      "titulo": "Software Testing Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "engenharia-software",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Software/QA/Software Testing.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "qa"
+    },
+    {
+      "id": "sql",
+      "titulo": "SQL Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "dados-ia",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Data/SQL.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "sql"
+    },
+    {
+      "id": "storytelling-de-impacto",
+      "titulo": "Storytelling de Impacto",
+      "instituicao": "Fundação Estudar",
+      "area": "outros",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/StoryTelling/StoryTelling.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "4 horas",
+      "subcategoria": "comunicacao"
+    },
+    {
+      "id": "sustentabilidade-em-tecnologia",
+      "titulo": "Fundamentos da Sustentabilidade em Tecnologia",
+      "instituicao": "Escola do Trabalhador 4.0 / INCO Academy",
+      "area": "outros",
+      "natureza": "D",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Sustentability/Sustentabilidade-Tecnologica.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "3 horas",
+      "subcategoria": "sustentabilidade"
+    },
+    {
+      "id": "transformacao-digital-e-inovacao",
+      "titulo": "Trilha de Conhecimento Transformação Digital e Inovação",
+      "instituicao": "Fundação Bradesco — Escola Virtual",
+      "area": "produto-gestao",
+      "natureza": "C",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-trilha",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Personal-Improvement/Innovation/Innovation_Certificate.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "34 horas",
+      "subcategoria": "inovacao"
+    },
+    {
+      "id": "ui-ux",
+      "titulo": "UI/Ux Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "marketing-design",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Front-End/UIUX/UI-UX/certificate.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "ui-ux"
+    },
+    {
+      "id": "utfgame-jam-2024",
+      "titulo": "VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos",
+      "instituicao": "UTFPR — Campus Cornélio Procópio",
+      "area": "programacao",
+      "natureza": "E",
+      "idioma": "pt",
+      "custo": "gratuito",
+      "certificado": "certificado-de-participacao-vencedor",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Complementary Hours/Cultural/Certificado VI UTFGAME Jam_ André Antônio da Silva Queiroz.pdf"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "duracao": "22 horas",
+      "subcategoria": "game-jam"
+    },
+    {
+      "id": "wordpress",
+      "titulo": "WordPress Development Certification Course",
+      "instituicao": "Programming Hub",
+      "area": "web",
+      "natureza": "C",
+      "idioma": "en",
+      "custo": "gratuito",
+      "certificado": "certificado-de-conclusao",
+      "url": null,
+      "status": "a-verificar",
+      "origem": [
+        "Course Certificates/Web Development/CMS/Wordpress/Wordpress.jpeg"
+      ],
+      "verificado_em": "2026-12-12",
+      "concluido_por_mim": true,
+      "subcategoria": "cms"
+    }
+  ]
+}

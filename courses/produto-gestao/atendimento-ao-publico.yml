@@ -1,0 +1,16 @@
+id: atendimento-ao-publico
+titulo: "Atendimento ao Público"
+instituicao: "Fundação Bradesco — Escola Virtual"
+area: produto-gestao
+natureza: C
+idioma: pt
+custo: gratuito
+certificado: "certificado-de-curso"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Personal-Improvement/Clients/Atendimento_Ao_Cliente_Certificado.pdf"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+duracao: "10 horas"
+subcategoria: atendimento

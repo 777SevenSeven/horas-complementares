@@ -1,0 +1,15 @@
+id: angular
+titulo: "Angular"
+instituicao: "SoloLearn"
+area: web
+natureza: C
+idioma: en
+custo: conteudo-gratuito-certificado-pago
+certificado: "certificado-de-curso"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Web Development/Javascript Framework/Angular/Angular_Certification.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: angular

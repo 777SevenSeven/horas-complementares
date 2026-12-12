@@ -1,0 +1,15 @@
+id: osint-gathering-information
+titulo: "Gathering Information (OSINT)"
+instituicao: "HackerX"
+area: seguranca-redes
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/IT/CyberSecurity/Ethical Hacking/OSINT/Gathering Information Certificate.png"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: osint

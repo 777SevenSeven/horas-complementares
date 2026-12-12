@@ -1,0 +1,66 @@
+# Esquema do registro
+
+Cada curso é um arquivo YAML em `courses/<area>/<slug>.yml`. Este
+documento descreve os campos.
+
+## Campos obrigatórios
+
+| Campo | Tipo | Descrição |
+|---|---|---|
+| `id` | string | Slug único em kebab-case; igual ao nome do arquivo (sem `.yml`). |
+| `titulo` | string | Nome do curso como a instituição publicou. |
+| `instituicao` | string | Instituição ou plataforma emissora. |
+| `area` | string | Área principal: `programacao`, `web`, `dados-ia`, `seguranca-redes`, `cloud`, `engenharia-software`, `produto-gestao`, `marketing-design`, `outros`. |
+| `natureza` | string | `A` (certificação profissional de mercado), `B` (especialização/formação longa), `C` (curso técnico ou MOOC com programa e avaliação), `D` (workshop, bootcamp ou imersão), `E` (palestra, webinar ou evento pontual). |
+| `idioma` | string | Idioma do curso: `pt`, `en`, `es`, `desconhecido`. |
+| `custo` | string | `gratuito`, `pago` ou `conteudo-gratuito-certificado-pago`. |
+| `certificado` | string | Natureza do certificado emitido (ex.: `certificado-de-conclusao`, `certificado-de-participacao`, `statement-of-achievement`). |
+| `url` | string ou null | Link oficial do curso ou de verificação. `null` quando não confirmado. |
+| `status` | string | `a-verificar` ou `verificado`. |
+| `origem` | lista de strings | Arquivos-fonte do acervo local (proveniência; não commitados). |
+| `verificado_em` | data | Data AAAA-MM-DD em que os metadados foram conferidos. |
+
+## Campos opcionais
+
+Preencher somente quando a informação estiver no documento ou na página
+oficial. Na dúvida, omitir ou usar `desconhecido`.
+
+| Campo | Tipo | Descrição |
+|---|---|---|
+| `duracao` | string | Carga horária ou extensão (ex.: `24 horas`, `30 minutos`, `8 cursos`). |
+| `nivel` | string | Nível declarado (iniciante, intermediário, avançado). |
+| `modalidade` | string | `online`, `presencial`, `hibrido`, `desconhecido`. |
+| `subcategoria` | string | Refinamento livre dentro da área (ex.: `react`, `seo`, `ethical-hacking`). |
+| `preparatorio_para` | string | O que a formação prepara (ex.: certificação, cargo, prova). |
+| `avaliacao_pratica` | string | Como a avaliação prática acontece. |
+| `laboratorio` | boolean | Indica se há laboratório/ambiente prático. |
+| `certificado_verificavel` | boolean | Indica se o certificado tem verificação online. |
+| `pre_requisitos` | string | Pré-requisitos declarados. |
+| `concluido_por_mim` | boolean | `true` quando o mantenedor concluiu a formação. |
+
+## Exemplo
+
+```yaml
+id: python-essentials-1
+titulo: Python Essentials 1
+instituicao: Cisco Networking Academy / OpenEDG
+area: programacao
+natureza: C
+idioma: en
+custo: gratuito
+certificado: statement-of-achievement (credencial de estudante)
+url: null
+status: a-verificar
+origem:
+  - Course Certificates/Python/Python Main/Python_Certificate.pdf
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: python
+```
+
+## Regras
+
+- Nunca incluir nome completo, códigos de verificação, QR codes, datas de
+  nascimento ou imagens de certificado.
+- Índices (`CATALOG.md`, `catalog.json`) são gerados por
+  `tools/build_catalog.py` — não editar manualmente.

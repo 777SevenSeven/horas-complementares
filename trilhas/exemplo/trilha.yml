@@ -1,0 +1,14 @@
+id: front-end-do-zero
+titulo: Front-end do zero
+descricao: Caminho sugerido para quem quer horas complementares e base em front-end.
+passos:
+  - curso: html
+    area: web
+  - curso: css
+    area: web
+  - curso: javascript
+    area: web
+  - curso: responsive-web-design
+    area: web
+  - curso: javascript-algorithms-e-estruturas-de-dados
+    area: programacao

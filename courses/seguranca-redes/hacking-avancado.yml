@@ -1,0 +1,15 @@
+id: hacking-avancado
+titulo: "Hacking Advanced Certification Course"
+instituicao: "Programming Hub"
+area: seguranca-redes
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/IT/CyberSecurity/Ethical Hacking/Advanced Ethical Hacking Certification.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: ethical-hacking

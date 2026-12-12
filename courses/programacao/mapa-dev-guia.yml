@@ -1,0 +1,15 @@
+id: mapa-dev-guia
+titulo: "MAPA.dev — guia de estudos do zero ao primeiro emprego em programação"
+instituicao: "Dev em Dobro"
+area: programacao
+natureza: D
+idioma: pt
+custo: gratuito
+certificado: "material-de-estudo-sem-certificado"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Front-End/palestras e imersões/MAPADEV.pdf"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: guia/roadmap

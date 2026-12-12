@@ -1,0 +1,15 @@
+id: python-3
+titulo: "Python 3 Certification Course"
+instituicao: "Programming Hub"
+area: programacao
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Python/Python Main/Python 3.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: python

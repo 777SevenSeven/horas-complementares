@@ -1,0 +1,15 @@
+id: chatgpt
+titulo: "ChatGPT Certification Course"
+instituicao: "Programming Hub"
+area: dados-ia
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/AI/ChatGPT.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: ia-generativa
