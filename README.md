@@ -2,6 +2,13 @@
 
 **Catálogo aberto de formação em tecnologia.**
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
+[![Cursos](https://img.shields.io/badge/cursos-108-informational)](CATALOG.md)
+[![Eventos](https://img.shields.io/badge/eventos-5-informational)](events/)
+[![Instituições](https://img.shields.io/badge/instituições-25-informational)](companies/)
+[![Badges](https://img.shields.io/badge/badges_Credly-20-informational)](badges/)
+[![Idioma](https://img.shields.io/badge/idioma-Português-green)](#)
+
 Um índice colaborativo de cursos, especializações, bootcamps, palestras e
 eventos de tecnologia — com instituição, custo, duração, natureza do
 certificado e link oficial. Pensado para quem precisa de **horas
@@ -23,6 +30,43 @@ currículo, mudando de área ou buscando uma especialização.
 | Conteúdo grátis, certificado pago | 17 |
 | Pagos | 4 |
 
+## Qualidade dos dados
+
+| Indicador | Valor |
+|---|---|
+| Registros verificados (link oficial confirmado) | 2 |
+| Aguardando verificação | 111 |
+| Com duração informada | 32 |
+
+## Explore o catálogo
+
+| Área | Cursos | Índice |
+|---|---:|---|
+| Dados e IA | 27 | [explorar](collections/areas/dados-ia.md) |
+| Web | 20 | [explorar](collections/areas/web.md) |
+| Segurança e redes | 17 | [explorar](collections/areas/seguranca-redes.md) |
+| Marketing e design | 14 | [explorar](collections/areas/marketing-design.md) |
+| Outros | 10 | [explorar](collections/areas/outros.md) |
+| Programação | 8 | [explorar](collections/areas/programacao.md) |
+| Produto e gestão | 6 | [explorar](collections/areas/produto-gestao.md) |
+| Cloud | 4 | [explorar](collections/areas/cloud.md) |
+| Engenharia de software | 2 | [explorar](collections/areas/engenharia-software.md) |
+
+Outros recortes: [por custo](collections/custos/) ·
+[por duração](collections/duracao/) · [por idioma](collections/idiomas/) ·
+[eventos](collections/eventos/) · [trilhas](collections/trilhas/)
+
+## Destaques
+
+- **Google AI Professional Certificate** (natureza `A`) —
+  [registro](courses/google/conteudo-gratuito-certificado-pago/google-ai-professional-certificate/README.md)
+- **Especialização em Design Gráfico** (Domestika, natureza `B`) —
+  [registro](courses/domestika/pago/especializacao-design-grafico/README.md)
+- **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
+  [registro](courses/digital-innovation-one/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
+- **HackaSun 2024** — 1º lugar, Categoria 02 —
+  [evento](events/hackasun-2024/README.md)
+
 ## Navegação rápida
 
 - [`CATALOG.md`](CATALOG.md) — todos os cursos e eventos
@@ -30,34 +74,7 @@ currículo, mudando de área ou buscando uma especialização.
 - [`courses/`](courses/) — formações por instituição e custo
 - [`events/`](events/) — palestras, hackathons e eventos
 - [`companies/`](companies/) — formações por instituição
-- [`collections/`](collections/) — recortes por área, custo, duração,
-  idioma, eventos e trilhas
 - [`badges/`](badges/) — badges digitais (Credly)
-
-## Áreas de conhecimento
-
-`dados-ia` (27) · `web` (20) · `seguranca-redes` (17) ·
-`marketing-design` (14) · `outros` (10) · `programacao` (8) ·
-`produto-gestao` (6) · `cloud` (4) · `engenharia-software` (2)
-
-Detalhes em [`collections/areas/`](collections/areas/).
-
-## Instituições
-
-Programming Hub · Programming Hero · HackerX · SoloLearn · Cisco
-Networking Academy/OpenEDG · Google · Microsoft · Meta · GitLab ·
-Starweaver · Domestika · Data Science Academy · Fundação Bradesco ·
-Fundação Estudar · Escola do Trabalhador 4.0 · UTFPR · Alura ·
-Dev em Dobro · Digital Innovation One · Econodata · Prefeitura de Assaí ·
-Goethe-Institut/DWIH · freeCodeCamp · Codeliber · MIMO
-
-Lista completa em [`companies/`](companies/).
-
-## Gratuitos e pagos
-
-- [`collections/custos/gratuito.md`](collections/custos/gratuito.md) — 87
-- [`collections/custos/conteudo-gratuito-certificado-pago.md`](collections/custos/conteudo-gratuito-certificado-pago.md) — 17
-- [`collections/custos/pago.md`](collections/custos/pago.md) — 4
 
 ## Estrutura
 
@@ -104,6 +121,20 @@ CONTRIBUTING.md   como contribuir
 - `a-verificar` — registro extraído de documento local; falta confirmar a
   URL oficial.
 - `verificado` — link oficial confirmado.
+
+## Desenvolvimento
+
+Requisitos: Python 3.10+ e PyYAML.
+
+```bash
+pip install pyyaml
+
+# regenera CATALOG.md, catalog.json, companies/ e collections/
+python scripts/build_catalog.py
+
+# importa badges do perfil público do Credly (opcional)
+python scripts/import_credly.py
+```
 
 ## Como contribuir
 
