@@ -11,13 +11,28 @@ currículo, mudando de área ou buscando uma especialização.
 > Participação em palestra ou evento **não equivale** a certificação
 > profissional. O campo `natureza` de cada registro deixa isso explícito.
 
-## Como usar
+## Estrutura
 
-- Navegue pelo [`CATALOG.md`](CATALOG.md) ou consulte [`catalog.json`](catalog.json).
-- Cada curso é um arquivo YAML em `courses/<area>/<slug>.yml` — a fonte da
-  verdade do catálogo.
-- Filtre por `area`, `natureza`, `custo`, `idioma`, `instituicao` e
-  `status`.
+```
+courses/<instituicao>/<custo>/<curso>/
+    README.md        apresentação amigável do curso
+    metadata.yml     dados estruturados (fonte da verdade)
+    links.md         links oficiais
+
+companies/<instituicao>/README.md   diretório de instituições
+collections/                        índices navegáveis gerados
+    areas/    custos/    duracao/    idiomas/    trilhas/
+CATALOG.md        índice geral por área (gerado)
+catalog.json      catálogo completo em JSON (gerado)
+```
+
+### Custo (subpasta de `courses/`)
+
+| Pasta | Significado |
+|---|---|
+| `gratuito` | curso e certificado sem custo |
+| `pago` | há custo para cursar e/ou certificado |
+| `conteudo-gratuito-certificado-pago` | conteúdo auditável grátis; certificado exige pagamento |
 
 ### Natureza da formação
 
@@ -29,36 +44,31 @@ currículo, mudando de área ou buscando uma especialização.
 | `D` | workshop, bootcamp ou imersão |
 | `E` | palestra, webinar ou evento pontual |
 
-### Custo
-
-| Valor | Significado |
-|---|---|
-| `gratuito` | curso e certificado sem custo |
-| `pago` | há custo para cursar e/ou certificado |
-| `conteudo-gratuito-certificado-pago` | conteúdo auditável grátis; certificado exige pagamento |
-
 ### Status
 
 - `a-verificar` — registro extraído de documento local; falta confirmar a
   URL oficial.
 - `verificado` — link oficial confirmado.
 
-## Áreas
+## Navegar
 
-`programacao` · `web` · `dados-ia` · `seguranca-redes` · `cloud` ·
-`engenharia-software` · `produto-gestao` · `marketing-design` · `outros`
+- [`CATALOG.md`](CATALOG.md) — todos os cursos por área.
+- [`companies/`](companies/) — formações agrupadas por instituição.
+- [`collections/`](collections/) — recortes por área, custo, duração,
+  idioma e trilhas de estudo.
+- [`catalog.json`](catalog.json) — dados completos para filtragem.
 
 ## Contribuindo
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: um arquivo YAML por curso
-em `courses/<area>/`, sem PDFs, prints ou dados pessoais. Índices
-(`CATALOG.md`, `catalog.json`) são gerados — nunca editados à mão.
+Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: uma pasta por curso em
+`courses/<instituicao>/<custo>/<curso>/`, sem PDFs, prints ou dados
+pessoais. Índices são gerados — nunca editados à mão.
 
 ## Licença
 
 O catálogo (curadoria, textos e metadados) é licenciado sob
-[CC BY 4.0](LICENSE). Modelos de certificado das instituições **não** fazem
-parte do repositório.
+[CC BY 4.0](LICENSE). Certificados e modelos das instituições **não**
+fazem parte do repositório.
 
 ## Privacidade
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Gera CATALOG.md e catalog.json a partir dos registros em courses/.
+"""Gera CATALOG.md e catalog.json a partir de courses/**/metadata.yml.
 
 Uso:  python tools/build_catalog.py
 Requer: PyYAML (pip install pyyaml)
@@ -22,14 +22,14 @@ AREAS = {"programacao", "web", "dados-ia", "seguranca-redes", "cloud",
 NATUREZAS = {"A", "B", "C", "D", "E"}
 CUSTOS = {"gratuito", "pago", "conteudo-gratuito-certificado-pago"}
 STATUS = {"a-verificar", "verificado"}
+CUSTO_DIRS = {"gratuito", "pago", "conteudo-gratuito-certificado-pago", "desconhecido"}
 
 
 def load_records():
-    records = []
-    errors = []
+    records, errors = [], []
     for dirpath, _, files in os.walk(COURSES):
         for fn in sorted(files):
-            if not fn.endswith(".yml"):
+            if fn != "metadata.yml":
                 continue
             path = os.path.join(dirpath, fn)
             rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
@@ -45,8 +45,6 @@ def load_records():
             for field in REQUIRED:
                 if field not in rec:
                     errors.append(f"{rel}: campo obrigatório ausente: {field}")
-            if rec.get("id") != fn[:-4]:
-                errors.append(f"{rel}: id '{rec.get('id')}' difere do nome do arquivo")
             if rec.get("area") not in AREAS:
                 errors.append(f"{rel}: área inválida '{rec.get('area')}'")
             if rec.get("natureza") not in NATUREZAS:
@@ -55,14 +53,17 @@ def load_records():
                 errors.append(f"{rel}: custo inválido '{rec.get('custo')}'")
             if rec.get("status") not in STATUS:
                 errors.append(f"{rel}: status inválido '{rec.get('status')}'")
+            parts = rel.split("/")
+            if len(parts) != 5 or parts[2] not in CUSTO_DIRS or parts[3] != rec.get("id"):
+                errors.append(f"{rel}: caminho deve ser courses/<instituicao>/<custo>/<id>/metadata.yml")
             if rec.get("url") is None and rec.get("status") == "verificado":
                 errors.append(f"{rel}: status verificado sem url")
-            if errors and errors[-1].startswith(rel):
-                continue
             ve = rec.get("verificado_em")
             if hasattr(ve, "isoformat"):
                 rec["verificado_em"] = ve.isoformat()
-            rec["_arquivo"] = rel
+            rec["caminho"] = "/".join(parts[:-1]) + "/README.md"
+            rec["instituicao_dir"] = parts[1]
+            rec["custo_dir"] = parts[2]
             records.append(rec)
     if errors:
         for e in errors:
@@ -76,7 +77,10 @@ def build_catalog_md(records, generated):
         "# Catálogo",
         "",
         f"Índice gerado automaticamente em {generated}. Não edite à mão — "
-        "edite os arquivos em `courses/` e rode `tools/build_catalog.py`.",
+        "edite os `metadata.yml` em `courses/` e rode `tools/build_catalog.py`.",
+        "",
+        "Organização física: `courses/<instituicao>/<custo>/<curso>/` "
+        "(`gratuito`, `pago`, `conteudo-gratuito-certificado-pago`).",
         "",
     ]
     by_area = {}
@@ -87,10 +91,8 @@ def build_catalog_md(records, generated):
                   "| Curso | Instituição | Natureza | Custo | Status |",
                   "|---|---|---|---|---|"]
         for rec in sorted(by_area[area], key=lambda r: r["titulo"].lower()):
-            path = os.path.dirname(rec["_arquivo"]).split("/")[-1]
-            link = f"{path}/{rec['id']}.yml"
             lines.append(
-                f"| [{rec['titulo']}]({link}) | {rec['instituicao']} "
+                f"| [{rec['titulo']}]({rec['caminho']}) | {rec['instituicao']} "
                 f"| {rec['natureza']} | {rec['custo']} | {rec['status']} |")
         lines.append("")
     return "\n".join(lines)
@@ -103,7 +105,8 @@ def main():
     catalog = {
         "gerado_em": generated,
         "total": len(records),
-        "cursos": [{k: v for k, v in rec.items() if k != "_arquivo"}
+        "cursos": [{k: v for k, v in rec.items()
+                    if k not in ("_arquivo",)}
                    for rec in sorted(records, key=lambda r: r["id"])],
     }
     with open(os.path.join(ROOT, "catalog.json"), "w", encoding="utf-8", newline="\n") as f:

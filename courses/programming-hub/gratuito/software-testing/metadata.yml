@@ -1,0 +1,15 @@
+id: software-testing
+titulo: "Software Testing Certification Course"
+instituicao: "Programming Hub"
+area: engenharia-software
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Software/QA/Software Testing.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "qa"

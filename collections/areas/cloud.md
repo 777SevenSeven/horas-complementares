@@ -1,0 +1,12 @@
+# Área: cloud
+
+Formações catalogadas nesta área.
+
+## cloud
+
+| Formação | Instituição | Natureza | Status |
+|---|---|---|---|
+| [1. Conceitos básicos de IA generativa (Azure)](../../courses/escola-trabalhador-4-0/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
+| [2. Conceitos básicos do Serviço OpenAI do Azure](../../courses/escola-trabalhador-4-0/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
+| [3. Conceitos básicos da IA generativa responsável](../../courses/escola-trabalhador-4-0/gratuito/azure-ia-generativa-responsavel/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
+| [Secure your Cloud Data](../../courses/microsoft/conteudo-gratuito-certificado-pago/secure-your-cloud-data/README.md) | Microsoft / Coursera | C | a-verificar |

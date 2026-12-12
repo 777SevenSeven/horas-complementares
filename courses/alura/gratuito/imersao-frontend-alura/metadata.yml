@@ -1,0 +1,15 @@
+id: imersao-frontend-alura
+titulo: "Imersão Front-End"
+instituicao: "Alura"
+area: web
+natureza: D
+idioma: pt
+custo: gratuito
+certificado: "certificado-de-participacao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Front-End/palestras e imersões/Alura - Imersão Front End Certificado.pdf"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "imersao"

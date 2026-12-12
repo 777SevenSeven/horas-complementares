@@ -1,0 +1,15 @@
+id: rdbms
+titulo: "RDBMS Certification Course"
+instituicao: "Programming Hub"
+area: dados-ia
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Data/RDBMS Certification.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "bancos-de-dados"

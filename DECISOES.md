@@ -134,3 +134,27 @@ Modelos de certificado das empresas não entram no repositório.
 O Git local nasce com estas decisões escritas. Push só quando pedido. O
 primeiro commit inclui este registro em `DECISOES.md`. Nada vai para o
 GitHub remoto antes de autorização.
+
+## Adendo — biblioteca documental (reestruturação)
+
+O catálogo migrou de `courses/<area>/<slug>.yml` para uma biblioteca
+documental navegável:
+
+```
+courses/<instituicao>/<custo>/<curso>/
+    README.md        apresentação amigável do curso
+    metadata.yml     dados estruturados (fonte da verdade)
+    links.md         links oficiais
+```
+
+- A organização física é **instituição → custo → curso**. Área, natureza,
+  duração, idioma e status continuam sendo campos de filtro e índices
+  gerados, não pastas.
+- `companies/<instituicao>/README.md` funciona como diretório de
+  instituições, listando as formações catalogadas de cada uma.
+- `collections/` concentra índices navegáveis gerados: `areas/`, `custos/`,
+  `duracao/`, `idiomas/` e `trilhas/`.
+- **Certificados, PDFs e imagens continuam fora do Git** (decisão 3
+  mantida). Cada curso tem apenas metadados e links oficiais.
+- `catalog.json` e `CATALOG.md` seguem gerados por
+  `tools/build_catalog.py`.

@@ -1,0 +1,15 @@
+id: ethical-hacker-cisco
+titulo: "Ethical Hacker"
+instituicao: "Cisco Networking Academy / OpenEDG"
+area: seguranca-redes
+natureza: C
+idioma: en
+custo: gratuito
+certificado: "certificate-of-course-completion"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/IT/CyberSecurity/Ethical Hacking/Ethical Hacker.pdf"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "ethical-hacking"

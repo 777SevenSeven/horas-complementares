@@ -1,15 +1,21 @@
 # Esquema do registro
 
-Cada curso é um arquivo YAML em `courses/<area>/<slug>.yml`. Este
-documento descreve os campos.
+Cada curso é uma pasta em
+`courses/<instituicao>/<custo>/<curso>/` com três arquivos:
+
+- `metadata.yml` — dados estruturados (fonte da verdade)
+- `README.md` — apresentação amigável
+- `links.md` — links oficiais
+
+Este documento descreve os campos de `metadata.yml`.
 
 ## Campos obrigatórios
 
 | Campo | Tipo | Descrição |
 |---|---|---|
-| `id` | string | Slug único em kebab-case; igual ao nome do arquivo (sem `.yml`). |
+| `id` | string | Slug único em kebab-case; igual ao nome da pasta do curso. |
 | `titulo` | string | Nome do curso como a instituição publicou. |
-| `instituicao` | string | Instituição ou plataforma emissora. |
+| `instituicao` | string | Instituição ou plataforma emissora (como aparece no certificado). |
 | `area` | string | Área principal: `programacao`, `web`, `dados-ia`, `seguranca-redes`, `cloud`, `engenharia-software`, `produto-gestao`, `marketing-design`, `outros`. |
 | `natureza` | string | `A` (certificação profissional de mercado), `B` (especialização/formação longa), `C` (curso técnico ou MOOC com programa e avaliação), `D` (workshop, bootcamp ou imersão), `E` (palestra, webinar ou evento pontual). |
 | `idioma` | string | Idioma do curso: `pt`, `en`, `es`, `desconhecido`. |
@@ -42,25 +48,30 @@ oficial. Na dúvida, omitir ou usar `desconhecido`.
 
 ```yaml
 id: python-essentials-1
-titulo: Python Essentials 1
-instituicao: Cisco Networking Academy / OpenEDG
+titulo: "Python Essentials 1"
+instituicao: "Cisco Networking Academy / OpenEDG"
 area: programacao
 natureza: C
 idioma: en
 custo: gratuito
-certificado: statement-of-achievement (credencial de estudante)
+certificado: "statement-of-achievement (credencial de estudante)"
 url: null
 status: a-verificar
 origem:
-  - Course Certificates/Python/Python Main/Python_Certificate.pdf
+  - "Course Certificates/Python/Python Main/Python_Certificate.pdf"
 verificado_em: 2026-12-12
 concluido_por_mim: true
 subcategoria: python
 ```
 
+Localização correspondente:
+`courses/cisco-netacad/gratuito/python-essentials-1/`
+
 ## Regras
 
 - Nunca incluir nome completo, códigos de verificação, QR codes, datas de
   nascimento ou imagens de certificado.
-- Índices (`CATALOG.md`, `catalog.json`) são gerados por
-  `tools/build_catalog.py` — não editar manualmente.
+- O caminho físico é `courses/<instituicao>/<custo>/<id>/` — o slug da
+  instituição é derivado do campo `instituicao` (kebab-case).
+- Índices (`CATALOG.md`, `catalog.json`, `companies/`, `collections/`)
+  são gerados — não editar manualmente.
