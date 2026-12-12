@@ -4,7 +4,7 @@ Programs cataloged in this area.
 
 | Program | Institution | Nature | Status |
 |---|---|---|---|
-| [1. Conceitos básicos de IA generativa (Azure)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [2. Conceitos básicos do Serviço OpenAI do Azure](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [3. Conceitos básicos da IA generativa responsável](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-ia-generativa-responsavel/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
+| [1. Conceitos básicos de IA generativa (Azure)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [2. Conceitos básicos do Serviço OpenAI do Azure](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [3. Conceitos básicos da IA generativa responsável](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-ia-generativa-responsavel/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
 | [Secure your Cloud Data](../../courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/secure-your-cloud-data/README.md) | Microsoft / Coursera | C | verificado |

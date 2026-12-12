@@ -4,4 +4,4 @@
 
 | Program | Institution | Nature | Status |
 |---|---|---|---|
-| [Trilha de Conhecimento Administração no Século 21](../../courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | C | verificado |
+| [Trilha de Conhecimento Administração no Século 21](../../courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | B | verificado |

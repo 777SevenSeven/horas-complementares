@@ -2,7 +2,7 @@
 
 - **Institution:** Fundação Estudar
 - **Area:** `outros` · `produtividade`
-- **Nature:** D — workshop, bootcamp or immersion
+- **Nature:** C — technical course or MOOC
 - **Type:** Short course
 - **Cost:** Free (`gratuito`)
 - **Duration:** 2h30

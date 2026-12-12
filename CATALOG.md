@@ -8,21 +8,21 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 
 | Course | Institution | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
-| [1. Conceitos básicos de IA generativa (Azure)](courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [2. Conceitos básicos do Serviço OpenAI do Azure](courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [3. Conceitos básicos da IA generativa responsável](courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-ia-generativa-responsavel/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
+| [1. Conceitos básicos de IA generativa (Azure)](courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [2. Conceitos básicos do Serviço OpenAI do Azure](courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [3. Conceitos básicos da IA generativa responsável](courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-ia-generativa-responsavel/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
 | [Secure your Cloud Data](courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/secure-your-cloud-data/README.md) | Microsoft / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
 
 ## dados-ia (courses)
 
 | Course | Institution | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
-| [2. Inteligência Artificial (fluencIA — módulo 1/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-inteligencia-artificial/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [4. A evolução das buscas on-line (fluencIA — módulo 3/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-evolucao-buscas-online/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
-| [7. Copilot (fluencIA — módulo 6/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | Short course | gratuito | verificado |
+| [2. Inteligência Artificial (fluencIA — módulo 1/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-inteligencia-artificial/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [4. A evolução das buscas on-line (fluencIA — módulo 3/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-evolucao-buscas-online/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
+| [7. Copilot (fluencIA — módulo 6/6)](courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | Short course | gratuito | verificado |
 | [AI Fundamentals](courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
 | [Artificial Intelligence Certification Course](courses/programming-hub/mooc/gratuito/artificial-intelligence/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [ChatGPT Certification Course](courses/programming-hub/mooc/gratuito/chatgpt/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
@@ -76,16 +76,16 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 
 | Course | Institution | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
-| [Comunicação Assertiva no Trabalho](courses/fundacao-estudar/curso-curto/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | D | Short course | gratuito | verificado |
+| [Comunicação Assertiva no Trabalho](courses/fundacao-estudar/curso-curto/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | C | Short course | gratuito | verificado |
 | [English for IT 1](courses/cisco-netacad/mooc/gratuito/english-for-it-1/README.md) | Cisco Networking Academy / OpenEDG | C | MOOC | gratuito | verificado |
 | [English for IT 2](courses/cisco-netacad/mooc/gratuito/english-for-it-2/README.md) | Cisco Networking Academy / OpenEDG | C | MOOC | gratuito | verificado |
-| [Execução de Alta Performance](courses/fundacao-estudar/curso-curto/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | D | Short course | gratuito | verificado |
-| [Fundamentos da Sustentabilidade em Tecnologia](courses/escola-trabalhador-4-0/curso-curto/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | Short course | gratuito | verificado |
-| [Inteligência Emocional na Prática](courses/fundacao-estudar/curso-curto/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | Short course | gratuito | verificado |
+| [Execução de Alta Performance](courses/fundacao-estudar/curso-curto/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | C | Short course | gratuito | verificado |
+| [Fundamentos da Sustentabilidade em Tecnologia](courses/escola-trabalhador-4-0/curso-curto/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | C | Short course | gratuito | verificado |
+| [Inteligência Emocional na Prática](courses/fundacao-estudar/curso-curto/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | C | Short course | gratuito | verificado |
 | [IT Basics Certification Course](courses/programming-hub/mooc/gratuito/it-basics/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
-| [Storytelling de Impacto](courses/fundacao-estudar/curso-curto/gratuito/storytelling-de-impacto/README.md) | Fundação Estudar | D | Short course | gratuito | verificado |
-| [Trilha de Conhecimento Finanças](courses/fundacao-bradesco/trilha/gratuito/financas/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
-| [Trilha de Conhecimento Inteligência Emocional](courses/fundacao-bradesco/trilha/gratuito/inteligencia-emocional-trilha/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
+| [Storytelling de Impacto](courses/fundacao-estudar/curso-curto/gratuito/storytelling-de-impacto/README.md) | Fundação Estudar | C | Short course | gratuito | verificado |
+| [Trilha de Conhecimento Finanças](courses/fundacao-bradesco/trilha/gratuito/financas/README.md) | Fundação Bradesco — Escola Virtual | B | Learning path | gratuito | verificado |
+| [Trilha de Conhecimento Inteligência Emocional](courses/fundacao-bradesco/trilha/gratuito/inteligencia-emocional-trilha/README.md) | Fundação Bradesco — Escola Virtual | B | Learning path | gratuito | verificado |
 
 ## produto-gestao (courses)
 
@@ -95,9 +95,9 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 | [Foundations of Project Management](courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/foundations-of-project-management/README.md) | Google / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
 | [How to Manage a Remote Team](courses/gitlab/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/how-to-manage-a-remote-team/README.md) | GitLab / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
 | [Project Management Fundamentals](courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/project-management-fundamentals/README.md) | Microsoft / Coursera | C | MOOC | conteudo-gratuito-certificado-pago | verificado |
-| [Trilha de Conhecimento Administração no Século 21](courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
-| [Trilha de Conhecimento Aprimoramento Profissional](courses/fundacao-bradesco/trilha/gratuito/aprimoramento-profissional/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
-| [Trilha de Conhecimento Transformação Digital e Inovação](courses/fundacao-bradesco/trilha/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
+| [Trilha de Conhecimento Administração no Século 21](courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | B | Learning path | gratuito | verificado |
+| [Trilha de Conhecimento Aprimoramento Profissional](courses/fundacao-bradesco/trilha/gratuito/aprimoramento-profissional/README.md) | Fundação Bradesco — Escola Virtual | B | Learning path | gratuito | verificado |
+| [Trilha de Conhecimento Transformação Digital e Inovação](courses/fundacao-bradesco/trilha/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | B | Learning path | gratuito | verificado |
 
 ## programacao (courses)
 
@@ -139,7 +139,7 @@ Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and `courses/<inst>/
 | [NFTs: Make Your Own NFT Certification Course](courses/programming-hub/mooc/gratuito/nfts/README.md) | Programming Hub | C | MOOC | gratuito | verificado |
 | [Open-source Intelligence](courses/basel-institute/mooc/gratuito/open-source-intelligence/README.md) | Basel Institute on Governance | C | MOOC | gratuito | verificado |
 | [OSINT](courses/kase-scenarios/curso-curto/pago/preco-desconhecido/osint/README.md) | Kase Scenarios | C | Short course | pago | verificado |
-| [Trilha de Conhecimento Segurança da Informação](courses/fundacao-bradesco/trilha/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | C | Learning path | gratuito | verificado |
+| [Trilha de Conhecimento Segurança da Informação](courses/fundacao-bradesco/trilha/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | B | Learning path | gratuito | verificado |
 
 ## web (courses)
 

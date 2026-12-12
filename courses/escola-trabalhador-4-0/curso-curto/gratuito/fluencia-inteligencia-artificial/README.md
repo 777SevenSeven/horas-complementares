@@ -2,7 +2,7 @@
 
 - **Institution:** Escola do Trabalhador 4.0 (MTE/Microsoft)
 - **Area:** `dados-ia` · `fluencia-em-ia`
-- **Nature:** D — workshop, bootcamp or immersion
+- **Nature:** C — technical course or MOOC
 - **Type:** Short course
 - **Cost:** Free (`gratuito`)
 - **Duration:** 30 minutos

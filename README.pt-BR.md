@@ -56,7 +56,7 @@ forma independente:
   20 badges digitais verificáveis.
 - **[Coursera](https://www.coursera.org/)** — histórico de cursos e
   registros de certificado compartilháveis (ex.:
-  [Google AI Professional Certificate](https://coursera.org/share/286da0c55b5a7b32b20a66a47fcdf0c5)).
+  [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/H8Z15IVWFYGO)).
 - **[SoloLearn](https://www.sololearn.com/pt/profile/31051924)** —
   perfil público de aprendizagem.
 - **[Digital Innovation One](https://web.dio.me/users/andreantoniodasilvaqueiroz/)** —
@@ -69,17 +69,20 @@ de conquista do Coursera ou badge do Credly), ela é linkada no
 `links.md` do registro e no campo `url_credencial` — a página do curso
 comprova que a formação existe, não que ela foi concluída.
 
-## Números
+## Por que este projeto
 
-| Métrica | Valor |
-|---|---|
-| Cursos catalogados | 117 |
-| Eventos (palestras, hackathons, game jams) | 5 |
-| Instituições | 32 |
-| Badges digitais (Credly) | 20 |
-| Gratuitos | 103 |
-| Conteúdo grátis, certificado pago | 11 |
-| Pagos | 3 |
+A maioria dos catálogos lista cursos apenas por nome e instituição. Este
+é organizado para você decidir de verdade: quanto custa, quanto tempo
+dura, qual o formato, se emite certificado e se prepara para uma
+certificação profissional.
+
+## Para quem é
+
+- **Estudantes** em busca de horas complementares, atividades
+  extracurriculares ou certificados verificáveis.
+- **Profissionais** fortalecendo o currículo com educação continuada.
+- **Quem está mudando de área** procurando trilhas estruturadas em
+  tecnologia.
 
 ## Explore o catálogo
 
@@ -115,6 +118,18 @@ Outros recortes: [por custo](collections/custos/) ·
 - **HackaSun 2024** — 1º lugar, Categoria 02 (competição presencial,
   dentro da EXPOASA) —
   [evento](events/competicao/presencial/gratuito/hackasun-2024/README.md)
+
+## Números
+
+| Métrica | Valor |
+|---|---|
+| Cursos catalogados | 117 |
+| Eventos (palestras, hackathons, game jams) | 5 |
+| Instituições | 32 |
+| Badges digitais (Credly) | 20 |
+| Gratuitos | 103 |
+| Conteúdo grátis, certificado pago | 11 |
+| Pagos | 3 |
 
 ## Navegação rápida
 
@@ -252,6 +267,9 @@ pip install pyyaml
 
 # regenera CATALOG.md, catalog.json, companies/ e collections/
 python scripts/build_catalog.py
+
+# regenera README.md e links.md de cada registro (a partir do metadata.yml)
+python scripts/gen_readmes.py
 
 # importa badges do perfil público do Credly (opcional)
 python scripts/import_credly.py

@@ -26,4 +26,4 @@ Programs cataloged in this area.
 | [NFTs: Make Your Own NFT Certification Course](../../courses/programming-hub/mooc/gratuito/nfts/README.md) | Programming Hub | C | verificado |
 | [Open-source Intelligence](../../courses/basel-institute/mooc/gratuito/open-source-intelligence/README.md) | Basel Institute on Governance | C | verificado |
 | [OSINT](../../courses/kase-scenarios/curso-curto/pago/preco-desconhecido/osint/README.md) | Kase Scenarios | C | verificado |
-| [Trilha de Conhecimento Segurança da Informação](../../courses/fundacao-bradesco/trilha/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | C | verificado |
+| [Trilha de Conhecimento Segurança da Informação](../../courses/fundacao-bradesco/trilha/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | B | verificado |

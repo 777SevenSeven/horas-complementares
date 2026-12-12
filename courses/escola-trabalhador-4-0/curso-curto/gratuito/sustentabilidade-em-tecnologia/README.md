@@ -2,7 +2,7 @@
 
 - **Institution:** Escola do Trabalhador 4.0 / INCO Academy
 - **Area:** `outros` · `sustentabilidade`
-- **Nature:** D — workshop, bootcamp or immersion
+- **Nature:** C — technical course or MOOC
 - **Type:** Short course
 - **Cost:** Free (`gratuito`)
 - **Duration:** 3 horas

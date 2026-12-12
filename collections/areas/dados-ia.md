@@ -4,12 +4,12 @@ Programs cataloged in this area.
 
 | Program | Institution | Nature | Status |
 |---|---|---|---|
-| [2. Inteligência Artificial (fluencIA — módulo 1/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-inteligencia-artificial/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [4. A evolução das buscas on-line (fluencIA — módulo 3/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-evolucao-buscas-online/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
-| [7. Copilot (fluencIA — módulo 6/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | verificado |
+| [2. Inteligência Artificial (fluencIA — módulo 1/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-inteligencia-artificial/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [4. A evolução das buscas on-line (fluencIA — módulo 3/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-evolucao-buscas-online/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-bing-chat/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-etica-em-ia/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
+| [7. Copilot (fluencIA — módulo 6/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-copilot/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | C | verificado |
 | [AI Fundamentals](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | verificado |
 | [Artificial Intelligence Certification Course](../../courses/programming-hub/mooc/gratuito/artificial-intelligence/README.md) | Programming Hub | C | verificado |
 | [ChatGPT Certification Course](../../courses/programming-hub/mooc/gratuito/chatgpt/README.md) | Programming Hub | C | verificado |

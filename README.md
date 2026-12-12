@@ -55,7 +55,7 @@ These public profiles let you verify the journey independently:
   20 verifiable digital badges.
 - **[Coursera](https://www.coursera.org/)** — course history and
   shareable certificate records (e.g. the
-  [Google AI Professional Certificate](https://coursera.org/share/286da0c55b5a7b32b20a66a47fcdf0c5)).
+  [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/H8Z15IVWFYGO)).
 - **[SoloLearn](https://www.sololearn.com/pt/profile/31051924)** —
   public learning profile.
 - **[Digital Innovation One](https://web.dio.me/users/andreantoniodasilvaqueiroz/)** —
@@ -259,6 +259,9 @@ pip install pyyaml
 
 # regenerates CATALOG.md, catalog.json, companies/ and collections/
 python scripts/build_catalog.py
+
+# regenerates each record's README.md and links.md (from metadata.yml)
+python scripts/gen_readmes.py
 
 # imports badges from the public Credly profile (optional)
 python scripts/import_credly.py

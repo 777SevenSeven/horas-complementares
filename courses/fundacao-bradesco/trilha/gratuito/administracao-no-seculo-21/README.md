@@ -2,7 +2,7 @@
 
 - **Institution:** Fundação Bradesco — Escola Virtual
 - **Area:** `produto-gestao` · `administracao`
-- **Nature:** C — technical course or MOOC
+- **Nature:** B — specialization or long program
 - **Type:** Learning path
 - **Cost:** Free (`gratuito`)
 - **Duration:** 62 horas

@@ -11,7 +11,6 @@
 - **Preparation for:** to be confirmed
 - **Status:** `verified`
 - **Official link:** https://learn.baselgovernance.org/course/view.php?id=38
-- **Credential:** https://learn.baselgovernance.org/mod/customcert/view.php
 - **Completed by me:** yes
 - **Verified on:** 2026-12-12
 

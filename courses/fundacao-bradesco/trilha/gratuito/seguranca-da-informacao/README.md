@@ -2,7 +2,7 @@
 
 - **Institution:** Fundação Bradesco — Escola Virtual
 - **Area:** `seguranca-redes` · `seguranca-da-informacao`
-- **Nature:** C — technical course or MOOC
+- **Nature:** B — specialization or long program
 - **Type:** Learning path
 - **Cost:** Free (`gratuito`)
 - **Duration:** 14 horas

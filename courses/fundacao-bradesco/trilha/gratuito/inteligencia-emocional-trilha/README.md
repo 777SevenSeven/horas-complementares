@@ -2,7 +2,7 @@
 
 - **Institution:** Fundação Bradesco — Escola Virtual
 - **Area:** `outros` · `inteligencia-emocional`
-- **Nature:** C — technical course or MOOC
+- **Nature:** B — specialization or long program
 - **Type:** Learning path
 - **Cost:** Free (`gratuito`)
 - **Duration:** 24 horas
