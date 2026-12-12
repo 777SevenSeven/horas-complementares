@@ -255,11 +255,11 @@ CURSO_DUR_BUCKETS = ["micro", "curta", "basica", "intermediaria",
                      "extensa", "longa", "desconhecido"]
 EVENTO_DUR_BUCKETS = ["relampago", "curto", "meio-periodo", "integral",
                       "multidias", "desconhecido"]
-DUR_LABEL = {"micro": "Micro — up to 2 h", "curta": "Short — 2 to 10 h",
-             "basica": "Basic — 10 to 30 h", "intermediaria": "Intermediate — 30 to 60 h",
-             "extensa": "Extensive — 60 to 120 h", "longa": "Long program — over 120 h",
-             "relampago": "Lightning — up to 1 h", "curto": "Short — 1 to 3 h",
-             "meio-periodo": "Half-day — 3 to 5 h", "integral": "Full-day — 5 to 8 h",
+DUR_LABEL = {"micro": "Micro — up to 2 h", "curta": "Short — over 2 h, up to 10 h",
+             "basica": "Basic — over 10 h, up to 30 h", "intermediaria": "Intermediate — over 30 h, up to 60 h",
+             "extensa": "Extensive — over 60 h, up to 120 h", "longa": "Long program — over 120 h",
+             "relampago": "Lightning — up to 1 h", "curto": "Short — over 1 h, up to 3 h",
+             "meio-periodo": "Half-day — over 3 h, up to 5 h", "integral": "Full-day — over 5 h, up to 8 h",
              "multidias": "Multi-day — over 1 day",
              "desconhecido": "Duration unknown"}
 

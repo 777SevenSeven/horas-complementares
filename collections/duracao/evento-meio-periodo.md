@@ -1,1 +1,1 @@
-# Events — duration: Half-day — 3 to 5 h
+# Events — duration: Half-day — over 3 h, up to 5 h

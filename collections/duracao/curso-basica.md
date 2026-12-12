@@ -1,4 +1,4 @@
-# Courses — duration: Basic — 10 to 30 h
+# Courses — duration: Basic — over 10 h, up to 30 h
 
 ## basica
 

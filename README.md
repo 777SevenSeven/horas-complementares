@@ -131,14 +131,6 @@ More slices: [by cost](collections/custos/) ·
 | Free content, paid certificate | 10 |
 | Paid | 2 |
 
-## Data quality
-
-| Indicator | Value |
-|---|---|
-| Verified records (official link confirmed) | 4 |
-| Awaiting verification | 109 |
-| With duration info | 32 |
-
 ## Quick navigation
 
 - [`CATALOG.md`](CATALOG.md) — all courses and events
@@ -232,11 +224,13 @@ cataloged yet.
 
 ### Duration (generated indexes)
 
-Courses: `micro` (up to 2 h), `curta` (2–10 h), `basica` (10–30 h),
-`intermediaria` (30–60 h), `extensa` (60–120 h), `longa` (>120 h).
+Courses: `micro` (up to 2 h), `curta` (over 2 h, up to 10 h),
+`basica` (over 10 h, up to 30 h), `intermediaria` (over 30 h, up to 60 h),
+`extensa` (over 60 h, up to 120 h), `longa` (>120 h).
 
-Events: `relampago` (up to 1 h), `curto` (1–3 h), `meio-periodo` (3–5 h),
-`integral` (5–8 h), `multidias` (>1 day).
+Events: `relampago` (up to 1 h), `curto` (over 1 h, up to 3 h),
+`meio-periodo` (over 3 h, up to 5 h), `integral` (over 5 h, up to 8 h),
+`multidias` (>1 day).
 
 Full classification rules in [TAXONOMIA.md](TAXONOMIA.md).
 

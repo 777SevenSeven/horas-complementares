@@ -1,4 +1,4 @@
-# Courses — duration: Intermediate — 30 to 60 h
+# Courses — duration: Intermediate — over 30 h, up to 60 h
 
 ## intermediaria
 

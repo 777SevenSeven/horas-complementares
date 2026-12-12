@@ -81,14 +81,6 @@ comprova que a formação existe, não que ela foi concluída.
 | Conteúdo grátis, certificado pago | 10 |
 | Pagos | 2 |
 
-## Qualidade dos dados
-
-| Indicador | Valor |
-|---|---|
-| Registros verificados (link oficial confirmado) | 4 |
-| Aguardando verificação | 109 |
-| Com duração informada | 32 |
-
 ## Explore o catálogo
 
 | Área | Cursos | Índice |
@@ -225,11 +217,13 @@ um evento que ainda não está catalogado.
 
 ### Duração (índices gerados)
 
-Cursos: `micro` (até 2 h), `curta` (2–10 h), `basica` (10–30 h),
-`intermediaria` (30–60 h), `extensa` (60–120 h), `longa` (>120 h).
+Cursos: `micro` (até 2 h), `curta` (acima de 2 h até 10 h),
+`basica` (acima de 10 h até 30 h), `intermediaria` (acima de 30 h até 60 h),
+`extensa` (acima de 60 h até 120 h), `longa` (>120 h).
 
-Eventos: `relampago` (até 1 h), `curto` (1–3 h), `meio-periodo` (3–5 h),
-`integral` (5–8 h), `multidias` (>1 dia).
+Eventos: `relampago` (até 1 h), `curto` (acima de 1 h até 3 h),
+`meio-periodo` (acima de 3 h até 5 h), `integral` (acima de 5 h até 8 h),
+`multidias` (>1 dia).
 
 Regras completas de classificação em [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md).
 

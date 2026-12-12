@@ -1,4 +1,4 @@
-# Courses — duration: Extensive — 60 to 120 h
+# Courses — duration: Extensive — over 60 h, up to 120 h
 
 ## extensa
 

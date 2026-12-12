@@ -1,4 +1,4 @@
-# Events — duration: Short — 1 to 3 h
+# Events — duration: Short — over 1 h, up to 3 h
 
 ## curto
 

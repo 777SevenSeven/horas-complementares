@@ -1,4 +1,4 @@
-# Courses — duration: Short — 2 to 10 h
+# Courses — duration: Short — over 2 h, up to 10 h
 
 ## curta
 
