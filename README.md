@@ -49,11 +49,19 @@ and suggest corrections to existing information.
 Every record in this catalog comes from a real learning experience.
 These public profiles let you verify the journey independently:
 
-- **LinkedIn** — professional profile and learning history.
+- **LinkedIn** — professional profile and learning history (link to
+  be added).
 - **[Credly](https://www.credly.com/users/andre-antonio-da-silva-queiroz)** —
   20 verifiable digital badges.
-- **Coursera / SoloLearn / other platforms** — course history and
-  certificates hosted on each platform.
+- **[Coursera](https://www.coursera.org/)** — course history and
+  shareable certificate records (e.g. the
+  [Google AI Professional Certificate](https://coursera.org/share/286da0c55b5a7b32b20a66a47fcdf0c5)).
+- **[SoloLearn](https://www.sololearn.com/pt/profile/31051924)** —
+  public learning profile.
+- **[Digital Innovation One](https://web.dio.me/users/andreantoniodasilvaqueiroz/)** —
+  bootcamp and course history.
+- **[Domestika](https://www.domestika.org/pt/andrequeiroz)** —
+  course and specialization history.
 
 Where a program has an individual credential page (e.g. a Coursera
 accomplishment record or Credly badge), it is linked in the record's

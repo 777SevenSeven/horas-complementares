@@ -50,11 +50,19 @@ Cada registro deste catálogo nasce de uma experiência real de
 aprendizagem. Estes perfis públicos permitem verificar a trajetória de
 forma independente:
 
-- **LinkedIn** — perfil profissional e histórico de formação.
+- **LinkedIn** — perfil profissional e histórico de formação (link a
+  ser adicionado).
 - **[Credly](https://www.credly.com/users/andre-antonio-da-silva-queiroz)** —
   20 badges digitais verificáveis.
-- **Coursera / SoloLearn / outras plataformas** — histórico de cursos e
-  certificados hospedados em cada plataforma.
+- **[Coursera](https://www.coursera.org/)** — histórico de cursos e
+  registros de certificado compartilháveis (ex.:
+  [Google AI Professional Certificate](https://coursera.org/share/286da0c55b5a7b32b20a66a47fcdf0c5)).
+- **[SoloLearn](https://www.sololearn.com/pt/profile/31051924)** —
+  perfil público de aprendizagem.
+- **[Digital Innovation One](https://web.dio.me/users/andreantoniodasilvaqueiroz/)** —
+  histórico de bootcamps e cursos.
+- **[Domestika](https://www.domestika.org/pt/andrequeiroz)** —
+  histórico de cursos e especializações.
 
 Quando uma formação tem página individual de credencial (ex.: registro
 de conquista do Coursera ou badge do Credly), ela é linkada no
