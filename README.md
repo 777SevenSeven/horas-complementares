@@ -54,19 +54,22 @@ currículo, mudando de área ou buscando uma especialização.
 
 Outros recortes: [por custo](collections/custos/) ·
 [por faixa de preço](collections/precos/) ·
+[por tipo de formação](collections/tipos/) ·
+[por modalidade de evento](collections/modalidades/) ·
+[por preparação](collections/preparacao/) ·
 [por duração](collections/duracao/) · [por idioma](collections/idiomas/) ·
 [eventos](collections/eventos/) · [trilhas](collections/trilhas/)
 
 ## Destaques
 
 - **Google AI Professional Certificate** (natureza `A`) —
-  [registro](courses/google/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
+  [registro](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
 - **Especialização em Design Gráfico** (Domestika, natureza `B`) —
-  [registro](courses/domestika/pago/preco-desconhecido/especializacao-design-grafico/README.md)
+  [registro](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
 - **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
-  [registro](courses/digital-innovation-one/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
-- **HackaSun 2024** — 1º lugar, Categoria 02 —
-  [evento](events/hackasun-2024/README.md)
+  [registro](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
+- **HackaSun 2024** — 1º lugar, Categoria 02 (presencial) —
+  [evento](events/presencial/gratuito/hackasun-2024/README.md)
 
 ## Navegação rápida
 
@@ -80,21 +83,22 @@ Outros recortes: [por custo](collections/custos/) ·
 ## Estrutura
 
 ```
-courses/<instituicao>/gratuito/<curso>/
+courses/<instituicao>/<tipo>/gratuito/<curso>/
     README.md        apresentação amigável do curso
     metadata.yml     dados estruturados (fonte da verdade)
     links.md         links oficiais
 
-courses/<instituicao>/<custo>/<faixa_preco>/<curso>/
-    idem — cursos pagos e certificados pagos, agrupados por preço
+courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/
+    idem — pagos e certificados pagos, agrupados por preço
 
-events/<evento>/                  palestras, hackathons, game jams
+events/<modalidade>/<custo>/<evento>/   palestras, hackathons, game jams
     README.md · metadata.yml · links.md
 
 companies/<instituicao>/README.md   diretório de instituições
 badges/credly/<badge>.yml           badges digitais (Credly)
 collections/                        índices navegáveis gerados
-    areas/    custos/    precos/    duracao/    idiomas/    eventos/    trilhas/
+    areas/ custos/ precos/ tipos/ modalidades/ preparacao/
+    duracao/ idiomas/ eventos/ trilhas/
 scripts/                            automação e geração de índices
 schemas/                            modelos e validação dos metadados
 CATALOG.md        índice geral (gerado)
@@ -123,6 +127,39 @@ Cursos não gratuitos ficam em uma subpasta de **faixa de preço**:
 
 O campo `faixa_preco` do `metadata.yml` deve ser igual ao nome da
 subpasta. Preços mudam — confirme na página oficial antes de decidir.
+
+### Tipo de formação (subpasta de `courses/`)
+
+| Pasta | Significado |
+|---|---|
+| `mooc` | curso online auto-instrucional |
+| `curso-profissional` | certificação profissional de mercado |
+| `especializacao` | programa de aprofundamento |
+| `trilha` | sequência ou carreira de cursos |
+| `bootcamp` | formação intensiva e prática |
+| `intensiva` | imersão, semana ou minicurso concentrado |
+| `curso-curto` | curso ou oficina de curta duração |
+| `outro` | formato que não se encaixa acima |
+
+O campo `tipo_formacao` do `metadata.yml` deve ser igual ao nome da
+subpasta.
+
+### Modalidade (subpasta de `events/`)
+
+| Pasta | Significado |
+|---|---|
+| `virtual` | evento online |
+| `presencial` | evento no local |
+| `hibrido` | parte presencial, parte online |
+| `desconhecido` | modalidade ainda não confirmada |
+
+### Duração (índices gerados)
+
+Cursos: `micro` (≤2 h), `curta` (3–10 h), `basica` (11–30 h),
+`intermediaria` (31–60 h), `extensa` (61–120 h), `longa` (>120 h).
+
+Eventos: `relampago` (≤1 h), `curto` (1–3 h), `meio-periodo` (3–5 h),
+`integral` (5–8 h), `multidias` (>1 dia).
 
 ### Natureza da formação
 

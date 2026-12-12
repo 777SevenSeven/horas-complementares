@@ -1,0 +1,17 @@
+id: sass
+titulo: "SASS Certification Course"
+instituicao: "Programming Hub"
+area: web
+natureza: C
+tipo_formacao: mooc
+idioma: en
+custo: gratuito
+preparacao_para: desconhecido
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Front-End/CSS Pre-processor and framework/Sass.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "pre-processadores-css"

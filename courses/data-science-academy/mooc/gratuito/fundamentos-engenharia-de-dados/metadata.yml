@@ -1,0 +1,18 @@
+id: fundamentos-engenharia-de-dados
+titulo: Fundamentos de Engenharia de Dados
+instituicao: Data Science Academy
+area: dados-ia
+natureza: C
+tipo_formacao: mooc
+idioma: pt
+custo: gratuito
+preparacao_para: desconhecido
+certificado: certificado-de-conclusao-verificavel
+url: https://www.datascienceacademy.com.br/course/fundamentos-de-engenharia-de-dados
+status: verificado
+origem:
+- Course Certificates/Data/Data Engineering.pdf
+verificado_em: 2026-12-12
+concluido_por_mim: true
+duracao: 24 horas
+subcategoria: data-engineering

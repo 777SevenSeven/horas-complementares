@@ -1,0 +1,17 @@
+id: python
+titulo: "Python Certification Course"
+instituicao: "Programming Hub"
+area: programacao
+natureza: C
+tipo_formacao: mooc
+idioma: en
+custo: gratuito
+preparacao_para: desconhecido
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/Python/Python Main/Python.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "python"

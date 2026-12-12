@@ -2,6 +2,6 @@
 
 Instituição catalogada no Horas Complementares — 1 formação(ões).
 
-| Formação | Área | Natureza | Custo | Status |
-|---|---|---|---|---|
-| [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/gratuito/minicurso-python-utfpr/README.md) | programacao | D | gratuito | a-verificar |
+| Formação | Área | Natureza | Tipo | Custo | Status |
+|---|---|---|---|---|---|
+| [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | programacao | D | Intensiva | gratuito | a-verificar |

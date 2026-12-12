@@ -1,9 +1,9 @@
 # Esquema do registro
 
-Cursos ficam em `courses/<instituicao>/gratuito/<curso>/` (gratuitos) ou
-`courses/<instituicao>/<custo>/<faixa_preco>/<curso>/` (pagos e
-certificado pago) e eventos em `events/<evento>/` — ambos com três
-arquivos:
+Cursos ficam em `courses/<instituicao>/<tipo>/gratuito/<curso>/` (gratuitos)
+ou `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/` (pagos e
+certificado pago); eventos em `events/<modalidade>/<custo>/<evento>/`.
+Todos com três arquivos:
 
 - `metadata.yml` — dados estruturados (fonte da verdade)
 - `README.md` — apresentação amigável
@@ -20,6 +20,8 @@ Este documento descreve os campos de `metadata.yml`.
 | `instituicao` | string | Instituição ou plataforma emissora (como aparece no certificado). |
 | `area` | string | Área principal: `programacao`, `web`, `dados-ia`, `seguranca-redes`, `cloud`, `engenharia-software`, `produto-gestao`, `marketing-design`, `outros`. |
 | `natureza` | string | `A` (certificação profissional de mercado), `B` (especialização/formação longa), `C` (curso técnico ou MOOC com programa e avaliação), `D` (workshop, bootcamp ou imersão), `E` (palestra, webinar ou evento pontual). |
+| `tipo_formacao` | string | Apenas cursos. Formato: `mooc`, `curso-profissional`, `especializacao`, `trilha`, `bootcamp`, `intensiva`, `curso-curto`, `outro`. Deve ser igual à subpasta `<tipo>`. |
+| `modalidade` | string | Apenas eventos. `virtual`, `presencial`, `hibrido` ou `desconhecido`. Deve ser igual à subpasta `<modalidade>`. |
 | `idioma` | string | Idioma do curso: `pt`, `en`, `es`, `desconhecido`. |
 | `custo` | string | `gratuito`, `pago` ou `conteudo-gratuito-certificado-pago`. |
 | `certificado` | string | Natureza do certificado emitido (ex.: `certificado-de-conclusao`, `certificado-de-participacao`, `statement-of-achievement`). |
@@ -44,6 +46,7 @@ oficial. Na dúvida, omitir ou usar `desconhecido`.
 | `avaliacao_pratica` | string | Como a avaliação prática acontece. |
 | `laboratorio` | boolean | Indica se há laboratório/ambiente prático. |
 | `certificado_verificavel` | boolean | Indica se o certificado tem verificação online. |
+| `preparacao_para` | string | Objetivo de certificação: `certificacao-profissional`, `curso-tecnico`, `exame-seletivo`, `nenhum` ou `desconhecido`. Use `desconhecido` quando não houver evidência. |
 | `pre_requisitos` | string | Pré-requisitos declarados. |
 | `concluido_por_mim` | boolean | `true` quando o mantenedor concluiu a formação. |
 
@@ -55,6 +58,7 @@ titulo: "Python Essentials 1"
 instituicao: "Cisco Networking Academy / OpenEDG"
 area: programacao
 natureza: C
+tipo_formacao: mooc
 idioma: en
 custo: gratuito
 certificado: "statement-of-achievement (credencial de estudante)"
@@ -68,17 +72,18 @@ subcategoria: python
 ```
 
 Localização correspondente:
-`courses/cisco-netacad/gratuito/python-essentials-1/`
+`courses/cisco-netacad/mooc/gratuito/python-essentials-1/`
 
 ## Regras
 
 - Nunca incluir nome completo, códigos de verificação, QR codes, datas de
   nascimento ou imagens de certificado.
-- O caminho físico do curso é `courses/<instituicao>/gratuito/<id>/` para
-  gratuitos ou `courses/<instituicao>/<custo>/<faixa_preco>/<id>/` para os
-  demais — o slug da instituição é derivado do campo `instituicao`
-  (kebab-case). `faixa_preco` no metadata deve coincidir com a subpasta.
-  Eventos usam `events/<id>/` (sem subpastas de custo).
+- O caminho físico do curso é `courses/<instituicao>/<tipo>/gratuito/<id>/`
+  para gratuitos ou `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<id>/`
+  para os demais — `tipo_formacao`, `custo` e `faixa_preco` no metadata devem
+  coincidir com as subpastas. Eventos usam
+  `events/<modalidade>/<custo>/<id>/` (ou `.../<custo>/<faixa>/<id>/` quando
+  pagos), e `modalidade` deve coincidir com a subpasta.
 - Eventos são registros com `natureza: E` — mesmos campos, pasta própria.
 - Índices (`CATALOG.md`, `catalog.json`, `companies/`, `collections/`)
   são gerados — não editar manualmente.

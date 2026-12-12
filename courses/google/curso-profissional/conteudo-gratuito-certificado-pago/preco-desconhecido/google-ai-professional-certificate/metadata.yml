@@ -1,0 +1,19 @@
+id: google-ai-professional-certificate
+titulo: Google AI Professional Certificate
+instituicao: Google / Coursera
+area: dados-ia
+natureza: A
+tipo_formacao: curso-profissional
+idioma: en
+custo: conteudo-gratuito-certificado-pago
+faixa_preco: preco-desconhecido
+preparacao_para: desconhecido
+certificado: certificado-profissional-coursera
+url: null
+status: a-verificar
+origem:
+- Course Certificates/AI/GoogleAI.pdf
+verificado_em: 2026-12-12
+concluido_por_mim: true
+duracao: 8 cursos
+subcategoria: ia

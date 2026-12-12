@@ -1,0 +1,17 @@
+id: it-basics
+titulo: "IT Basics Certification Course"
+instituicao: "Programming Hub"
+area: outros
+natureza: C
+tipo_formacao: mooc
+idioma: en
+custo: gratuito
+preparacao_para: desconhecido
+certificado: "certificado-de-conclusao"
+url: null
+status: a-verificar
+origem:
+  - "Course Certificates/IT/TI/IT-Basics.jpeg"
+verificado_em: 2026-12-12
+concluido_por_mim: true
+subcategoria: "fundamentos-de-ti"
