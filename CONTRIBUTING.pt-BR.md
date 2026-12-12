@@ -1,72 +1,58 @@
 # Contribuindo
 
-Obrigado pelo interesse em manter o catálogo aberto.
+Horas Complementares é um **portfólio pessoal de aprendizagem**, não um
+diretório colaborativo.
 
 Versão em inglês: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Regras de contribuição
+## O que aceitamos
 
-1. **Uma pasta por formação**: cursos gratuitos em
-   `courses/<instituicao>/<tipo>/gratuito/<curso>/`; pagos e certificado
-   pago em `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/`;
-   eventos em `events/<categoria>/<modalidade>/<custo>/<evento>/` —
-   cada uma com
-   `metadata.yml`, `README.md` e `links.md`. Não edite `CATALOG.md`,
-   `catalog.json` nem `collections/` — são gerados.
-2. **Nunca envie certificados, PDFs, prints ou imagens.** O repositório leva
-   metadados e links oficiais apenas.
-3. **Não inclua dados pessoais**: nome completo, CPF, código de verificação,
-   QR code, data de nascimento. `concluido_por_mim: true` é suficiente.
-4. **Não invente dados.** Duração, preço, nível e pré-requisitos só entram
+Pull requests que **corrijam ou melhorem registros existentes**:
+
+- Corrigir links oficiais quebrados ou desatualizados;
+- Atualizar preços, durações, níveis ou pré-requisitos quando a fonte
+  oficial mudou;
+- Corrigir erros de instituição ou classificação;
+- Melhorar documentação e critérios de classificação;
+- Corrigir bugs nos scripts de geração e nos índices.
+
+## O que não aceitamos
+
+- **Novos registros de cursos, eventos ou badges** — cada item
+  catalogado é uma conquista pessoal do mantenedor do repositório.
+  Registros de terceiros não são adicionados aqui.
+- Certificados, PDFs, prints, imagens ou dados pessoais (nome
+  completo, CPF, códigos de verificação, QR codes, data de nascimento).
+
+## Ao corrigir um registro
+
+1. Edite apenas o `metadata.yml`, `README.md` e/ou `links.md` da pasta
+   da formação.
+2. Não edite `CATALOG.md`, `catalog.json`, `companies/` nem
+   `collections/` — são gerados.
+3. Não invente dados. Duração, preço, nível e pré-requisitos só entram
    se constarem no documento ou na página oficial da instituição. Na
    dúvida, omita o campo ou use `desconhecido`.
-5. Nomes oficiais de cursos permanecem como a instituição publicou.
-   Documentação e descrições em português.
-6. Duplicatas (mesmo curso em formatos diferentes, mesmo evento em duas
-   emissões) viram um único registro.
-7. **Eventos** (palestras, webinars, hackathons, game jams, podcasts) vão
-   para `events/`, nunca para `courses/` — mesmo quando emitidos por uma
-   instituição já catalogada.
+4. Nomes oficiais de cursos permanecem como a instituição publicou.
+   Documentação em inglês; identificadores (`gratuito`, `mooc`,
+   `competicao`…) permanecem em slugs em português — veja
+   [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md).
+5. Mantenha `concluido_por_mim: true` — cada registro representa uma
+   experiência pessoalmente concluída ou vivida pelo mantenedor.
+   As evidências de conclusão permanecem privadas.
 
-## Escolhendo os diretórios
+## Referência de estrutura
 
-- `<instituicao>`: slug da instituição emissora (ex.: `google`,
-  `cisco-netacad`, `programming-hub`). Se a instituição ainda não existir,
-  crie o slug em kebab-case.
-- `<tipo>`: `mooc`, `curso-profissional`, `especializacao`, `trilha`,
-  `bootcamp`, `intensiva`, `curso-curto` ou `outro` — igual ao campo
-  `tipo_formacao` do `metadata.yml`.
-- `<custo>`: `gratuito`, `pago` ou
-  `conteudo-gratuito-certificado-pago`.
-- `<faixa_preco>` (só para custo ≠ `gratuito`): `ate-50-reais`,
-  `50-a-150-reais`, `150-a-400-reais`, `400-a-1000-reais`,
-  `acima-de-1000-reais` ou `preco-desconhecido`. Deve ser igual ao campo
-  `faixa_preco` do `metadata.yml`.
-- `<categoria>` (eventos): `competicao`, `palestra`, `webinar`,
-  `exposicao`, `conferencia`, `workshop` ou `outro` — igual ao campo
-  `categoria` do `metadata.yml`.
-- `<modalidade>` (eventos): `virtual`, `presencial`, `hibrido` ou
-  `desconhecido` — igual ao campo `modalidade` do `metadata.yml`.
-- `<curso>` / `<evento>`: slug único em kebab-case — deve ser igual ao
-  campo `id` do `metadata.yml`.
+Para contexto sobre como os registros são organizados:
 
-## Arquivos da pasta
-
-- `metadata.yml` — fonte da verdade. Campos em
-  [schemas/ESQUEMA.md](schemas/ESQUEMA.md).
-- `README.md` — apresentação amigável (pode ser gerada a partir do
-  metadata; edite à mão se quiser texto próprio).
-- `links.md` — links oficiais e de verificação. Nunca inclua códigos de
-  verificação pessoais nem QR codes.
-
-## `companies/`, `collections/` e `badges/`
-
-São índices gerados a partir dos `metadata.yml` (badges via
-`scripts/import_credly.py`). Para contribuições, basta adicionar a pasta
-da formação — os mantenedores regeneram os índices.
+- Cursos: `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/`
+- Eventos: `events/<categoria>/<modalidade>/<custo>/<evento>/`
+- Campos de metadados: [schemas/ESQUEMA.md](schemas/ESQUEMA.md)
+- Regras de classificação: [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md)
 
 ## Fluxo
 
-1. Crie a pasta da formação com os três arquivos.
-2. Abra um pull request descrevendo a fonte dos metadados.
-3. Um mantenedor revisa e roda `scripts/build_catalog.py` antes do merge.
+1. Abra um pull request descrevendo o que foi corrigido e a fonte
+   utilizada.
+2. Um mantenedor revisa e roda `scripts/build_catalog.py` antes do
+   merge.

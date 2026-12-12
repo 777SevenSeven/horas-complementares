@@ -1,7 +1,7 @@
 # Horas Complementares
 
-**Open catalog of technology learning opportunities.**
-*Catálogo aberto de formação em tecnologia.*
+**Personal learning portfolio & open educational catalog.**
+*Portfólio pessoal de aprendizagem e catálogo educacional aberto.*
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
 [![Courses](https://img.shields.io/badge/courses-108-informational)](CATALOG.md)
@@ -10,17 +10,39 @@
 [![Credly badges](https://img.shields.io/badge/credly_badges-20-informational)](badges/)
 [![Language](https://img.shields.io/badge/language-English_%2F_Português-green)](#)
 
-A collaborative catalog of **free online courses**, bootcamps, professional
-certifications, specializations, workshops and technology events — with
-institution, cost, duration, certificate type, price range and official
-links. Built for **résumé building**, **career transition** and
-**professional development**, and useful for students who need
-complementary or continuing education hours.
+A personal record of completed courses, certifications, bootcamps,
+workshops and technology events, organized as an **open catalog** to
+help others discover educational opportunities and plan their
+professional development. Built for **résumé building**, **career
+transition** and **professional development**, and useful for students
+who need complementary or continuing education hours.
 
 > Participating in a lecture or event does **not** equal a professional
 > certification. Whether a program counts as complementary hours depends
 > on each institution's own rules — always check your university's
 > regulations.
+
+## About this project
+
+Horas Complementares is a **personal learning portfolio** documenting
+its creator's educational and professional development journey.
+
+Every course, specialization, bootcamp, workshop and event listed in
+this repository represents an opportunity **personally completed or
+attended by its creator** — the result of years of continuous learning.
+Each record originates from a real learning experience, supported by the
+creator's own certificates or participation records. Those documents
+stay private; the repository carries only public metadata and official
+links.
+
+Beyond documenting personal achievements, the repository makes
+educational opportunities easier to discover by providing information
+about institutions, costs, duration, learning formats, certificates and
+official links.
+
+This is a personal portfolio, not a collaborative directory of
+contributors' achievements. Others are welcome to explore, share, fork
+and suggest corrections to existing information.
 
 ## Why this project
 
@@ -226,8 +248,9 @@ python scripts/import_credly.py
 
 ## How to contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Summary: one folder per program
-in `courses/` or `events/`, no PDFs, screenshots or personal data.
+See [CONTRIBUTING.md](CONTRIBUTING.md). This is a personal portfolio:
+new records are **not** accepted via pull requests — corrections to
+existing data (links, prices, durations, classification) are welcome.
 Indexes are generated — never edited by hand. Classification rules live
 in [TAXONOMIA.md](TAXONOMIA.md). A Portuguese version of this README is
 available at [README.pt-BR.md](README.pt-BR.md).

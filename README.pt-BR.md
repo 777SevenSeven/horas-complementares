@@ -1,6 +1,7 @@
 # Horas Complementares
 
-**Catálogo aberto de formação em tecnologia.**
+**Portfólio pessoal de aprendizagem e catálogo educacional aberto.**
+*Personal learning portfolio & open educational catalog.*
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
 [![Cursos](https://img.shields.io/badge/cursos-108-informational)](CATALOG.md)
@@ -9,14 +10,39 @@
 [![Badges](https://img.shields.io/badge/badges_Credly-20-informational)](badges/)
 [![Idioma](https://img.shields.io/badge/idioma-Português-green)](#)
 
-Um índice colaborativo de cursos, especializações, bootcamps, palestras e
-eventos de tecnologia — com instituição, custo, duração, natureza do
-certificado e link oficial. Pensado para quem precisa de **horas
-complementares** na graduação e, ao mesmo tempo, para quem está montando
-currículo, mudando de área ou buscando uma especialização.
+Um registro pessoal de cursos, especializações, bootcamps, oficinas e
+eventos de tecnologia concluídos, organizado como um **catálogo aberto**
+para ajudar outras pessoas a descobrir oportunidades de formação e
+planejar seu desenvolvimento profissional. Pensado para quem precisa de
+**horas complementares** na graduação e, ao mesmo tempo, para quem está
+montando currículo, mudando de área ou buscando uma especialização.
 
 > Participação em palestra ou evento **não equivale** a certificação
-> profissional. O campo `natureza` de cada registro deixa isso explícito.
+> profissional. A aceitação como horas complementares depende das regras
+> de cada instituição — confira o regulamento da sua universidade.
+
+## Sobre o projeto
+
+Horas Complementares é um **portfólio pessoal de aprendizagem** que
+documenta a trajetória de formação e desenvolvimento profissional do
+seu criador.
+
+Cada curso, especialização, bootcamp, oficina e evento listado neste
+repositório representa uma oportunidade **pessoalmente concluída ou
+vivida pelo criador** — resultado de anos de estudo contínuo. Cada
+registro nasce de uma experiência real de aprendizagem, sustentada
+pelos certificados e comprovantes de participação do próprio criador.
+Esses documentos permanecem privados; o repositório carrega apenas
+metadados públicos e links oficiais.
+
+Além de documentar conquistas pessoais, o repositório torna
+oportunidades educacionais mais fáceis de descobrir, informando
+instituição, custo, duração, formato, certificado e links oficiais.
+
+Isto é um portfólio pessoal, não um diretório colaborativo de
+conquistas de terceiros. Outras pessoas são bem-vindas para explorar,
+compartilhar, fazer fork e sugerir correções nas informações
+existentes.
 
 ## Números
 
@@ -216,9 +242,10 @@ Versão em inglês: [README.md](README.md).
 
 ## Como contribuir
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: uma pasta por formação em
-`courses/` ou `events/`, sem PDFs, prints ou dados pessoais. Índices são
-gerados — nunca editados à mão.
+Veja [CONTRIBUTING.pt-BR.md](CONTRIBUTING.pt-BR.md). Este é um portfólio
+pessoal: novos registros **não** são aceitos via pull request — correções
+de dados existentes (links, preços, durações, classificação) são bem-vindas.
+Índices são gerados — nunca editados à mão.
 
 ## Critérios de catalogação
 
