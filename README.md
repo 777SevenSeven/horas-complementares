@@ -50,6 +50,10 @@ live in [`collections/destaques/`](collections/destaques/index.md),
 grouped as professional credentials, academic institutions, best free
 opportunities, bootcamps & competitions and hidden gems.
 
+![Featured opportunities — curated programs and institutions](featured-preview.png)
+
+![Featured opportunities index — grouped editorial picks](destaques-preview.png)
+
 ### Selected programs
 
 Concrete picks — each with the reason it stands out, not just a famous
@@ -90,6 +94,8 @@ own record.
   in each `metadata.yml`.
 
 ## Explore the catalog
+
+![Full catalog index — every record with cost, duration and credential info](catalog-preview.png)
 
 | Area | Courses | Index |
 |---|---:|---|

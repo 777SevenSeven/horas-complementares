@@ -50,6 +50,10 @@ agrupados em credenciais profissionais, instituições acadêmicas,
 melhores oportunidades gratuitas, bootcamps & competições e achados
 fora do radar.
 
+![Oportunidades em destaque — programas e instituições selecionados](featured-preview.png)
+
+![Índice de destaques — seleções editoriais agrupadas](destaques-preview.png)
+
 ### Programas selecionados
 
 Escolhas concretas — cada uma com a razão do destaque, não apenas um
@@ -90,6 +94,8 @@ registro.
   em cada `metadata.yml`.
 
 ## Explore o catálogo
+
+![Índice completo do catálogo — cada registro com custo, duração e credencial](catalog-preview.png)
 
 | Área | Cursos | Índice |
 |---|---:|---|
