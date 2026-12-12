@@ -10,16 +10,94 @@
 [![Badges](https://img.shields.io/badge/badges_Credly-20-informational)](badges/)
 [![Idioma](https://img.shields.io/badge/idioma-Português-green)](#)
 
-Um registro pessoal de cursos, especializações, bootcamps, oficinas e
-eventos de tecnologia concluídos, organizado como um **catálogo aberto**
-para ajudar outras pessoas a descobrir oportunidades de formação e
-planejar seu desenvolvimento profissional. Pensado para quem precisa de
-**horas complementares** na graduação e, ao mesmo tempo, para quem está
-montando currículo, mudando de área ou buscando uma especialização.
+![Horas Complementares — catálogo em destaque](social-preview.png)
+
+**117 oportunidades de aprendizagem. 32 instituições. Um catálogo educacional aberto.**
+
+Um portfólio pessoal de aprendizagem e um catálogo estruturado de
+educação em tecnologia — cursos, certificações profissionais,
+bootcamps, especializações, oficinas e eventos. Explore oportunidades
+por custo, duração, instituição, formato, certificado e objetivos de
+preparação profissional.
+
+Construído a partir de experiências reais de aprendizagem — cada
+registro é uma formação pessoalmente concluída ou vivida pelo
+criador — documentado com metadados públicos e fontes oficiais, enquanto
+certificados e dados de verificação pessoais permanecem privados.
 
 > Participação em palestra ou evento **não equivale** a certificação
 > profissional. A aceitação como horas complementares depende das regras
 > de cada instituição — confira o regulamento da sua universidade.
+
+## O que você encontra aqui
+
+- **Cursos e MOOCs** — programas auto-instrucionais com módulos e
+  avaliações próprias.
+- **Certificações profissionais** — programas que emitem credenciais
+  reconhecidas pelo mercado.
+- **Bootcamps, especializações e intensivas** — programas estruturados
+  e práticos.
+- **Eventos** — hackathons, game jams, palestras e competições.
+- **Metadados estruturados** em cada registro: custo, duração, idioma,
+  formato, tipo de certificado e links oficiais — além de um link de
+  credencial pública (`url_credencial`) sempre que existir.
+
+## Explore o catálogo
+
+| Área | Cursos | Índice |
+|---|---:|---|
+| Dados e IA | 27 | [explorar](collections/areas/dados-ia.md) |
+| Web | 20 | [explorar](collections/areas/web.md) |
+| Segurança e redes | 23 | [explorar](collections/areas/seguranca-redes.md) |
+| Marketing e design | 14 | [explorar](collections/areas/marketing-design.md) |
+| Outros | 10 | [explorar](collections/areas/outros.md) |
+| Programação | 9 | [explorar](collections/areas/programacao.md) |
+| Produto e gestão | 7 | [explorar](collections/areas/produto-gestao.md) |
+| Cloud | 4 | [explorar](collections/areas/cloud.md) |
+| Engenharia de software | 3 | [explorar](collections/areas/engenharia-software.md) |
+
+## Comece a explorar
+
+Procura cursos de tecnologia gratuitos? Quer comparar certificações,
+descobrir bootcamps ou encontrar oportunidades para cumprir suas horas
+complementares?
+
+- [Ver o catálogo completo](CATALOG.md) — todos os 122 registros em um
+  único índice.
+- [Oportunidades gratuitas](collections/custos/gratuito.md) — 103
+  programas sem custo.
+- [Por assunto](collections/areas/) — nove áreas de tecnologia.
+- [Trilhas de aprendizagem](collections/trilhas/) — percursos
+  estruturados com múltiplos cursos.
+- Prefere dados machine-readable? Use o [`catalog.json`](catalog.json).
+
+Cada registro inclui metadados estruturados e links para as fontes
+oficiais.
+
+## Números
+
+| Métrica | Valor |
+|---|---|
+| Cursos catalogados | 117 |
+| Eventos (palestras, hackathons, game jams) | 5 |
+| Instituições | 32 |
+| Badges digitais (Credly) | 20 |
+| Com link de credencial pública | 29 |
+| Gratuitos | 103 |
+| Conteúdo grátis, certificado pago | 11 |
+| Pagos | 3 |
+
+## Destaques
+
+- **Google AI Professional Certificate** (natureza `A`) —
+  [registro](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
+- **Especialização em Design Gráfico** (Domestika, natureza `B`) —
+  [registro](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
+- **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
+  [registro](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
+- **HackaSun 2024** — 1º lugar, Categoria 02 (competição presencial,
+  dentro da EXPOASA) —
+  [evento](events/competicao/presencial/gratuito/hackasun-2024/README.md)
 
 ## Sobre o projeto
 
@@ -71,9 +149,9 @@ comprova que a formação existe, não que ela foi concluída.
 
 ## Por que este projeto
 
-A maioria dos catálogos lista cursos apenas por nome e instituição. Este
-é organizado para você decidir de verdade: quanto custa, quanto tempo
-dura, qual o formato, se emite certificado e se prepara para uma
+A maioria dos catálogos lista cursos apenas por nome e instituição.
+Este é organizado para você decidir de verdade: quanto custa, quanto
+tempo dura, qual o formato, se emite certificado e se prepara para uma
 certificação profissional.
 
 ## Para quem é
@@ -84,61 +162,19 @@ certificação profissional.
 - **Quem está mudando de área** procurando trilhas estruturadas em
   tecnologia.
 
-## Explore o catálogo
+## Critérios de catalogação
 
-| Área | Cursos | Índice |
-|---|---:|---|
-| Dados e IA | 27 | [explorar](collections/areas/dados-ia.md) |
-| Web | 20 | [explorar](collections/areas/web.md) |
-| Segurança e redes | 23 | [explorar](collections/areas/seguranca-redes.md) |
-| Marketing e design | 14 | [explorar](collections/areas/marketing-design.md) |
-| Outros | 10 | [explorar](collections/areas/outros.md) |
-| Programação | 9 | [explorar](collections/areas/programacao.md) |
-| Produto e gestão | 7 | [explorar](collections/areas/produto-gestao.md) |
-| Cloud | 4 | [explorar](collections/areas/cloud.md) |
-| Engenharia de software | 3 | [explorar](collections/areas/engenharia-software.md) |
+Consulte [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md) para as regras de
+classificação.
 
-Outros recortes: [por custo](collections/custos/) ·
-[por faixa de preço](collections/precos/) ·
-[por tipo de formação](collections/tipos/) ·
-[por categoria de evento](collections/categorias_evento/) ·
-[por modalidade de evento](collections/modalidades/) ·
-[por preparação](collections/preparacao/) ·
-[por duração](collections/duracao/) · [por idioma](collections/idiomas/) ·
-[eventos](collections/eventos/) · [trilhas](collections/trilhas/)
-
-## Destaques
-
-- **Google AI Professional Certificate** (natureza `A`) —
-  [registro](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
-- **Especialização em Design Gráfico** (Domestika, natureza `B`) —
-  [registro](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
-- **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
-  [registro](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
-- **HackaSun 2024** — 1º lugar, Categoria 02 (competição presencial,
-  dentro da EXPOASA) —
-  [evento](events/competicao/presencial/gratuito/hackasun-2024/README.md)
-
-## Números
-
-| Métrica | Valor |
-|---|---|
-| Cursos catalogados | 117 |
-| Eventos (palestras, hackathons, game jams) | 5 |
-| Instituições | 32 |
-| Badges digitais (Credly) | 20 |
-| Gratuitos | 103 |
-| Conteúdo grátis, certificado pago | 11 |
-| Pagos | 3 |
-
-## Navegação rápida
-
-- [`CATALOG.md`](CATALOG.md) — todos os cursos e eventos
-- [`catalog.json`](catalog.json) — dados completos para filtragem
-- [`courses/`](courses/) — formações por instituição e custo
-- [`events/`](events/) — palestras, hackathons e eventos
-- [`companies/`](companies/) — formações por instituição
-- [`badges/`](badges/) — badges digitais (Credly)
+- Um registro por formação; duplicatas em formatos diferentes viram um
+  único item.
+- Nada é promovido de `natureza` sem evidência no documento ou na página
+  oficial.
+- Sem duração, preço ou link inventados — na dúvida, `desconhecido` ou
+  `a-verificar`.
+- Eventos ficam em `events/`; badges digitais em `badges/` — nunca
+  misturados com cursos.
 
 ## Estrutura
 
@@ -161,6 +197,7 @@ collections/                        índices navegáveis gerados
     modalidades/ preparacao/ duracao/ idiomas/ eventos/ trilhas/
 scripts/                            automação e geração de índices
 schemas/                            modelos e validação dos metadados
+TAXONOMIA.md      regras oficiais de classificação
 CATALOG.md        índice geral (gerado)
 catalog.json      catálogo completo em JSON (gerado)
 CONTRIBUTING.md   como contribuir
@@ -175,18 +212,10 @@ CONTRIBUTING.md   como contribuir
 | `conteudo-gratuito-certificado-pago` | conteúdo auditável grátis; certificado exige pagamento |
 
 Cursos não gratuitos ficam em uma subpasta de **faixa de preço**:
-
-| Pasta | Preço de referência (BRL) |
-|---|---|
-| `ate-50-reais` | até R$ 50 |
-| `50-a-150-reais` | R$ 50 a R$ 150 |
-| `150-a-400-reais` | R$ 150 a R$ 400 |
-| `400-a-1000-reais` | R$ 400 a R$ 1.000 |
-| `acima-de-1000-reais` | acima de R$ 1.000 |
-| `preco-desconhecido` | preço varia ou ainda não confirmado |
-
-O campo `faixa_preco` do `metadata.yml` deve ser igual ao nome da
-subpasta. Preços mudam — confirme na página oficial antes de decidir.
+`ate-50-reais`, `50-a-150-reais`, `150-a-400-reais`,
+`400-a-1000-reais`, `acima-de-1000-reais`, `preco-desconhecido`. O campo
+`faixa_preco` do `metadata.yml` deve ser igual ao nome da subpasta.
+Preços mudam — confirme na página oficial antes de decidir.
 
 ### Tipo de formação (subpasta de `courses/`)
 
@@ -284,24 +313,26 @@ pessoal: novos registros **não** são aceitos via pull request — correções
 de dados existentes (links, preços, durações, classificação) são bem-vindas.
 Índices são gerados — nunca editados à mão.
 
-## Critérios de catalogação
+## Navegação rápida
 
-Consulte [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md) para as regras de classificação.
-
-- Um registro por formação; duplicatas em formatos diferentes viram um
-  único item.
-- Nada é promovido de `natureza` sem evidência no documento ou na página
-  oficial.
-- Sem duração, preço ou link inventados — na dúvida, `desconhecido` ou
-  `a-verificar`.
-- Eventos ficam em `events/`; badges digitais em `badges/` — nunca
-  misturados com cursos.
+- [`CATALOG.md`](CATALOG.md) — todos os cursos e eventos
+- [`catalog.json`](catalog.json) — dados completos para filtragem
+- [`courses/`](courses/) — formações por instituição e custo
+- [`events/`](events/) — palestras, hackathons e eventos
+- [`companies/`](companies/) — formações por instituição
+- [`badges/`](badges/) — badges digitais (Credly)
 
 ## Privacidade
 
 Nenhum certificado, print ou imagem entra neste repositório. Registros não
 contêm nome completo, códigos de verificação, QR codes ou datas de
 nascimento — apenas metadados públicos do curso e links oficiais.
+
+## Gostou do que viu?
+
+Se este catálogo ajudou você a descobrir uma oportunidade de
+aprendizagem, considere dar uma estrela — isso ajuda outras pessoas a
+encontrá-lo também.
 
 ## Licença
 
