@@ -43,6 +43,43 @@ verification data stay private.
   format, certificate type and official links — plus a public
   credential link (`url_credencial`) whenever one exists.
 
+## Featured opportunities
+
+A curated selection — not a quality ranking. The full editorial picks
+live in [`collections/destaques/`](collections/destaques/index.md),
+grouped as professional credentials, academic institutions, best free
+opportunities, bootcamps & competitions and hidden gems.
+
+### Featured institutions
+
+Recognizable names in the catalog — their presence here does not imply
+endorsement; every program is offered by the institution listed in its
+own record.
+
+- [Google](companies/google/README.md) — AI professional certificate
+  and career courses
+- [Meta](companies/meta/README.md) — data and AI courses
+- [Microsoft](companies/microsoft/README.md) — cloud and GenAI courses
+- [Cisco Networking Academy](companies/cisco-netacad/README.md) —
+  career paths and programming courses
+- [Fundação Estudar](companies/fundacao-estudar/README.md) — including
+  Harvard's CS50 in Portuguese
+- [Domestika](companies/domestika/README.md) — design specialization
+
+[Browse all 32 institutions →](companies/)
+
+### Selected records
+
+- **Google AI Professional Certificate** (nature `A`) —
+  [record](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
+- **Graphic Design Specialization** (Domestika, nature `B`) —
+  [record](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
+- **Riachuelo Bootcamp — Cybersecurity** (DIO, 40 h) —
+  [record](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
+- **HackaSun 2024** — 1st place, Category 02 (in-person competition
+  inside EXPOASA) —
+  [event](events/competicao/presencial/gratuito/hackasun-2024/README.md)
+
 ## Explore the catalog
 
 | Area | Courses | Index |
@@ -86,18 +123,6 @@ sources.
 | Free | 103 |
 | Free content, paid certificate | 11 |
 | Paid | 3 |
-
-## Featured opportunities
-
-- **Google AI Professional Certificate** (nature `A`) —
-  [record](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
-- **Graphic Design Specialization** (Domestika, nature `B`) —
-  [record](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
-- **Riachuelo Bootcamp — Cybersecurity** (DIO, 40 h) —
-  [record](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
-- **HackaSun 2024** — 1st place, Category 02 (in-person competition
-  inside EXPOASA) —
-  [event](events/competicao/presencial/gratuito/hackasun-2024/README.md)
 
 ## About this project
 
@@ -189,6 +214,7 @@ events/<category>/<modality>/<cost>/<event>/
 companies/<institution>/README.md   institution directory
 badges/credly/<badge>.yml           digital badges (Credly)
 collections/                        generated browsable indexes
+    featured.yml                  editorial picks (source for destaques/)
     areas/ costs/ precos/ types/ categorias_evento/
     modalidades/ preparacao/ duracao/ idiomas/ eventos/ trilhas/
 scripts/                            automation and index generation

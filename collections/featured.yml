@@ -1,0 +1,68 @@
+# Curadoria editorial do catálogo.
+#
+# Não é um ranking de qualidade — cada item tem uma razão de destaque.
+# `id` deve ser o `id` de um metadata.yml em courses/ ou events/.
+# `categoria` agrupa a vitrine; `motivo` explica o destaque em uma frase.
+#
+# Categorias:
+#   professional-credentials  certificações e credenciais de mercado
+#   academic-institutions     instituições acadêmicas ou conteúdo universitário
+#   best-free                 melhor custo-benefício gratuito
+#   bootcamps-competitions    programas intensivos e competições
+#   hidden-gems               achados fora do radar, com valor real
+
+featured:
+  # --- Professional credentials -------------------------------------
+  - id: google-ai-professional-certificate
+    categoria: professional-credentials
+    motivo: "The catalog's only nature-A record — a complete professional certificate with a public credential link."
+  - id: junior-cybersecurity-analyst
+    categoria: professional-credentials
+    motivo: "Cisco career path completed end-to-end, verified by a Credly badge."
+  - id: network-technician
+    categoria: professional-credentials
+    motivo: "Cisco career path completed end-to-end, verified by a Credly badge."
+
+  # --- Academic institutions ----------------------------------------
+  - id: cc50-harvard-cs50
+    categoria: academic-institutions
+    motivo: "Harvard's CS50 in Portuguese, free with a completion certificate — rare academic access."
+
+  # --- Best free opportunities --------------------------------------
+  - id: introduction-to-cybersecurity
+    categoria: best-free
+    motivo: "Free Cisco course that issues a Credly badge — strong cost-to-credential ratio."
+  - id: network-defense
+    categoria: best-free
+    motivo: "Free Cisco security course with a verifiable badge."
+  - id: f1ndx-osint-training
+    categoria: best-free
+    motivo: "Free Trace Labs OSINT learning path — niche content usually behind paywalls."
+  - id: open-source-intelligence
+    categoria: best-free
+    motivo: "Free Basel Institute/ICAR OSINT course used by real investigators."
+
+  # --- Bootcamps & competitions -------------------------------------
+  - id: bootcamp-riachuelo-ciberseguranca
+    categoria: bootcamps-competitions
+    motivo: "40-hour DIO/Riachuelo cybersecurity bootcamp, completely free."
+  - id: imersao-frontend-alura
+    categoria: bootcamps-competitions
+    motivo: "Alura front-end immersion — intensive project-based format."
+  - id: hackasun-2024
+    categoria: bootcamps-competitions
+    motivo: "1st place, Category 02 — in-person competition inside EXPOASA."
+  - id: edtech-hackathon-2024
+    categoria: bootcamps-competitions
+    motivo: "German-Brazilian EdTech hackathon at Goethe-Institut São Paulo."
+
+  # --- Hidden gems ----------------------------------------------------
+  - id: osint
+    categoria: hidden-gems
+    motivo: "Scenario-based OSINT investigation — learn by doing real cases."
+  - id: introduction-to-osint
+    categoria: hidden-gems
+    motivo: "Free Centri OSINT course with completion certificate, low visibility but solid content."
+  - id: ai-assisted-code-modernization-ibm
+    categoria: hidden-gems
+    motivo: "Graded project: modernize a legacy codebase alongside an AI agent — a format most catalogs miss."

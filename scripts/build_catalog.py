@@ -329,7 +329,7 @@ def main():
     # collections/
     col = os.path.join(ROOT, "collections")
     for sub in ("areas", "custos", "precos", "tipos", "categorias_evento",
-                "modalidades", "preparacao", "duracao", "idiomas"):
+                "modalidades", "preparacao", "duracao", "idiomas", "destaques"):
         d = os.path.join(col, sub)
         if os.path.isdir(d):
             import shutil
@@ -398,6 +398,47 @@ def main():
              _simple_index(f"Events — duration: {DUR_LABEL[b]}", "", sel,
                            os.path.join(col, "duracao"), key=dur_bucket))
     wcol("areas", "_index.md", "# Índice por área\n\nGerado automaticamente por `scripts/build_catalog.py`.\n")
+
+    # collections/destaques/ — curadoria editorial (collections/featured.yml)
+    featured_path = os.path.join(col, "featured.yml")
+    if os.path.isfile(featured_path):
+        fdata = yaml.safe_load(open(featured_path, encoding="utf-8")) or {}
+        by_id = {r["id"]: r for r in all_items}
+        cat_label = {
+            "professional-credentials": "Professional credentials",
+            "academic-institutions": "Academic institutions",
+            "best-free": "Best free opportunities",
+            "bootcamps-competitions": "Bootcamps & competitions",
+            "hidden-gems": "Hidden gems",
+        }
+        picks = fdata.get("featured") or []
+        for f in picks:
+            if f.get("id") not in by_id:
+                print(f"aviso: featured.yml — id desconhecido "
+                      f"'{f.get('id')}' (categoria {f.get('categoria')})")
+        L = ["# Featured opportunities", "",
+             "An editorial selection from the catalog — not a quality "
+             "ranking. Every pick carries the reason it was highlighted. "
+             "Source: `collections/featured.yml` (edit it, then run "
+             "`scripts/build_catalog.py`).", ""]
+        seen = set()
+        for cat in cat_label:
+            items = [f for f in picks
+                     if f.get("categoria") == cat and f.get("id") in by_id]
+            if not items:
+                continue
+            L += [f"## {cat_label[cat]}", "",
+                  "| Program | Institution | Why featured |", "|---|---|---|"]
+            for f in items:
+                r = by_id[f["id"]]
+                seen.add(f["id"])
+                rel = os.path.relpath(os.path.join(ROOT, r["caminho"]),
+                                      os.path.join(col, "destaques")).replace(os.sep, "/")
+                tipo = " (event)" if r["tipo"] == "evento" else ""
+                L.append(f"| [{r['titulo']}{tipo}]({rel}) | {r['instituicao']} "
+                         f"| {f.get('motivo', '')} |")
+            L.append("")
+        wcol("destaques", "index.md", "\n".join(L))
 
     print(f"{len(records)} itens ({len(courses)} cursos, {len(events)} eventos) -> índices gerados")
 
