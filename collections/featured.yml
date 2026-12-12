@@ -9,7 +9,10 @@
 #   academic-institutions     instituições acadêmicas ou conteúdo universitário
 #   best-free                 melhor custo-benefício gratuito
 #   bootcamps-competitions    programas intensivos e competições
-#   hidden-gems               achados fora do radar, com valor real
+#   hidden-gems               achados fora do radar: conteúdo substancial
+#                             que a maioria não encontraria sozinha —
+#                             acesso gratuito/barato, credencial
+#                             verificável ou avaliação prática real
 
 featured:
   # --- Professional credentials -------------------------------------

@@ -12,7 +12,7 @@
 
 ![Horas Complementares — catalog at a glance](social-preview.png)
 
-**117 learning opportunities. 32 institutions. One open educational catalog.**
+**122 educational records. 32 institutions. One open educational catalog.**
 
 A personal learning portfolio and structured catalog of technology
 education — courses, professional certifications, bootcamps,
@@ -56,15 +56,14 @@ Recognizable names in the catalog — their presence here does not imply
 endorsement; every program is offered by the institution listed in its
 own record.
 
-- [Google](companies/google/README.md) — AI professional certificate
-  and career courses
-- [Meta](companies/meta/README.md) — data and AI courses
-- [Microsoft](companies/microsoft/README.md) — cloud and GenAI courses
-- [Cisco Networking Academy](companies/cisco-netacad/README.md) —
-  career paths and programming courses
-- [Fundação Estudar](companies/fundacao-estudar/README.md) — including
-  Harvard's CS50 in Portuguese
-- [Domestika](companies/domestika/README.md) — design specialization
+| Institution | What you'll find |
+|---|---|
+| [Google](companies/google/README.md) | AI professional certificate and career courses |
+| [Meta](companies/meta/README.md) | Data and AI courses |
+| [Microsoft](companies/microsoft/README.md) | Cloud and GenAI courses |
+| [Cisco Networking Academy](companies/cisco-netacad/README.md) | Career paths and programming courses |
+| [Fundação Estudar](companies/fundacao-estudar/README.md) | Academic programs — including Harvard's CS50 in Portuguese |
+| [Domestika](companies/domestika/README.md) | Design courses and specialization |
 
 [Browse all 32 institutions →](companies/)
 

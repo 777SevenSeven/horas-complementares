@@ -1,6 +1,6 @@
 # Featured opportunities
 
-An editorial selection from the catalog — not a quality ranking. Every pick carries the reason it was highlighted. Source: `collections/featured.yml` (edit it, then run `scripts/build_catalog.py`).
+An editorial selection from the catalog — not a quality ranking. Every pick carries the reason it was highlighted. Hidden gems are judged on substance over fame: free or low-cost access, verifiable credential, real-world assessment, or a provider most people would not find on their own. Source: `collections/featured.yml` (edit it, then run `scripts/build_catalog.py`).
 
 ## Professional credentials
 

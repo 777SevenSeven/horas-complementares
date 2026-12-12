@@ -12,7 +12,7 @@
 
 ![Horas Complementares — catálogo em destaque](social-preview.png)
 
-**117 oportunidades de aprendizagem. 32 instituições. Um catálogo educacional aberto.**
+**122 registros educacionais. 32 instituições. Um catálogo educacional aberto.**
 
 Um portfólio pessoal de aprendizagem e um catálogo estruturado de
 educação em tecnologia — cursos, certificações profissionais,
@@ -56,15 +56,14 @@ Nomes conhecidos do catálogo — a presença aqui não implica endosso;
 cada programa é oferecido pela instituição indicada no próprio
 registro.
 
-- [Google](companies/google/README.md) — certificado profissional de
-  IA e cursos de carreira
-- [Meta](companies/meta/README.md) — cursos de dados e IA
-- [Microsoft](companies/microsoft/README.md) — cursos de cloud e GenAI
-- [Cisco Networking Academy](companies/cisco-netacad/README.md) —
-  trilhas de carreira e cursos de programação
-- [Fundação Estudar](companies/fundacao-estudar/README.md) — incluindo
-  o CS50 de Harvard em português
-- [Domestika](companies/domestika/README.md) — especialização em design
+| Instituição | O que você encontra |
+|---|---|
+| [Google](companies/google/README.md) | Certificado profissional de IA e cursos de carreira |
+| [Meta](companies/meta/README.md) | Cursos de dados e IA |
+| [Microsoft](companies/microsoft/README.md) | Cursos de cloud e GenAI |
+| [Cisco Networking Academy](companies/cisco-netacad/README.md) | Trilhas de carreira e cursos de programação |
+| [Fundação Estudar](companies/fundacao-estudar/README.md) | Programas acadêmicos — incluindo o CS50 de Harvard em português |
+| [Domestika](companies/domestika/README.md) | Cursos de design e especialização |
 
 [Ver todas as 32 instituições →](companies/)
 
