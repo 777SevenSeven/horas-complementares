@@ -1,19 +1,19 @@
 # Ethical and Regulatory Implications of Generative AI
 
-- **Instituição:** Microsoft / Coursera
-- **Área:** `dados-ia` · `etica-em-ia`
-- **Natureza:** C — curso técnico ou MOOC com programa e avaliação
-- **Tipo:** MOOC
-- **Custo:** conteudo-gratuito-certificado-pago (conteúdo gratuito, certificado pago)
-- **Faixa de preço:** `50-a-150-reais` (R$ 50 a R$ 150)
-- **Idioma:** en
-- **Certificado:** certificado-de-curso-coursera
-- **Preparação para:** a confirmar
-- **Status:** `a-verificar`
-- **Link oficial:** a verificar
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** Microsoft / Coursera
+- **Area:** `dados-ia` · `etica-em-ia`
+- **Nature:** C — technical course or MOOC
+- **Type:** MOOC
+- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`)
+- **Price range:** `50-a-150-reais` (R$ 50 to R$ 150)
+- **Language:** en
+- **Certificate:** certificado-de-curso-coursera
+- **Preparation for:** to be confirmed
+- **Status:** `to verify`
+- **Official link:** to be verified
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

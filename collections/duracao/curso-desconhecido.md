@@ -1,8 +1,8 @@
-# Cursos — duração: Duração desconhecida
+# Courses — duration: Duration unknown
 
 ## desconhecido
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [AI Fundamentals](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | a-verificar |
 | [Angular](../../courses/sololearn/mooc/gratuito/angular/README.md) | SoloLearn | C | a-verificar |

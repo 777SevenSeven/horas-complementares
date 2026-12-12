@@ -1,10 +1,10 @@
-# Tipo de formação: Trilha
+# Program type: Learning path
 
-Cursos agrupados por formato.
+Courses grouped by format.
 
 ## trilha
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Junior Cybersecurity Analyst (career path)](../../courses/cisco-netacad/trilha/gratuito/junior-cybersecurity-analyst/README.md) | Cisco Networking Academy / OpenEDG | B | a-verificar |
 | [Network Technician (career path)](../../courses/cisco-netacad/trilha/gratuito/network-technician/README.md) | Cisco Networking Academy / OpenEDG | B | a-verificar |

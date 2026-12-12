@@ -1,8 +1,8 @@
 # Programming Hub
 
-Instituição catalogada no Horas Complementares — 44 formação(ões).
+Institution cataloged in Horas Complementares — 44 program(s).
 
-| Formação | Área | Natureza | Tipo | Custo | Status |
+| Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
 | [Artificial Intelligence Certification Course](../../courses/programming-hub/mooc/gratuito/artificial-intelligence/README.md) | dados-ia | C | MOOC | gratuito | a-verificar |
 | [Blockchain Certification Course](../../courses/programming-hub/mooc/gratuito/blockchain/README.md) | seguranca-redes | C | MOOC | gratuito | a-verificar |

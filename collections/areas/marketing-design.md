@@ -1,8 +1,8 @@
-# Área: marketing-design
+# Area: marketing-design
 
-Formações catalogadas nesta área.
+Programs cataloged in this area.
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Design de logos: do conceito à apresentação](../../courses/domestika/mooc/pago/preco-desconhecido/design-de-logos/README.md) | Domestika | C | a-verificar |
 | [Digital Marketing Advanced Certification Course](../../courses/programming-hub/mooc/gratuito/digital-marketing-avancado/README.md) | Programming Hub | C | a-verificar |

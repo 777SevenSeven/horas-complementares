@@ -1,10 +1,10 @@
-# Faixa de preço: R$ 50 a R$ 150
+# Price range: R$ 50 to R$ 150
 
-Cursos pagos e certificados pagos por faixa de preço.
+Paid courses and paid certificates by price range.
 
 ## Todos
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [AI Fundamentals](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | a-verificar |
 | [Ethical and Regulatory Implications of Generative AI](../../courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ethical-genai-microsoft/README.md) | Microsoft / Coursera | C | a-verificar |

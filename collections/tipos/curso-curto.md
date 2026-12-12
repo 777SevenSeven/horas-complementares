@@ -1,10 +1,10 @@
-# Tipo de formação: Curso curto
+# Program type: Short course
 
-Cursos agrupados por formato.
+Courses grouped by format.
 
 ## curso-curto
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [1. Conceitos básicos de IA generativa (Azure)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-conceitos-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
 | [2. Conceitos básicos do Serviço OpenAI do Azure](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/azure-openai/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |

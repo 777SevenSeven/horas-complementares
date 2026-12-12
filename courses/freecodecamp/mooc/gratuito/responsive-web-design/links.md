@@ -1,5 +1,5 @@
 # Links
 
-- Oficial: https://freecodecamp.org/certification/777SevenSeven/responsive-web-design
+- Official: https://freecodecamp.org/certification/777SevenSeven/responsive-web-design
 
-_Códigos de verificação e dados pessoais não são publicados._
+_Verification codes and personal data are not published._

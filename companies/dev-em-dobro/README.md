@@ -1,7 +1,7 @@
 # Dev em Dobro
 
-Instituição catalogada no Horas Complementares — 1 formação(ões).
+Institution cataloged in Horas Complementares — 1 program(s).
 
-| Formação | Área | Natureza | Tipo | Custo | Status |
+| Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
-| [Semana do Zero ao Programador Contratado](../../courses/dev-em-dobro/intensiva/gratuito/semana-zero-ao-programador/README.md) | web | D | Intensiva | gratuito | a-verificar |
+| [Semana do Zero ao Programador Contratado](../../courses/dev-em-dobro/intensiva/gratuito/semana-zero-ao-programador/README.md) | web | D | Intensive | gratuito | a-verificar |

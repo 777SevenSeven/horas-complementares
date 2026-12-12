@@ -1,20 +1,19 @@
 # Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas
 
-- **Instituição:** Econodata
-- **Área:** `produto-gestao` · `vendas/podcast`
-- **Natureza:** E — palestra, webinar ou evento pontual
-- **Modalidade:** virtual
-- **Categoria:** Webinar
-- **Custo:** gratuito (gratuito)
-- **Duração:** 1 hora
-- **Idioma:** pt
-- **Certificado:** certificado-de-participacao
-- **Evento pai:** nenhum
-- **Status:** `a-verificar`
-- **Link oficial:** a verificar
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** Econodata
+- **Area:** `produto-gestao` · `vendas/podcast`
+- **Nature:** E — lecture, webinar or event
+- **Modality:** virtual
+- **Category:** Webinar
+- **Cost:** Free (`gratuito`)
+- **Duration:** 1 hora
+- **Language:** pt
+- **Certificate:** certificado-de-participacao
+- **Status:** `to verify`
+- **Official link:** to be verified
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

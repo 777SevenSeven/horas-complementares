@@ -1,10 +1,10 @@
-# Badges Credly
+# Credly Badges
 
-Índice gerado em 2026-12-12 a partir do perfil público [credly.com/users/andre-antonio-da-silva-queiroz](https://www.credly.com/users/andre-antonio-da-silva-queiroz).
+Index generated on 2026-12-12 from the public profile [credly.com/users/andre-antonio-da-silva-queiroz](https://www.credly.com/users/andre-antonio-da-silva-queiroz).
 
-Badges digitais não são cursos: representam marcos dentro de programas de formação. Quando uma badge corresponde a um curso catalogado, o campo `curso_relacionado` aponta para ele.
+Digital badges are not courses: they represent milestones inside training programs. When a badge matches a cataloged course, the `curso_relacionado` field points to it.
 
-| Badge | Instituição | Emissão | Curso relacionado |
+| Badge | Institution | Issued | Related course |
 |---|---|---|---|
 | [English for IT 1](credly/english-for-it-1.yml) | Cisco | 2024-12-17 | english-for-it-1 |
 | [English for IT 2](credly/english-for-it-2.yml) | Cisco | 2024-12-17 | english-for-it-2 |

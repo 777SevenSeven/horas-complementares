@@ -1,1 +1,1 @@
-# Eventos — duração: Integral — 5 a 8 h
+# Events — duration: Full-day — 5 to 8 h

@@ -1,19 +1,19 @@
 # 2. Conceitos básicos do Serviço OpenAI do Azure
 
-- **Instituição:** Escola do Trabalhador 4.0 (MTE/Microsoft)
-- **Área:** `cloud` · `azure/openai`
-- **Natureza:** D — workshop, bootcamp ou imersão
-- **Tipo:** Curso curto
-- **Custo:** gratuito (gratuito)
-- **Duração:** 30 minutos
-- **Idioma:** pt
-- **Certificado:** certificado-de-conclusao
-- **Preparação para:** a confirmar
-- **Status:** `a-verificar`
-- **Link oficial:** a verificar
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** Escola do Trabalhador 4.0 (MTE/Microsoft)
+- **Area:** `cloud` · `azure/openai`
+- **Nature:** D — workshop, bootcamp or immersion
+- **Type:** Short course
+- **Cost:** Free (`gratuito`)
+- **Duration:** 30 minutos
+- **Language:** pt
+- **Certificate:** certificado-de-conclusao
+- **Preparation for:** to be confirmed
+- **Status:** `to verify`
+- **Official link:** to be verified
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

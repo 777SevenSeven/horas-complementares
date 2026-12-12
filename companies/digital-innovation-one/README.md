@@ -1,7 +1,7 @@
 # Digital Innovation One (parceria Riachuelo)
 
-Instituição catalogada no Horas Complementares — 1 formação(ões).
+Institution cataloged in Horas Complementares — 1 program(s).
 
-| Formação | Área | Natureza | Tipo | Custo | Status |
+| Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
 | [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | seguranca-redes | D | Bootcamp | gratuito | a-verificar |

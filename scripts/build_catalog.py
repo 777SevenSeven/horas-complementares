@@ -44,33 +44,33 @@ CATEGORIAS_EVENTO = {"competicao", "palestra", "webinar", "exposicao",
 PREPARACAO = {"certificacao-profissional", "curso-tecnico", "exame-seletivo",
               "nenhum", "desconhecido"}
 
-NATUREZA_LABEL = {"A": "A — certificação profissional de mercado",
-                  "B": "B — especialização ou formação longa",
-                  "C": "C — curso técnico ou MOOC",
-                  "D": "D — workshop, bootcamp ou imersão",
-                  "E": "E — palestra, webinar ou evento"}
-CUSTO_LABEL = {"gratuito": "Gratuito", "pago": "Pago",
-               "conteudo-gratuito-certificado-pago": "Conteúdo gratuito, certificado pago"}
-FAIXA_LABEL = {"ate-50-reais": "Até R$ 50", "50-a-150-reais": "R$ 50 a R$ 150",
-               "150-a-400-reais": "R$ 150 a R$ 400", "400-a-1000-reais": "R$ 400 a R$ 1.000",
-               "acima-de-1000-reais": "Acima de R$ 1.000",
-               "preco-desconhecido": "Preço a confirmar"}
-TIPO_LABEL = {"bootcamp": "Bootcamp", "especializacao": "Especialização",
-              "trilha": "Trilha", "mooc": "MOOC",
-              "curso-profissional": "Curso profissional",
-              "intensiva": "Intensiva", "curso-curto": "Curso curto",
-              "outro": "Outro"}
-MODALIDADE_LABEL = {"virtual": "Virtual", "presencial": "Presencial",
-                    "hibrido": "Híbrido", "desconhecido": "Modalidade desconhecida"}
-CATEGORIA_EVENTO_LABEL = {"competicao": "Competição", "palestra": "Palestra",
-                          "webinar": "Webinar", "exposicao": "Exposição",
-                          "conferencia": "Conferência", "workshop": "Workshop",
-                          "outro": "Outro"}
-PREPARACAO_LABEL = {"certificacao-profissional": "Preparatório para certificação profissional",
-                    "curso-tecnico": "Preparatório para curso técnico",
-                    "exame-seletivo": "Preparatório para exame/processo seletivo",
-                    "nenhum": "Sem certificação-alvo específica",
-                    "desconhecido": "Objetivo desconhecido"}
+NATUREZA_LABEL = {"A": "A — professional market certification",
+                  "B": "B — specialization or long program",
+                  "C": "C — technical course or MOOC",
+                  "D": "D — workshop, bootcamp or immersion",
+                  "E": "E — lecture, webinar or event"}
+CUSTO_LABEL = {"gratuito": "Free", "pago": "Paid",
+               "conteudo-gratuito-certificado-pago": "Free content, paid certificate"}
+FAIXA_LABEL = {"ate-50-reais": "Up to R$ 50", "50-a-150-reais": "R$ 50 to R$ 150",
+               "150-a-400-reais": "R$ 150 to R$ 400", "400-a-1000-reais": "R$ 400 to R$ 1,000",
+               "acima-de-1000-reais": "Above R$ 1,000",
+               "preco-desconhecido": "Price to be confirmed"}
+TIPO_LABEL = {"bootcamp": "Bootcamp", "especializacao": "Specialization",
+              "trilha": "Learning path", "mooc": "MOOC",
+              "curso-profissional": "Professional course",
+              "intensiva": "Intensive", "curso-curto": "Short course",
+              "outro": "Other"}
+MODALIDADE_LABEL = {"virtual": "Virtual", "presencial": "In person",
+                    "hibrido": "Hybrid", "desconhecido": "Modality unknown"}
+CATEGORIA_EVENTO_LABEL = {"competicao": "Competition", "palestra": "Lecture",
+                          "webinar": "Webinar", "exposicao": "Exhibition",
+                          "conferencia": "Conference", "workshop": "Workshop",
+                          "outro": "Other"}
+PREPARACAO_LABEL = {"certificacao-profissional": "Professional certification prep",
+                    "curso-tecnico": "Technical course prep",
+                    "exame-seletivo": "Exam/selection process prep",
+                    "nenhum": "No specific certification goal",
+                    "desconhecido": "Goal unknown"}
 
 
 def load_dir(base, kind, expected_parts, errors, records):
@@ -203,10 +203,10 @@ def index_page(title, subtitle, items, groups, outdir):
         rows = []
         for r in sorted(sel, key=lambda x: x["titulo"].lower()):
             rel = os.path.relpath(os.path.join(ROOT, r["caminho"]), outdir).replace(os.sep, "/")
-            tipo = " (evento)" if r["tipo"] == "evento" else ""
+            tipo = " (event)" if r["tipo"] == "evento" else ""
             rows.append([f"[{r['titulo']}{tipo}]({rel})", r["instituicao"],
                          NATUREZA_LABEL[r["natureza"]].split(" — ")[0], r["status"]])
-        lines += table(["Formação", "Instituição", "Natureza", "Status"], rows) + [""]
+        lines += table(["Program", "Institution", "Nature", "Status"], rows) + [""]
     return "\n".join(lines)
 
 
@@ -255,13 +255,13 @@ CURSO_DUR_BUCKETS = ["micro", "curta", "basica", "intermediaria",
                      "extensa", "longa", "desconhecido"]
 EVENTO_DUR_BUCKETS = ["relampago", "curto", "meio-periodo", "integral",
                       "multidias", "desconhecido"]
-DUR_LABEL = {"micro": "Micro — até 2 h", "curta": "Curta — 2 a 10 h",
-             "basica": "Básica — 10 a 30 h", "intermediaria": "Intermediária — 30 a 60 h",
-             "extensa": "Extensa — 60 a 120 h", "longa": "Formação longa — mais de 120 h",
-             "relampago": "Relâmpago — até 1 h", "curto": "Curto — 1 a 3 h",
-             "meio-periodo": "Meio período — 3 a 5 h", "integral": "Integral — 5 a 8 h",
-             "multidias": "Multidias — mais de 1 dia",
-             "desconhecido": "Duração desconhecida"}
+DUR_LABEL = {"micro": "Micro — up to 2 h", "curta": "Short — 2 to 10 h",
+             "basica": "Basic — 10 to 30 h", "intermediaria": "Intermediate — 30 to 60 h",
+             "extensa": "Extensive — 60 to 120 h", "longa": "Long program — over 120 h",
+             "relampago": "Lightning — up to 1 h", "curto": "Short — 1 to 3 h",
+             "meio-periodo": "Half-day — 3 to 5 h", "integral": "Full-day — 5 to 8 h",
+             "multidias": "Multi-day — over 1 day",
+             "desconhecido": "Duration unknown"}
 
 
 def main():
@@ -279,29 +279,29 @@ def main():
 
     # CATALOG.md
     lines = ["# Catálogo", "",
-             f"Índice gerado automaticamente em {generated}. Não edite à mão — "
-             "edite os `metadata.yml` em `courses/` e `events/` e rode "
+             f"Auto-generated index as of {generated}. Do not edit by hand — "
+             "edit the `metadata.yml` files in `courses/` and `events/` and run "
              "`scripts/build_catalog.py`.", "",
-             "Organização física: `courses/<inst>/<tipo>/gratuito/<curso>/` e "
-             "`courses/<inst>/<tipo>/<custo>/<faixa_preco>/<curso>/`, e "
-             "`events/<categoria>/<modalidade>/<custo>/<evento>/`.", ""]
+             "Physical layout: `courses/<inst>/<type>/gratuito/<course>/` and "
+             "`courses/<inst>/<type>/<cost>/<price-range>/<course>/`, plus "
+             "`events/<category>/<modality>/<cost>/<event>/`.", ""]
     by_area = {}
     for r in courses:
         by_area.setdefault(r["area"], []).append(r)
     for area in sorted(by_area):
-        lines += [f"## {area} (cursos)", ""]
+        lines += [f"## {area} (courses)", ""]
         rows = [[f"[{r['titulo']}]({r['caminho']})", r["instituicao"],
                  r["natureza"], TIPO_LABEL.get(r.get("tipo_formacao"), ""),
                  r["custo"], r["status"]]
                 for r in sorted(by_area[area], key=lambda x: x["titulo"].lower())]
-        lines += table(["Curso", "Instituição", "Natureza", "Tipo", "Custo", "Status"], rows) + [""]
+        lines += table(["Course", "Institution", "Nature", "Type", "Cost", "Status"], rows) + [""]
     if events:
         lines += ["## Eventos", ""]
         rows = [[f"[{r['titulo']}]({r['caminho']})", r["instituicao"],
                  r["natureza"], CATEGORIA_EVENTO_LABEL.get(r.get("categoria"), ""),
                  MODALIDADE_LABEL.get(r.get("modalidade"), ""), r["status"]]
                 for r in sorted(events, key=lambda x: x["titulo"].lower())]
-        lines += table(["Evento", "Instituição", "Natureza", "Categoria", "Modalidade", "Status"], rows) + [""]
+        lines += table(["Event", "Institution", "Nature", "Category", "Modality", "Status"], rows) + [""]
     write(os.path.join(ROOT, "CATALOG.md"), "\n".join(lines))
 
     # companies/
@@ -316,8 +316,8 @@ def main():
         by_inst.setdefault(r.get("instituicao_dir") or r["instituicao"], []).append(r)
     for slug, items in sorted(by_inst.items()):
         L = [f"# {items[0]['instituicao'].split(' / ')[0]}", "",
-             f"Instituição catalogada no Horas Complementares — {len(items)} formação(ões).", "",
-             "| Formação | Área | Natureza | Tipo | Custo | Status |", "|---|---|---|---|---|---|"]
+             f"Institution cataloged in Horas Complementares — {len(items)} program(s).", "",
+             "| Program | Area | Nature | Type | Cost | Status |", "|---|---|---|---|---|---|"]
         for r in sorted(items, key=lambda x: x["titulo"].lower()):
             rel = os.path.relpath(os.path.join(ROOT, r["caminho"]),
                                   os.path.join(comp_root, slug)).replace(os.sep, "/")
@@ -345,57 +345,57 @@ def main():
 
     for c in sorted({r["custo"] for r in courses}):
         sel = [r for r in courses if r["custo"] == c]
-        wcol("custos", c + ".md", _simple_index(f"Custo: {CUSTO_LABEL[c]}", "", sel,
+        wcol("custos", c + ".md", _simple_index(f"Cost: {CUSTO_LABEL[c]}", "", sel,
                                               os.path.join(col, "custos")))
     for f in sorted({r.get("faixa_preco") for r in courses if r.get("faixa_preco")}):
         sel = [r for r in courses if r.get("faixa_preco") == f]
-        wcol("precos", f + ".md", _simple_index(f"Faixa de preço: {FAIXA_LABEL.get(f, f)}",
-                                              "Cursos pagos e certificados pagos por faixa de preço.",
+        wcol("precos", f + ".md", _simple_index(f"Price range: {FAIXA_LABEL.get(f, f)}",
+                                              "Paid courses and paid certificates by price range.",
                                               sel, os.path.join(col, "precos")))
     for t in sorted({r.get("tipo_formacao") for r in courses}):
         sel = [r for r in courses if r.get("tipo_formacao") == t]
-        wcol("tipos", t + ".md", _simple_index(f"Tipo de formação: {TIPO_LABEL.get(t, t)}",
-                                             "Cursos agrupados por formato.",
+        wcol("tipos", t + ".md", _simple_index(f"Program type: {TIPO_LABEL.get(t, t)}",
+                                             "Courses grouped by format.",
                                              sel, os.path.join(col, "tipos"),
                                              key=lambda r: r.get("tipo_formacao")))
     if events:
         for c in sorted({r.get("categoria") for r in events}):
             sel = [r for r in events if r.get("categoria") == c]
             wcol("categorias_evento", c + ".md",
-                 _simple_index(f"Categoria de evento: {CATEGORIA_EVENTO_LABEL.get(c, c)}",
-                               "Eventos agrupados por natureza (competição, palestra, exposição...).",
+                 _simple_index(f"Event category: {CATEGORIA_EVENTO_LABEL.get(c, c)}",
+                               "Events grouped by nature (competition, lecture, exhibition...).",
                                sel, os.path.join(col, "categorias_evento"),
                                key=lambda r: r.get("categoria")))
         for m in sorted({r.get("modalidade") for r in events}):
             sel = [r for r in events if r.get("modalidade") == m]
             wcol("modalidades", m + ".md",
-                 _simple_index(f"Modalidade: {MODALIDADE_LABEL.get(m, m)}",
-                               "Eventos agrupados por modalidade.",
+                 _simple_index(f"Modality: {MODALIDADE_LABEL.get(m, m)}",
+                               "Events grouped by modality.",
                                sel, os.path.join(col, "modalidades"),
                                key=lambda r: r.get("modalidade")))
-        wcol("eventos", "_index.md", _simple_index("Eventos", "Palestras, webinars, hackathons, game jams e podcasts.",
+        wcol("eventos", "_index.md", _simple_index("Events", "Lectures, webinars, hackathons, game jams and podcasts.",
                                                  events, os.path.join(col, "eventos"),
                                                  key=lambda r: r["instituicao"]))
     for p in sorted({r.get("preparacao_para") for r in courses}):
         sel = [r for r in courses if r.get("preparacao_para") == p]
         wcol("preparacao", (p or "desconhecido") + ".md",
-             _simple_index(f"Preparação: {PREPARACAO_LABEL.get(p, p or 'desconhecido')}",
-                           "Cursos por objetivo de certificação ou formação.",
+             _simple_index(f"Preparation: {PREPARACAO_LABEL.get(p, p or 'desconhecido')}",
+                           "Courses by certification or program goal.",
                            sel, os.path.join(col, "preparacao"),
                            key=lambda r: r.get("preparacao_para")))
     for lang in sorted({r["idioma"] for r in all_items}):
         sel = [r for r in all_items if r["idioma"] == lang]
-        wcol("idiomas", lang + ".md", _simple_index(f"Idioma: {lang}", "", sel,
+        wcol("idiomas", lang + ".md", _simple_index(f"Language: {lang}", "", sel,
                                                   os.path.join(col, "idiomas"), key=lambda r: r["idioma"]))
     for b in CURSO_DUR_BUCKETS:
         sel = [r for r in courses if dur_bucket(r) == b]
         wcol("duracao", f"curso-{b}.md",
-             _simple_index(f"Cursos — duração: {DUR_LABEL[b]}", "", sel,
+             _simple_index(f"Courses — duration: {DUR_LABEL[b]}", "", sel,
                            os.path.join(col, "duracao"), key=dur_bucket))
     for b in EVENTO_DUR_BUCKETS:
         sel = [r for r in events if dur_bucket(r) == b]
         wcol("duracao", f"evento-{b}.md",
-             _simple_index(f"Eventos — duração: {DUR_LABEL[b]}", "", sel,
+             _simple_index(f"Events — duration: {DUR_LABEL[b]}", "", sel,
                            os.path.join(col, "duracao"), key=dur_bucket))
     wcol("areas", "_index.md", "# Índice por área\n\nGerado automaticamente por `scripts/build_catalog.py`.\n")
 
@@ -406,11 +406,11 @@ def _area_page(area, sel, outdir):
     rows = []
     for r in sorted(sel, key=lambda x: x["titulo"].lower()):
         rel = os.path.relpath(os.path.join(ROOT, r["caminho"]), outdir).replace(os.sep, "/")
-        tipo = " (evento)" if r["tipo"] == "evento" else ""
+        tipo = " (event)" if r["tipo"] == "evento" else ""
         rows.append([f"[{r['titulo']}{tipo}]({rel})", r["instituicao"],
                      r["natureza"], r["status"]])
-    return "\n".join([f"# Área: {area}", "", "Formações catalogadas nesta área.", ""] +
-                     table(["Formação", "Instituição", "Natureza", "Status"], rows) + [""])
+    return "\n".join([f"# Area: {area}", "", "Programs cataloged in this area.", ""] +
+                     table(["Program", "Institution", "Nature", "Status"], rows) + [""])
 
 
 def _simple_index(title, subtitle, items, outdir, key=None):
@@ -423,10 +423,10 @@ def _simple_index(title, subtitle, items, outdir, key=None):
         rows = []
         for r in sorted(groups[g], key=lambda x: x["titulo"].lower()):
             rel = os.path.relpath(os.path.join(ROOT, r["caminho"]), outdir).replace(os.sep, "/")
-            tipo = " (evento)" if r["tipo"] == "evento" else ""
+            tipo = " (event)" if r["tipo"] == "evento" else ""
             rows.append([f"[{r['titulo']}{tipo}]({rel})", r["instituicao"],
                          NATUREZA_LABEL[r["natureza"]].split(" — ")[0], r["status"]])
-        lines += table(["Formação", "Instituição", "Natureza", "Status"], rows) + [""]
+        lines += table(["Program", "Institution", "Nature", "Status"], rows) + [""]
     return "\n".join(lines)
 
 

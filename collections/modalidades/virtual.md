@@ -1,9 +1,9 @@
-# Modalidade: Virtual
+# Modality: Virtual
 
-Eventos agrupados por modalidade.
+Events grouped by modality.
 
 ## virtual
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
-| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (evento)](../../events/webinar/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
+| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (event)](../../events/webinar/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |

@@ -1,9 +1,9 @@
-# Tipo de formação: Especialização
+# Program type: Specialization
 
-Cursos agrupados por formato.
+Courses grouped by format.
 
 ## especializacao
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Especialização em Design Gráfico e Comunicação Visual](../../courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | B | a-verificar |

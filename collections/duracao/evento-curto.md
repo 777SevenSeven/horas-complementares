@@ -1,7 +1,7 @@
-# Eventos — duração: Curto — 1 a 3 h
+# Events — duration: Short — 1 to 3 h
 
 ## curto
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (event)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |

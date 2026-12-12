@@ -1,0 +1,246 @@
+# Horas Complementares
+
+**Catálogo aberto de formação em tecnologia.**
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](LICENSE)
+[![Cursos](https://img.shields.io/badge/cursos-108-informational)](CATALOG.md)
+[![Eventos](https://img.shields.io/badge/eventos-5-informational)](events/)
+[![Instituições](https://img.shields.io/badge/instituições-25-informational)](companies/)
+[![Badges](https://img.shields.io/badge/badges_Credly-20-informational)](badges/)
+[![Idioma](https://img.shields.io/badge/idioma-Português-green)](#)
+
+Um índice colaborativo de cursos, especializações, bootcamps, palestras e
+eventos de tecnologia — com instituição, custo, duração, natureza do
+certificado e link oficial. Pensado para quem precisa de **horas
+complementares** na graduação e, ao mesmo tempo, para quem está montando
+currículo, mudando de área ou buscando uma especialização.
+
+> Participação em palestra ou evento **não equivale** a certificação
+> profissional. O campo `natureza` de cada registro deixa isso explícito.
+
+## Números
+
+| Métrica | Valor |
+|---|---|
+| Cursos catalogados | 108 |
+| Eventos (palestras, hackathons, game jams) | 5 |
+| Instituições | 25 |
+| Badges digitais (Credly) | 20 |
+| Gratuitos | 96 |
+| Conteúdo grátis, certificado pago | 10 |
+| Pagos | 2 |
+
+## Qualidade dos dados
+
+| Indicador | Valor |
+|---|---|
+| Registros verificados (link oficial confirmado) | 4 |
+| Aguardando verificação | 109 |
+| Com duração informada | 32 |
+
+## Explore o catálogo
+
+| Área | Cursos | Índice |
+|---|---:|---|
+| Dados e IA | 27 | [explorar](collections/areas/dados-ia.md) |
+| Web | 20 | [explorar](collections/areas/web.md) |
+| Segurança e redes | 17 | [explorar](collections/areas/seguranca-redes.md) |
+| Marketing e design | 14 | [explorar](collections/areas/marketing-design.md) |
+| Outros | 10 | [explorar](collections/areas/outros.md) |
+| Programação | 8 | [explorar](collections/areas/programacao.md) |
+| Produto e gestão | 6 | [explorar](collections/areas/produto-gestao.md) |
+| Cloud | 4 | [explorar](collections/areas/cloud.md) |
+| Engenharia de software | 2 | [explorar](collections/areas/engenharia-software.md) |
+
+Outros recortes: [por custo](collections/custos/) ·
+[por faixa de preço](collections/precos/) ·
+[por tipo de formação](collections/tipos/) ·
+[por categoria de evento](collections/categorias_evento/) ·
+[por modalidade de evento](collections/modalidades/) ·
+[por preparação](collections/preparacao/) ·
+[por duração](collections/duracao/) · [por idioma](collections/idiomas/) ·
+[eventos](collections/eventos/) · [trilhas](collections/trilhas/)
+
+## Destaques
+
+- **Google AI Professional Certificate** (natureza `A`) —
+  [registro](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
+- **Especialização em Design Gráfico** (Domestika, natureza `B`) —
+  [registro](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
+- **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
+  [registro](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
+- **HackaSun 2024** — 1º lugar, Categoria 02 (competição presencial,
+  dentro da EXPOASA) —
+  [evento](events/competicao/presencial/gratuito/hackasun-2024/README.md)
+
+## Navegação rápida
+
+- [`CATALOG.md`](CATALOG.md) — todos os cursos e eventos
+- [`catalog.json`](catalog.json) — dados completos para filtragem
+- [`courses/`](courses/) — formações por instituição e custo
+- [`events/`](events/) — palestras, hackathons e eventos
+- [`companies/`](companies/) — formações por instituição
+- [`badges/`](badges/) — badges digitais (Credly)
+
+## Estrutura
+
+```
+courses/<instituicao>/<tipo>/gratuito/<curso>/
+    README.md        apresentação amigável do curso
+    metadata.yml     dados estruturados (fonte da verdade)
+    links.md         links oficiais
+
+courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/
+    idem — pagos e certificados pagos, agrupados por preço
+
+events/<categoria>/<modalidade>/<custo>/<evento>/
+    README.md · metadata.yml · links.md
+
+companies/<instituicao>/README.md   diretório de instituições
+badges/credly/<badge>.yml           badges digitais (Credly)
+collections/                        índices navegáveis gerados
+    areas/ custos/ precos/ tipos/ categorias_evento/
+    modalidades/ preparacao/ duracao/ idiomas/ eventos/ trilhas/
+scripts/                            automação e geração de índices
+schemas/                            modelos e validação dos metadados
+CATALOG.md        índice geral (gerado)
+catalog.json      catálogo completo em JSON (gerado)
+CONTRIBUTING.md   como contribuir
+```
+
+### Custo (subpasta de `courses/`)
+
+| Pasta | Significado |
+|---|---|
+| `gratuito` | curso e certificado sem custo |
+| `pago` | há custo para cursar e/ou certificado |
+| `conteudo-gratuito-certificado-pago` | conteúdo auditável grátis; certificado exige pagamento |
+
+Cursos não gratuitos ficam em uma subpasta de **faixa de preço**:
+
+| Pasta | Preço de referência (BRL) |
+|---|---|
+| `ate-50-reais` | até R$ 50 |
+| `50-a-150-reais` | R$ 50 a R$ 150 |
+| `150-a-400-reais` | R$ 150 a R$ 400 |
+| `400-a-1000-reais` | R$ 400 a R$ 1.000 |
+| `acima-de-1000-reais` | acima de R$ 1.000 |
+| `preco-desconhecido` | preço varia ou ainda não confirmado |
+
+O campo `faixa_preco` do `metadata.yml` deve ser igual ao nome da
+subpasta. Preços mudam — confirme na página oficial antes de decidir.
+
+### Tipo de formação (subpasta de `courses/`)
+
+| Pasta | Significado |
+|---|---|
+| `mooc` | curso online auto-instrucional |
+| `curso-profissional` | programa que emite certificação profissional |
+| `especializacao` | programa de aprofundamento |
+| `trilha` | sequência ou carreira de cursos |
+| `bootcamp` | formação intensiva e prática |
+| `intensiva` | imersão, semana ou minicurso concentrado |
+| `curso-curto` | curso ou oficina de curta duração |
+| `outro` | formato que não se encaixa acima |
+
+O campo `tipo_formacao` do `metadata.yml` deve ser igual ao nome da
+subpasta.
+
+### Modalidade (subpasta de `events/`)
+
+| Pasta | Significado |
+|---|---|
+| `virtual` | evento online |
+| `presencial` | evento no local |
+| `hibrido` | parte presencial, parte online |
+| `desconhecido` | modalidade ainda não confirmada |
+
+### Categoria de evento (subpasta de `events/`)
+
+| Pasta | Significado |
+|---|---|
+| `competicao` | hackathon, game jam, maratona, olimpíada |
+| `palestra` | palestra ou conferência isolada |
+| `webinar` | webinar, podcast ao vivo, live |
+| `exposicao` | feira, mostra, exposição |
+| `conferencia` | congresso ou conferência |
+| `workshop` | oficina ou laboratório |
+| `outro` | categoria que não se encaixa acima |
+
+O campo `categoria` do `metadata.yml` deve ser igual ao nome da
+subpasta. O campo opcional `evento_pai` registra o evento que continha
+a atividade (ex.: uma palestra dentro de um congresso) — pode referenciar
+um evento que ainda não está catalogado.
+
+### Duração (índices gerados)
+
+Cursos: `micro` (até 2 h), `curta` (2–10 h), `basica` (10–30 h),
+`intermediaria` (30–60 h), `extensa` (60–120 h), `longa` (>120 h).
+
+Eventos: `relampago` (até 1 h), `curto` (1–3 h), `meio-periodo` (3–5 h),
+`integral` (5–8 h), `multidias` (>1 dia).
+
+Regras completas de classificação em [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md).
+
+### Natureza da formação
+
+| Código | Significado |
+|---|---|
+| `A` | certificação profissional de mercado |
+| `B` | especialização ou formação longa |
+| `C` | curso técnico ou MOOC com programa e avaliação |
+| `D` | workshop, bootcamp ou imersão |
+| `E` | palestra, webinar ou evento pontual |
+
+### Status
+
+- `a-verificar` — registro extraído de documento local; falta confirmar a
+  URL oficial.
+- `verificado` — link oficial confirmado.
+
+## Desenvolvimento
+
+Requisitos: Python 3.10+ e PyYAML.
+
+```bash
+pip install pyyaml
+
+# regenera CATALOG.md, catalog.json, companies/ e collections/
+python scripts/build_catalog.py
+
+# importa badges do perfil público do Credly (opcional)
+python scripts/import_credly.py
+```
+
+Versão em inglês: [README.md](README.md).
+
+## Como contribuir
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: uma pasta por formação em
+`courses/` ou `events/`, sem PDFs, prints ou dados pessoais. Índices são
+gerados — nunca editados à mão.
+
+## Critérios de catalogação
+
+Consulte [TAXONOMIA.pt-BR.md](TAXONOMIA.pt-BR.md) para as regras de classificação.
+
+- Um registro por formação; duplicatas em formatos diferentes viram um
+  único item.
+- Nada é promovido de `natureza` sem evidência no documento ou na página
+  oficial.
+- Sem duração, preço ou link inventados — na dúvida, `desconhecido` ou
+  `a-verificar`.
+- Eventos ficam em `events/`; badges digitais em `badges/` — nunca
+  misturados com cursos.
+
+## Privacidade
+
+Nenhum certificado, print ou imagem entra neste repositório. Registros não
+contêm nome completo, códigos de verificação, QR codes ou datas de
+nascimento — apenas metadados públicos do curso e links oficiais.
+
+## Licença
+
+O catálogo (curadoria, textos e metadados) é licenciado sob
+[CC BY 4.0](LICENSE). Certificados e modelos das instituições **não**
+fazem parte do repositório.

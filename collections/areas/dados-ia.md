@@ -1,8 +1,8 @@
-# Área: dados-ia
+# Area: dados-ia
 
-Formações catalogadas nesta área.
+Programs cataloged in this area.
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [2. Inteligência Artificial (fluencIA — módulo 1/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-inteligencia-artificial/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
 | [3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/fluencia-ia-generativa/README.md) | Escola do Trabalhador 4.0 (MTE/Microsoft) | D | a-verificar |
@@ -25,7 +25,7 @@ Formações catalogadas nesta área.
 | [Introduction to Generative AI](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | a-verificar |
 | [Introduction to LLMs](../../courses/sololearn/mooc/gratuito/intro-llms/README.md) | SoloLearn | C | a-verificar |
 | [Machine Learning Certification Course](../../courses/programming-hub/mooc/gratuito/machine-learning/README.md) | Programming Hub | C | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (event)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
 | [Project Planning with AI](../../courses/sololearn/mooc/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | a-verificar |
 | [Prompt Engineering](../../courses/sololearn/mooc/gratuito/prompt-engineering/README.md) | SoloLearn | C | a-verificar |
 | [RDBMS Certification Course](../../courses/programming-hub/mooc/gratuito/rdbms/README.md) | Programming Hub | C | a-verificar |

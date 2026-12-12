@@ -1,9 +1,9 @@
-# Modalidade: Modalidade desconhecida
+# Modality: Modality unknown
 
-Eventos agrupados por modalidade.
+Events grouped by modality.
 
 ## desconhecido
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (event)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |

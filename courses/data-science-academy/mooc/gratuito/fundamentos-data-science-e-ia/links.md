@@ -1,5 +1,5 @@
 # Links
 
-- Oficial: https://www.datascienceacademy.com.br/course/fundamentos-de-data-science-e-inteligencia-artificial
+- Official: https://www.datascienceacademy.com.br/course/fundamentos-de-data-science-e-inteligencia-artificial
 
-_Códigos de verificação e dados pessoais não são publicados._
+_Verification codes and personal data are not published._

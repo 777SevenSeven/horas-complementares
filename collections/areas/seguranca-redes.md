@@ -1,8 +1,8 @@
-# Área: seguranca-redes
+# Area: seguranca-redes
 
-Formações catalogadas nesta área.
+Programs cataloged in this area.
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Blockchain and Cryptocurrency](../../courses/programming-hero/mooc/gratuito/blockchain-e-criptomoedas/README.md) | Programming Hero | C | a-verificar |
 | [Blockchain Certification Course](../../courses/programming-hub/mooc/gratuito/blockchain/README.md) | Programming Hub | C | a-verificar |

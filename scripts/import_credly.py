@@ -122,13 +122,13 @@ def main():
                    "badges": catalog}, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
-    md = ["# Badges Credly", "",
-          f"Índice gerado em {today} a partir do perfil público "
+    md = ["# Credly Badges", "",
+          f"Index generated on {today} from the public profile "
           f"[credly.com/users/{user}](https://www.credly.com/users/{user}).", "",
-          "Badges digitais não são cursos: representam marcos dentro de "
-          "programas de formação. Quando uma badge corresponde a um curso "
-          "catalogado, o campo `curso_relacionado` aponta para ele.", "",
-          "| Badge | Instituição | Emissão | Curso relacionado |",
+          "Digital badges are not courses: they represent milestones inside "
+          "training programs. When a badge matches a cataloged course, the "
+          "`curso_relacionado` field points to it.", "",
+          "| Badge | Institution | Issued | Related course |",
           "|---|---|---|---|"]
     for rec in sorted(catalog, key=lambda r: r["titulo"].lower()):
         rel = rec["curso_relacionado"] or "—"
@@ -138,7 +138,7 @@ def main():
     with open(os.path.join(ROOT, "badges", "README.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(md))
 
-    print(f"badges/catalog.json e badges/README.md gerados ({len(catalog)} badges)")
+    print(f"badges/catalog.json and badges/README.md generated ({len(catalog)} badges)")
 
 
 if __name__ == "__main__":

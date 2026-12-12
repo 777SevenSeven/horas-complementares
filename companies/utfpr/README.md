@@ -1,7 +1,7 @@
 # UTFPR — Campus Cornélio Procópio
 
-Instituição catalogada no Horas Complementares — 1 formação(ões).
+Institution cataloged in Horas Complementares — 1 program(s).
 
-| Formação | Área | Natureza | Tipo | Custo | Status |
+| Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
-| [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | programacao | D | Intensiva | gratuito | a-verificar |
+| [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | programacao | D | Intensive | gratuito | a-verificar |

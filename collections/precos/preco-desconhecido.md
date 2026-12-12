@@ -1,10 +1,10 @@
-# Faixa de preço: Preço a confirmar
+# Price range: Price to be confirmed
 
-Cursos pagos e certificados pagos por faixa de preço.
+Paid courses and paid certificates by price range.
 
 ## Todos
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Design de logos: do conceito à apresentação](../../courses/domestika/mooc/pago/preco-desconhecido/design-de-logos/README.md) | Domestika | C | a-verificar |
 | [Especialização em Design Gráfico e Comunicação Visual](../../courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | B | a-verificar |

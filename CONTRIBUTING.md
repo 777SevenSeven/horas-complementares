@@ -1,70 +1,73 @@
-# Contribuindo
+# Contributing
 
-Obrigado pelo interesse em manter o catálogo aberto.
+Thanks for helping keep this catalog open. A Portuguese version is
+available at [CONTRIBUTING.pt-BR.md](CONTRIBUTING.pt-BR.md).
 
-## Regras de contribuição
+## Contribution rules
 
-1. **Uma pasta por formação**: cursos gratuitos em
-   `courses/<instituicao>/<tipo>/gratuito/<curso>/`; pagos e certificado
-   pago em `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/`;
-   eventos em `events/<categoria>/<modalidade>/<custo>/<evento>/` —
-   cada uma com
-   `metadata.yml`, `README.md` e `links.md`. Não edite `CATALOG.md`,
-   `catalog.json` nem `collections/` — são gerados.
-2. **Nunca envie certificados, PDFs, prints ou imagens.** O repositório leva
-   metadados e links oficiais apenas.
-3. **Não inclua dados pessoais**: nome completo, CPF, código de verificação,
-   QR code, data de nascimento. `concluido_por_mim: true` é suficiente.
-4. **Não invente dados.** Duração, preço, nível e pré-requisitos só entram
-   se constarem no documento ou na página oficial da instituição. Na
-   dúvida, omita o campo ou use `desconhecido`.
-5. Nomes oficiais de cursos permanecem como a instituição publicou.
-   Documentação e descrições em português.
-6. Duplicatas (mesmo curso em formatos diferentes, mesmo evento em duas
-   emissões) viram um único registro.
-7. **Eventos** (palestras, webinars, hackathons, game jams, podcasts) vão
-   para `events/`, nunca para `courses/` — mesmo quando emitidos por uma
-   instituição já catalogada.
+1. **One folder per program**: free courses in
+   `courses/<institution>/<type>/gratuito/<course>/`; paid and paid
+   certificate in `courses/<institution>/<type>/<cost>/<price-range>/<course>/`;
+   events in `events/<category>/<modality>/<cost>/<event>/` — each with
+   `metadata.yml`, `README.md` and `links.md`. Do not edit `CATALOG.md`,
+   `catalog.json` or `collections/` — they are generated.
+2. **Never commit certificates, PDFs, screenshots or images.** The
+   repository carries metadata and official links only.
+3. **No personal data**: full name, tax ID, verification code, QR code,
+   birth date. `concluido_por_mim: true` is enough.
+4. **Do not invent data.** Duration, price, level and prerequisites only
+   go in if they appear in the document or on the institution's official
+   page. When in doubt, omit the field or use `desconhecido`.
+5. Official course names stay as the institution published them.
+   Documentation in English; identifiers (`gratuito`, `mooc`, `competicao`…)
+   stay in Portuguese slugs — see [TAXONOMIA.md](TAXONOMIA.md).
+6. Duplicates (same course in different formats, same event in two
+   editions) become a single record.
+7. **Events** (lectures, webinars, hackathons, game jams, podcasts) go
+   to `events/`, never `courses/` — even when issued by an already
+   cataloged institution. Use `evento_pai` when the activity happened
+   inside a larger event.
 
-## Escolhendo os diretórios
+## Choosing the directories
 
-- `<instituicao>`: slug da instituição emissora (ex.: `google`,
-  `cisco-netacad`, `programming-hub`). Se a instituição ainda não existir,
-  crie o slug em kebab-case.
-- `<tipo>`: `mooc`, `curso-profissional`, `especializacao`, `trilha`,
-  `bootcamp`, `intensiva`, `curso-curto` ou `outro` — igual ao campo
-  `tipo_formacao` do `metadata.yml`.
-- `<custo>`: `gratuito`, `pago` ou
-  `conteudo-gratuito-certificado-pago`.
-- `<faixa_preco>` (só para custo ≠ `gratuito`): `ate-50-reais`,
+- `<institution>`: slug of the issuing institution (e.g. `google`,
+  `cisco-netacad`, `programming-hub`). If the institution does not exist
+  yet, create the slug in kebab-case.
+- `<type>`: `mooc`, `curso-profissional`, `especializacao`, `trilha`,
+  `bootcamp`, `intensiva`, `curso-curto` or `outro` — same as the
+  `tipo_formacao` field in `metadata.yml`.
+- `<cost>`: `gratuito`, `pago` or `conteudo-gratuito-certificado-pago`.
+- `<price-range>` (only when cost ≠ `gratuito`): `ate-50-reais`,
   `50-a-150-reais`, `150-a-400-reais`, `400-a-1000-reais`,
-  `acima-de-1000-reais` ou `preco-desconhecido`. Deve ser igual ao campo
-  `faixa_preco` do `metadata.yml`.
-- `<categoria>` (eventos): `competicao`, `palestra`, `webinar`,
-  `exposicao`, `conferencia`, `workshop` ou `outro` — igual ao campo
-  `categoria` do `metadata.yml`.
-- `<modalidade>` (eventos): `virtual`, `presencial`, `hibrido` ou
-  `desconhecido` — igual ao campo `modalidade` do `metadata.yml`.
-- `<curso>` / `<evento>`: slug único em kebab-case — deve ser igual ao
-  campo `id` do `metadata.yml`.
+  `acima-de-1000-reais` or `preco-desconhecido`. Must match the
+  `faixa_preco` field in `metadata.yml`.
+- `<category>` (events): `competicao`, `palestra`, `webinar`,
+  `exposicao`, `conferencia`, `workshop` or `outro` — same as the
+  `categoria` field in `metadata.yml`.
+- `<modality>` (events): `virtual`, `presencial`, `hibrido` or
+  `desconhecido` — same as the `modalidade` field in `metadata.yml`.
+- `<course>` / `<event>`: unique kebab-case slug — must match the `id`
+  field in `metadata.yml`.
 
-## Arquivos da pasta
+## Files in each folder
 
-- `metadata.yml` — fonte da verdade. Campos em
-  [schemas/ESQUEMA.md](schemas/ESQUEMA.md).
-- `README.md` — apresentação amigável (pode ser gerada a partir do
-  metadata; edite à mão se quiser texto próprio).
-- `links.md` — links oficiais e de verificação. Nunca inclua códigos de
-  verificação pessoais nem QR codes.
+- `metadata.yml` — source of truth. Fields in
+  [schemas/SCHEMA.md](schemas/SCHEMA.md) (Portuguese version:
+  [schemas/ESQUEMA.md](schemas/ESQUEMA.md)).
+- `README.md` — friendly presentation (can be generated from metadata;
+  edit by hand if you want custom text).
+- `links.md` — official and verification links. Never include personal
+  verification codes or QR codes.
 
-## `companies/`, `collections/` e `badges/`
+## `companies/`, `collections/` and `badges/`
 
-São índices gerados a partir dos `metadata.yml` (badges via
-`scripts/import_credly.py`). Para contribuições, basta adicionar a pasta
-da formação — os mantenedores regeneram os índices.
+They are indexes generated from the `metadata.yml` files (badges via
+`scripts/import_credly.py`). To contribute, just add the program folder —
+maintainers regenerate the indexes.
 
-## Fluxo
+## Workflow
 
-1. Crie a pasta da formação com os três arquivos.
-2. Abra um pull request descrevendo a fonte dos metadados.
-3. Um mantenedor revisa e roda `scripts/build_catalog.py` antes do merge.
+1. Create the program folder with the three files.
+2. Open a pull request describing the metadata source.
+3. A maintainer reviews and runs `scripts/build_catalog.py` before
+   merging.

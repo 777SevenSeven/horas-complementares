@@ -1,7 +1,7 @@
 # MIMO
 
-Instituição catalogada no Horas Complementares — 1 formação(ões).
+Institution cataloged in Horas Complementares — 1 program(s).
 
-| Formação | Área | Natureza | Tipo | Custo | Status |
+| Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
 | [JavaScript](../../courses/mimo/mooc/gratuito/javascript-mimo/README.md) | web | C | MOOC | gratuito | a-verificar |

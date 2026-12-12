@@ -1,20 +1,20 @@
 # Google AI Professional Certificate
 
-- **Instituição:** Google / Coursera
-- **Área:** `dados-ia` · `ia`
-- **Natureza:** A — certificação profissional de mercado
-- **Tipo:** Curso profissional
-- **Custo:** conteudo-gratuito-certificado-pago (conteúdo gratuito, certificado pago)
-- **Duração:** 8 cursos
-- **Faixa de preço:** `preco-desconhecido` (a confirmar)
-- **Idioma:** en
-- **Certificado:** certificado-profissional-coursera
-- **Preparação para:** a confirmar
-- **Status:** `a-verificar`
-- **Link oficial:** a verificar
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** Google / Coursera
+- **Area:** `dados-ia` · `ia`
+- **Nature:** A — professional market certification
+- **Type:** Professional course
+- **Cost:** Free content, paid certificate (`conteudo-gratuito-certificado-pago`)
+- **Price range:** `preco-desconhecido` (to be confirmed)
+- **Duration:** 8 cursos
+- **Language:** en
+- **Certificate:** certificado-profissional-coursera
+- **Preparation for:** to be confirmed
+- **Status:** `to verify`
+- **Official link:** to be verified
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

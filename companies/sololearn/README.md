@@ -1,8 +1,8 @@
 # SoloLearn
 
-Instituição catalogada no Horas Complementares — 7 formação(ões).
+Institution cataloged in Horas Complementares — 7 program(s).
 
-| Formação | Área | Natureza | Tipo | Custo | Status |
+| Program | Area | Nature | Type | Cost | Status |
 |---|---|---|---|---|---|
 | [Angular](../../courses/sololearn/mooc/gratuito/angular/README.md) | web | C | MOOC | gratuito | a-verificar |
 | [Generative AI in Practice](../../courses/sololearn/mooc/gratuito/genai-in-practice/README.md) | dados-ia | C | MOOC | gratuito | a-verificar |

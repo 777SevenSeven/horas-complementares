@@ -1,8 +1,8 @@
-# Área: web
+# Area: web
 
-Formações catalogadas nesta área.
+Programs cataloged in this area.
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Angular](../../courses/sololearn/mooc/gratuito/angular/README.md) | SoloLearn | C | a-verificar |
 | [Bootstrap Framework Certification Course](../../courses/programming-hub/mooc/gratuito/bootstrap/README.md) | Programming Hub | C | a-verificar |

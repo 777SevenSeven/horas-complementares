@@ -1,9 +1,9 @@
-# Categoria de evento: Webinar
+# Event category: Webinar
 
-Eventos agrupados por natureza (competição, palestra, exposição...).
+Events grouped by nature (competition, lecture, exhibition...).
 
 ## webinar
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
-| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (evento)](../../events/webinar/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
+| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (event)](../../events/webinar/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |

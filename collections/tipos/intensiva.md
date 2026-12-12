@@ -1,10 +1,10 @@
-# Tipo de formação: Intensiva
+# Program type: Intensive
 
-Cursos agrupados por formato.
+Courses grouped by format.
 
 ## intensiva
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Imersão Front-End](../../courses/alura/intensiva/gratuito/imersao-frontend-alura/README.md) | Alura | D | a-verificar |
 | [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | UTFPR — Campus Cornélio Procópio | D | a-verificar |

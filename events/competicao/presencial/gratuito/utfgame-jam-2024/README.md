@@ -1,20 +1,20 @@
 # VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos
 
-- **Instituição:** UTFPR — Campus Cornélio Procópio
-- **Área:** `programacao` · `game-jam`
-- **Natureza:** E — palestra, webinar ou evento pontual
-- **Modalidade:** presencial
-- **Categoria:** Competição
-- **Custo:** gratuito (gratuito)
-- **Duração:** 22 horas
-- **Idioma:** pt
-- **Certificado:** certificado-de-participacao-vencedor
-- **Evento pai:** Semana da Computação UTFPR (SECOMP) (não catalogado)
-- **Status:** `a-verificar`
-- **Link oficial:** a verificar
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** UTFPR — Campus Cornélio Procópio
+- **Area:** `programacao` · `game-jam`
+- **Nature:** E — lecture, webinar or event
+- **Modality:** in person
+- **Category:** Competition
+- **Cost:** Free (`gratuito`)
+- **Duration:** 22 horas
+- **Language:** pt
+- **Certificate:** certificado-de-participacao-vencedor
+- **Parent event:** Semana da Computação UTFPR (SECOMP) (not cataloged)
+- **Status:** `to verify`
+- **Official link:** to be verified
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

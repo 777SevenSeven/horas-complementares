@@ -1,5 +1,5 @@
 # Links
 
-- Oficial: _a verificar_
+- Official: to be verified
 
-_Códigos de verificação e dados pessoais não são publicados._
+_Verification codes and personal data are not published._

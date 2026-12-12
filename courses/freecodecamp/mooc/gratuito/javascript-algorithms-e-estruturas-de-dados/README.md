@@ -1,19 +1,19 @@
 # JavaScript Algorithms and Data Structures (Beta)
 
-- **Instituição:** freeCodeCamp
-- **Área:** `programacao` · `algoritmos`
-- **Natureza:** C — curso técnico ou MOOC com programa e avaliação
-- **Tipo:** MOOC
-- **Custo:** gratuito (gratuito)
-- **Duração:** aproximadamente 300 horas
-- **Idioma:** en
-- **Certificado:** certificacao-de-desenvolvedor
-- **Preparação para:** a confirmar
-- **Status:** `verificado`
-- **Link oficial:** https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** freeCodeCamp
+- **Area:** `programacao` · `algoritmos`
+- **Nature:** C — technical course or MOOC
+- **Type:** MOOC
+- **Cost:** Free (`gratuito`)
+- **Duration:** aproximadamente 300 horas
+- **Language:** en
+- **Certificate:** certificacao-de-desenvolvedor
+- **Preparation for:** to be confirmed
+- **Status:** `verified`
+- **Official link:** https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

@@ -1,8 +1,8 @@
-# Cursos — duração: Curta — 2 a 10 h
+# Courses — duration: Short — 2 to 10 h
 
 ## curta
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Atendimento ao Público](../../courses/fundacao-bradesco/mooc/gratuito/atendimento-ao-publico/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Comunicação Assertiva no Trabalho](../../courses/fundacao-estudar/curso-curto/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | D | a-verificar |

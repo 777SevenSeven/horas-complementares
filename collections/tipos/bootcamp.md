@@ -1,9 +1,9 @@
-# Tipo de formação: Bootcamp
+# Program type: Bootcamp
 
-Cursos agrupados por formato.
+Courses grouped by format.
 
 ## bootcamp
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | Digital Innovation One (parceria Riachuelo) | D | a-verificar |

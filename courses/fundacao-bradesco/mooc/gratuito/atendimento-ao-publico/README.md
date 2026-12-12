@@ -1,19 +1,19 @@
 # Atendimento ao Público
 
-- **Instituição:** Fundação Bradesco — Escola Virtual
-- **Área:** `produto-gestao` · `atendimento`
-- **Natureza:** C — curso técnico ou MOOC com programa e avaliação
-- **Tipo:** MOOC
-- **Custo:** gratuito (gratuito)
-- **Duração:** 10 horas
-- **Idioma:** pt
-- **Certificado:** certificado-de-curso
-- **Preparação para:** a confirmar
-- **Status:** `a-verificar`
-- **Link oficial:** a verificar
-- **Concluído por mim:** sim
-- **Verificado em:** 2026-12-12
+- **Institution:** Fundação Bradesco — Escola Virtual
+- **Area:** `produto-gestao` · `atendimento`
+- **Nature:** C — technical course or MOOC
+- **Type:** MOOC
+- **Cost:** Free (`gratuito`)
+- **Duration:** 10 horas
+- **Language:** pt
+- **Certificate:** certificado-de-curso
+- **Preparation for:** to be confirmed
+- **Status:** `to verify`
+- **Official link:** to be verified
+- **Completed by me:** yes
+- **Verified on:** 2026-12-12
 
 ---
 
-Metadados completos em [`metadata.yml`](metadata.yml). Nenhum certificado ou imagem é distribuído neste repositório — apenas metadados e links oficiais.
+Full metadata in [`metadata.yml`](metadata.yml). No certificate or image is distributed in this repository — metadata and official links only.

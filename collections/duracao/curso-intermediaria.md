@@ -1,8 +1,8 @@
-# Cursos — duração: Intermediária — 30 a 60 h
+# Courses — duration: Intermediate — 30 to 60 h
 
 ## intermediaria
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [Bootcamp Riachuelo — Cibersegurança](../../courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md) | Digital Innovation One (parceria Riachuelo) | D | a-verificar |
 | [Trilha de Conhecimento Aprimoramento Profissional](../../courses/fundacao-bradesco/trilha/gratuito/aprimoramento-profissional/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |

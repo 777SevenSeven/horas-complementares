@@ -1,8 +1,8 @@
-# Custo: Conteúdo gratuito, certificado pago
+# Cost: Free content, paid certificate
 
 ## Todos
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [AI Fundamentals](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | a-verificar |
 | [Ethical and Regulatory Implications of Generative AI](../../courses/microsoft/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ethical-genai-microsoft/README.md) | Microsoft / Coursera | C | a-verificar |

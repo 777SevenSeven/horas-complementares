@@ -1,8 +1,8 @@
-# Idioma: en
+# Language: en
 
 ## en
 
-| Formação | Instituição | Natureza | Status |
+| Program | Institution | Nature | Status |
 |---|---|---|---|
 | [AI Fundamentals](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/ai-fundamentals-google/README.md) | Google / Coursera | C | a-verificar |
 | [Angular](../../courses/sololearn/mooc/gratuito/angular/README.md) | SoloLearn | C | a-verificar |
@@ -19,7 +19,7 @@
 | [CSS Certification Course](../../courses/programming-hub/mooc/gratuito/css/README.md) | Programming Hub | C | a-verificar |
 | [CyberSecurity Certification Course](../../courses/programming-hub/mooc/gratuito/cybersecurity/README.md) | Programming Hub | C | a-verificar |
 | [Data Science Certification Course](../../courses/programming-hub/mooc/gratuito/data-science/README.md) | Programming Hub | C | a-verificar |
-| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon) (evento)](../../events/competicao/presencial/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
+| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon) (event)](../../events/competicao/presencial/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
 | [Digital Marketing Advanced Certification Course](../../courses/programming-hub/mooc/gratuito/digital-marketing-avancado/README.md) | Programming Hub | C | a-verificar |
 | [Digital Marketing Certification Course](../../courses/programming-hub/mooc/gratuito/digital-marketing/README.md) | Programming Hub | C | a-verificar |
 | [English for IT 1](../../courses/cisco-netacad/mooc/gratuito/english-for-it-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
