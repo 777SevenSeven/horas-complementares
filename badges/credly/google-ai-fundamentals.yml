@@ -1,0 +1,14 @@
+id: credly-google-ai-fundamentals
+titulo: "Google AI Fundamentals"
+instituicao: "Coursera"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/5f96be0c-7ff3-4ca5-96fe-2b084900085f"
+template_url: "https://www.credly.com/org/coursera/badge/google-ai-fundamentals"
+imagem_url: "https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/blob"
+data_emissao: "2026-12-09"
+descricao: "Those who earn the AI Fundamentals badge from Google have adopted the \"AI as a Collaborator\" mindset and developed an understanding of the AI ecosystem, including models, features, and applications. They are familiar with AI strengths, limitations and risks. They have mastered prompting and have practiced advanced techniques. They have demonstrated the ability to use AI responsibly by applying the ACT framework (Ask, Check, Tell) to evaluate outputs for accuracy, bias, and privacy risks."
+curso_url: "https://www.coursera.org/learn/google-ai-fundamentals"
+curso_relacionado: ai-fundamentals-google
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

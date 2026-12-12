@@ -158,3 +158,9 @@ courses/<instituicao>/<custo>/<curso>/
   mantida). Cada curso tem apenas metadados e links oficiais.
 - `catalog.json` e `CATALOG.md` seguem gerados por
   `tools/build_catalog.py`.
+- **Badges digitais** ficam em `badges/credly/`, separadas dos cursos:
+  marcos dentro de programas de formação, não formações em si. São
+  importadas do perfil público do Credly por `tools/import_credly.py`
+  (endpoint público não oficial — usado como fonte complementar, nunca
+  como dependência do catálogo). Imagens são referenciadas por URL
+  oficial, não copiadas para o Git.

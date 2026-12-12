@@ -1,0 +1,14 @@
+id: credly-network-technician-career-path
+titulo: "Network Technician Career Path"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/60f9d471-00ac-4483-830b-9f43cb85cc83"
+template_url: "https://www.credly.com/org/cisco/badge/network-technician-career-path"
+imagem_url: "https://images.credly.com/images/978f88dc-c247-4093-9d39-6efac3651297/image.png"
+data_emissao: "2024-11-27"
+descricao: "Cisco verifies the earner of this badge successfully completed the Networking Technician career path and achieved this student level credential. Earner has knowledge of networking fundamentals, how devices communicate, cabling, network addressing and services, basics of configuring Cisco devices, troubleshooting and support of endpoints, networks, and users including diagnostics and documentation as a member of a help desk team, and basic wireless. Participated in up to 50 practice activities."
+curso_url: "https://www.netacad.com/career-paths/network-technician"
+curso_relacionado: network-technician
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

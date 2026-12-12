@@ -1,0 +1,14 @@
+id: credly-python-essentials-2
+titulo: "Python Essentials 2"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/d391a109-84f0-4085-b197-9c566771624c"
+template_url: "https://www.credly.com/org/cisco/badge/python-essentials-2"
+imagem_url: "https://images.credly.com/images/3f802526-7274-4230-91ab-f6d1a35340e6/image.png"
+data_emissao: "2024-12-17"
+descricao: "Cisco, in collaboration with OpenEDG Python Institute, verifies the earner of this badge successfully completed the Python Essentials 2 course and achieved the student level credentials. Earners have knowledge and skills in intermediate aspects of Python programming, including modules, packages, exceptions, file processing, as well as general coding techniques and object-oriented programming (OOP), and prepares the learner for the PCAP – Certified Associate in Python Programming certification."
+curso_url: "https://www.netacad.com/courses/python-essentials-2"
+curso_relacionado: python-essentials-2
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

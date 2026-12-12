@@ -20,6 +20,7 @@ courses/<instituicao>/<custo>/<curso>/
     links.md         links oficiais
 
 companies/<instituicao>/README.md   diretório de instituições
+badges/credly/<badge>.yml           badges digitais (Credly)
 collections/                        índices navegáveis gerados
     areas/    custos/    duracao/    idiomas/    trilhas/
 CATALOG.md        índice geral por área (gerado)

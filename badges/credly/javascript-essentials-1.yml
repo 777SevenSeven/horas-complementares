@@ -1,0 +1,14 @@
+id: credly-javascript-essentials-1
+titulo: "JavaScript Essentials 1"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/c2762b28-deec-40b1-a9d2-b4bf36c3b67f"
+template_url: "https://www.credly.com/org/cisco/badge/javascript-essentials-1"
+imagem_url: "https://images.credly.com/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png"
+data_emissao: "2024-12-17"
+descricao: "Cisco, in collaboration with OpenEDG JS Institute, verifies the earner of this badge successfully completed the JavaScript Essentials 1 course and achieved the student level credentials. Earners know the syntax of the core JavaScript; can work with variables, operators, flow control, and functions; know the basics of data types system; think algorithmically and can analyze problems using a programmatic conceptual apparatus; and can design, develop, and improve simple JavaScript programs."
+curso_url: "https://www.netacad.com/courses/javascript-essentials-1"
+curso_relacionado: javascript-essentials-1
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

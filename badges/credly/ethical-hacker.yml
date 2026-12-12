@@ -1,0 +1,14 @@
+id: credly-ethical-hacker
+titulo: "Ethical Hacker"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/4f4e92b6-f5d3-42c2-a3ae-3893b4441cfb"
+template_url: "https://www.credly.com/org/cisco/badge/ethical-hacker"
+imagem_url: "https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png"
+data_emissao: "2024-11-27"
+descricao: "Cisco verifies the earner of this badge successfully completed the Ethical Hacker course. The holder of this student level credential has a broad understanding of the legal and compliance requirements and is proficient in the art of scoping, executing, reporting vulnerability assessments, and recommending mitigation strategies. The holder has completed up to 34 hands-on activities using Kali Linux, WebSploit, and other tools."
+curso_url: "https://www.netacad.com/courses/ethical-hacker"
+curso_relacionado: ethical-hacker-cisco
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

@@ -1,0 +1,14 @@
+id: credly-javascript-essentials-2
+titulo: "JavaScript Essentials 2"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/f35b8292-01ba-4bae-890f-126b8cd0c494"
+template_url: "https://www.credly.com/org/cisco/badge/javascript-essentials-2"
+imagem_url: "https://images.credly.com/images/e090c1e1-dbd4-40f8-bbb3-93cc07884d7f/image.png"
+data_emissao: "2024-12-17"
+descricao: "Cisco, in collaboration with OpenEDG JS Institute, verifies the earner of this badge successfully completed the JavaScript Essentials 2 course and achieved the student level credentials. Earner should know coding techniques while introducing both class-based and classless approaches in object-oriented programming, be familiar with a curated range of built-in objects that extend programming capabilities, manage complex data structures, such as Map and Set, and asynchronous programming."
+curso_url: "https://www.netacad.com/courses/javascript-essentials-2"
+curso_relacionado: javascript-essentials-2
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

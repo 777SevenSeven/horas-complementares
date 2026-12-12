@@ -1,0 +1,14 @@
+id: credly-network-defense
+titulo: "Network Defense"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/f9bc597d-2de1-4855-9dea-946d4638aa2f"
+template_url: "https://www.credly.com/org/cisco/badge/network-defense"
+imagem_url: "https://images.credly.com/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png"
+data_emissao: "2025-04-04"
+descricao: "Cisco verifies the earner of this badge successfully completed the Network Defense course. The holder of this student-level credential has a broad understanding of techniques to monitor and protect the network, including access control, firewalls, cloud security, and cryptography. They are also familiar with how to evaluate and respond to security alerts."
+curso_url: "https://www.netacad.com/courses/network-defense"
+curso_relacionado: null
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true

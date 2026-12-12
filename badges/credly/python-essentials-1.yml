@@ -1,0 +1,14 @@
+id: credly-python-essentials-1
+titulo: "Python Essentials 1"
+instituicao: "Cisco"
+plataforma: credly
+badge_url: "https://www.credly.com/badges/dce613b5-fb91-4481-8f2c-e96a7663fca8"
+template_url: "https://www.credly.com/org/cisco/badge/python-essentials-1.1"
+imagem_url: "https://images.credly.com/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/image.png"
+data_emissao: "2024-12-17"
+descricao: "Cisco, in collaboration with OpenEDG Python Institute, verifies the earner of this badge successfully completed the Python Essentials 1 course and achieved the student level credentials. Earners have knowledge of the concepts of computer programming, the syntax and semantics of the Python language as well as demonstrate the ability to accomplish coding tasks related to the essentials of programming in the Python language and resolve implementation challenges using the Python Standard Library."
+curso_url: "https://www.netacad.com/courses/python-essentials-1"
+curso_relacionado: python-essentials-1
+origem: credly-public-profile
+verificado_em: 2026-12-12
+concluido_por_mim: true
