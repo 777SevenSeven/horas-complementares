@@ -2,7 +2,7 @@
 
 Índice gerado automaticamente em 2026-12-12. Não edite à mão — edite os `metadata.yml` em `courses/` e `events/` e rode `scripts/build_catalog.py`.
 
-Organização física: `courses/<inst>/<tipo>/gratuito/<curso>/` e `courses/<inst>/<tipo>/<custo>/<faixa_preco>/<curso>/`, e `events/<modalidade>/<custo>/<evento>/`.
+Organização física: `courses/<inst>/<tipo>/gratuito/<curso>/` e `courses/<inst>/<tipo>/<custo>/<faixa_preco>/<curso>/`, e `events/<categoria>/<modalidade>/<custo>/<evento>/`.
 
 ## cloud (cursos)
 
@@ -159,10 +159,10 @@ Organização física: `courses/<inst>/<tipo>/gratuito/<curso>/` e `courses/<ins
 
 ## Eventos
 
-| Evento | Instituição | Natureza | Modalidade | Status |
-|---|---|---|---|---|
-| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)](events/presencial/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | Presencial | a-verificar |
-| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)](events/presencial/gratuito/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | Presencial | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"](events/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | Modalidade desconhecida | a-verificar |
-| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas](events/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | Virtual | a-verificar |
-| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos](events/presencial/gratuito/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | Presencial | a-verificar |
+| Evento | Instituição | Natureza | Categoria | Modalidade | Status |
+|---|---|---|---|---|---|
+| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)](events/competicao/presencial/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | Competição | Presencial | a-verificar |
+| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)](events/competicao/presencial/gratuito/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | Competição | Presencial | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"](events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | Palestra | Modalidade desconhecida | a-verificar |
+| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas](events/webinar/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | Webinar | Virtual | a-verificar |
+| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos](events/competicao/presencial/gratuito/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | Competição | Presencial | a-verificar |

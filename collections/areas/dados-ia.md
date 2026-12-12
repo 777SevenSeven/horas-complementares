@@ -25,7 +25,7 @@ Formações catalogadas nesta área.
 | [Introduction to Generative AI](../../courses/google/mooc/conteudo-gratuito-certificado-pago/50-a-150-reais/intro-generative-ai-google/README.md) | Google Cloud / Coursera | C | a-verificar |
 | [Introduction to LLMs](../../courses/sololearn/mooc/gratuito/intro-llms/README.md) | SoloLearn | C | a-verificar |
 | [Machine Learning Certification Course](../../courses/programming-hub/mooc/gratuito/machine-learning/README.md) | Programming Hub | C | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
 | [Project Planning with AI](../../courses/sololearn/mooc/gratuito/project-planning-with-ai/README.md) | SoloLearn | C | a-verificar |
 | [Prompt Engineering](../../courses/sololearn/mooc/gratuito/prompt-engineering/README.md) | SoloLearn | C | a-verificar |
 | [RDBMS Certification Course](../../courses/programming-hub/mooc/gratuito/rdbms/README.md) | Programming Hub | C | a-verificar |

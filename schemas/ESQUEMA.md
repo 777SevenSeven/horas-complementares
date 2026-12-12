@@ -2,8 +2,9 @@
 
 Cursos ficam em `courses/<instituicao>/<tipo>/gratuito/<curso>/` (gratuitos)
 ou `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/` (pagos e
-certificado pago); eventos em `events/<modalidade>/<custo>/<evento>/`.
-Todos com três arquivos:
+certificado pago); eventos em
+`events/<categoria>/<modalidade>/<custo>/<evento>/`. Todos com três
+arquivos:
 
 - `metadata.yml` — dados estruturados (fonte da verdade)
 - `README.md` — apresentação amigável
@@ -22,6 +23,8 @@ Este documento descreve os campos de `metadata.yml`.
 | `natureza` | string | `A` (certificação profissional de mercado), `B` (especialização/formação longa), `C` (curso técnico ou MOOC com programa e avaliação), `D` (workshop, bootcamp ou imersão), `E` (palestra, webinar ou evento pontual). |
 | `tipo_formacao` | string | Apenas cursos. Formato: `mooc`, `curso-profissional`, `especializacao`, `trilha`, `bootcamp`, `intensiva`, `curso-curto`, `outro`. Deve ser igual à subpasta `<tipo>`. |
 | `modalidade` | string | Apenas eventos. `virtual`, `presencial`, `hibrido` ou `desconhecido`. Deve ser igual à subpasta `<modalidade>`. |
+| `categoria` | string | Apenas eventos. `competicao`, `palestra`, `webinar`, `exposicao`, `conferencia`, `workshop` ou `outro`. Deve ser igual à subpasta `<categoria>`. |
+| `evento_pai` | string ou null | Apenas eventos. Evento que continha a atividade (ex.: palestra dentro de congresso); pode referenciar evento não catalogado. `null` se independente. |
 | `idioma` | string | Idioma do curso: `pt`, `en`, `es`, `desconhecido`. |
 | `custo` | string | `gratuito`, `pago` ou `conteudo-gratuito-certificado-pago`. |
 | `certificado` | string | Natureza do certificado emitido (ex.: `certificado-de-conclusao`, `certificado-de-participacao`, `statement-of-achievement`). |
@@ -82,8 +85,9 @@ Localização correspondente:
   para gratuitos ou `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<id>/`
   para os demais — `tipo_formacao`, `custo` e `faixa_preco` no metadata devem
   coincidir com as subpastas. Eventos usam
-  `events/<modalidade>/<custo>/<id>/` (ou `.../<custo>/<faixa>/<id>/` quando
-  pagos), e `modalidade` deve coincidir com a subpasta.
+  `events/<categoria>/<modalidade>/<custo>/<id>/` (ou
+  `.../<custo>/<faixa>/<id>/` quando pagos); `categoria`, `modalidade`,
+  `custo` e `faixa_preco` devem coincidir com as subpastas.
 - Eventos são registros com `natureza: E` — mesmos campos, pasta própria.
 - Índices (`CATALOG.md`, `catalog.json`, `companies/`, `collections/`)
   são gerados — não editar manualmente.

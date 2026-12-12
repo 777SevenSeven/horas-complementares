@@ -1,13 +1,15 @@
-# Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"
+# VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos
 
 - **Instituição:** UTFPR — Campus Cornélio Procópio
-- **Área:** `dados-ia` · `palestra`
+- **Área:** `programacao` · `game-jam`
 - **Natureza:** E — palestra, webinar ou evento pontual
-- **Modalidade:** desconhecida
+- **Modalidade:** presencial
+- **Categoria:** Competição
 - **Custo:** gratuito (gratuito)
-- **Duração:** 1h30
+- **Duração:** 22 horas
 - **Idioma:** pt
-- **Certificado:** certificado-de-participacao
+- **Certificado:** certificado-de-participacao-vencedor
+- **Evento pai:** Semana da Computação UTFPR (SECOMP)
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim

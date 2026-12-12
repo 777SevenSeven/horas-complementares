@@ -6,6 +6,8 @@ natureza: E
 idioma: en
 custo: gratuito
 modalidade: presencial
+categoria: competicao
+evento_pai: null
 certificado: "certificado-de-participacao"
 url: null
 status: a-verificar

@@ -22,12 +22,12 @@
 | [Fundamentos da Sustentabilidade em Tecnologia](../../courses/escola-trabalhador-4-0/curso-curto/gratuito/sustentabilidade-em-tecnologia/README.md) | Escola do Trabalhador 4.0 / INCO Academy | D | a-verificar |
 | [Fundamentos de Data Science e Inteligência Artificial](../../courses/data-science-academy/mooc/gratuito/fundamentos-data-science-e-ia/README.md) | Data Science Academy | C | verificado |
 | [Fundamentos de Engenharia de Dados](../../courses/data-science-academy/mooc/gratuito/fundamentos-engenharia-de-dados/README.md) | Data Science Academy | C | verificado |
-| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior) (evento)](../../events/presencial/gratuito/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | a-verificar |
+| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior) (evento)](../../events/competicao/presencial/gratuito/hackasun-2024/README.md) | Prefeitura Municipal de Assaí/PR | E | a-verificar |
 | [Imersão Front-End](../../courses/alura/intensiva/gratuito/imersao-frontend-alura/README.md) | Alura | D | a-verificar |
 | [Inteligência Emocional na Prática](../../courses/fundacao-estudar/curso-curto/gratuito/inteligencia-emocional-pratica/README.md) | Fundação Estudar | D | a-verificar |
 | [Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação)](../../courses/utfpr/intensiva/gratuito/minicurso-python-utfpr/README.md) | UTFPR — Campus Cornélio Procópio | D | a-verificar |
-| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
-| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (evento)](../../events/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
+| [Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" (evento)](../../events/palestra/desconhecido/gratuito/palestra-secomp-ia/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas (evento)](../../events/webinar/virtual/gratuito/podcast-vendas-enterprise-econodata/README.md) | Econodata | E | a-verificar |
 | [Semana do Zero ao Programador Contratado](../../courses/dev-em-dobro/intensiva/gratuito/semana-zero-ao-programador/README.md) | Dev em Dobro | D | a-verificar |
 | [Storytelling de Impacto](../../courses/fundacao-estudar/curso-curto/gratuito/storytelling-de-impacto/README.md) | Fundação Estudar | D | a-verificar |
 | [Trilha de Conhecimento Administração no Século 21](../../courses/fundacao-bradesco/trilha/gratuito/administracao-no-seculo-21/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
@@ -36,4 +36,4 @@
 | [Trilha de Conhecimento Inteligência Emocional](../../courses/fundacao-bradesco/trilha/gratuito/inteligencia-emocional-trilha/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Trilha de Conhecimento Segurança da Informação](../../courses/fundacao-bradesco/trilha/gratuito/seguranca-da-informacao/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
 | [Trilha de Conhecimento Transformação Digital e Inovação](../../courses/fundacao-bradesco/trilha/gratuito/transformacao-digital-e-inovacao/README.md) | Fundação Bradesco — Escola Virtual | C | a-verificar |
-| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos (evento)](../../events/presencial/gratuito/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |
+| [VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos (evento)](../../events/competicao/presencial/gratuito/utfgame-jam-2024/README.md) | UTFPR — Campus Cornélio Procópio | E | a-verificar |

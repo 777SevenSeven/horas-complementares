@@ -1,13 +1,14 @@
-# VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos
+# HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)
 
-- **Instituição:** UTFPR — Campus Cornélio Procópio
-- **Área:** `programacao` · `game-jam`
+- **Instituição:** Prefeitura Municipal de Assaí/PR
+- **Área:** `programacao` · `hackathon`
 - **Natureza:** E — palestra, webinar ou evento pontual
 - **Modalidade:** presencial
+- **Categoria:** Competição
 - **Custo:** gratuito (gratuito)
-- **Duração:** 22 horas
 - **Idioma:** pt
 - **Certificado:** certificado-de-participacao-vencedor
+- **Evento pai:** EXPOASA 2024 (Assaí/PR)
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim

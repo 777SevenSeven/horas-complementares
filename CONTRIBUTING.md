@@ -7,7 +7,8 @@ Obrigado pelo interesse em manter o catálogo aberto.
 1. **Uma pasta por formação**: cursos gratuitos em
    `courses/<instituicao>/<tipo>/gratuito/<curso>/`; pagos e certificado
    pago em `courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/`;
-   eventos em `events/<modalidade>/<custo>/<evento>/` — cada uma com
+   eventos em `events/<categoria>/<modalidade>/<custo>/<evento>/` —
+   cada uma com
    `metadata.yml`, `README.md` e `links.md`. Não edite `CATALOG.md`,
    `catalog.json` nem `collections/` — são gerados.
 2. **Nunca envie certificados, PDFs, prints ou imagens.** O repositório leva
@@ -39,6 +40,9 @@ Obrigado pelo interesse em manter o catálogo aberto.
   `50-a-150-reais`, `150-a-400-reais`, `400-a-1000-reais`,
   `acima-de-1000-reais` ou `preco-desconhecido`. Deve ser igual ao campo
   `faixa_preco` do `metadata.yml`.
+- `<categoria>` (eventos): `competicao`, `palestra`, `webinar`,
+  `exposicao`, `conferencia`, `workshop` ou `outro` — igual ao campo
+  `categoria` do `metadata.yml`.
 - `<modalidade>` (eventos): `virtual`, `presencial`, `hibrido` ou
   `desconhecido` — igual ao campo `modalidade` do `metadata.yml`.
 - `<curso>` / `<evento>`: slug único em kebab-case — deve ser igual ao

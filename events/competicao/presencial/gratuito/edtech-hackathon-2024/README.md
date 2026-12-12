@@ -1,13 +1,15 @@
-# Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas
+# Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)
 
-- **Instituição:** Econodata
-- **Área:** `produto-gestao` · `vendas/podcast`
+- **Instituição:** Goethe-Institut / DWIH São Paulo
+- **Área:** `outros` · `hackathon/edtech`
 - **Natureza:** E — palestra, webinar ou evento pontual
-- **Modalidade:** virtual
+- **Modalidade:** presencial
+- **Categoria:** Competição
 - **Custo:** gratuito (gratuito)
-- **Duração:** 1 hora
-- **Idioma:** pt
+- **Duração:** 08–10/08/2024
+- **Idioma:** en
 - **Certificado:** certificado-de-participacao
+- **Evento pai:** nenhum
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim

@@ -6,6 +6,8 @@ natureza: E
 idioma: pt
 custo: gratuito
 modalidade: virtual
+categoria: webinar
+evento_pai: null
 certificado: "certificado-de-participacao"
 url: null
 status: a-verificar

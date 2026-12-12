@@ -6,6 +6,8 @@ natureza: E
 idioma: pt
 custo: gratuito
 modalidade: desconhecido
+categoria: palestra
+evento_pai: "SECOMP 2024 — Semana da Computação UTFPR"
 certificado: "certificado-de-participacao"
 url: null
 status: a-verificar

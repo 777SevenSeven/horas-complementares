@@ -55,6 +55,7 @@ currículo, mudando de área ou buscando uma especialização.
 Outros recortes: [por custo](collections/custos/) ·
 [por faixa de preço](collections/precos/) ·
 [por tipo de formação](collections/tipos/) ·
+[por categoria de evento](collections/categorias_evento/) ·
 [por modalidade de evento](collections/modalidades/) ·
 [por preparação](collections/preparacao/) ·
 [por duração](collections/duracao/) · [por idioma](collections/idiomas/) ·
@@ -68,8 +69,9 @@ Outros recortes: [por custo](collections/custos/) ·
   [registro](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
 - **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
   [registro](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
-- **HackaSun 2024** — 1º lugar, Categoria 02 (presencial) —
-  [evento](events/presencial/gratuito/hackasun-2024/README.md)
+- **HackaSun 2024** — 1º lugar, Categoria 02 (competição presencial,
+  dentro da EXPOASA) —
+  [evento](events/competicao/presencial/gratuito/hackasun-2024/README.md)
 
 ## Navegação rápida
 
@@ -91,14 +93,14 @@ courses/<instituicao>/<tipo>/gratuito/<curso>/
 courses/<instituicao>/<tipo>/<custo>/<faixa_preco>/<curso>/
     idem — pagos e certificados pagos, agrupados por preço
 
-events/<modalidade>/<custo>/<evento>/   palestras, hackathons, game jams
+events/<categoria>/<modalidade>/<custo>/<evento>/
     README.md · metadata.yml · links.md
 
 companies/<instituicao>/README.md   diretório de instituições
 badges/credly/<badge>.yml           badges digitais (Credly)
 collections/                        índices navegáveis gerados
-    areas/ custos/ precos/ tipos/ modalidades/ preparacao/
-    duracao/ idiomas/ eventos/ trilhas/
+    areas/ custos/ precos/ tipos/ categorias_evento/
+    modalidades/ preparacao/ duracao/ idiomas/ eventos/ trilhas/
 scripts/                            automação e geração de índices
 schemas/                            modelos e validação dos metadados
 CATALOG.md        índice geral (gerado)
@@ -152,6 +154,23 @@ subpasta.
 | `presencial` | evento no local |
 | `hibrido` | parte presencial, parte online |
 | `desconhecido` | modalidade ainda não confirmada |
+
+### Categoria de evento (subpasta de `events/`)
+
+| Pasta | Significado |
+|---|---|
+| `competicao` | hackathon, game jam, maratona, olimpíada |
+| `palestra` | palestra ou conferência isolada |
+| `webinar` | webinar, podcast ao vivo, live |
+| `exposicao` | feira, mostra, exposição |
+| `conferencia` | congresso ou conferência |
+| `workshop` | oficina ou laboratório |
+| `outro` | categoria que não se encaixa acima |
+
+O campo `categoria` do `metadata.yml` deve ser igual ao nome da
+subpasta. O campo opcional `evento_pai` registra o evento que continha
+a atividade (ex.: uma palestra dentro de um congresso) — pode referenciar
+um evento que ainda não está catalogado.
 
 ### Duração (índices gerados)
 

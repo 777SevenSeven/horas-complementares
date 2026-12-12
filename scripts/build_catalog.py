@@ -5,12 +5,13 @@
 Varre:
   courses/<inst>/<tipo>/gratuito/<curso>/metadata.yml          -> cursos gratuitos
   courses/<inst>/<tipo>/<custo>/<faixa>/<curso>/metadata.yml   -> pagos
-  events/<modalidade>/<custo>/<evento>/metadata.yml            -> eventos
+  events/<categoria>/<modalidade>/<custo>/<evento>/metadata.yml -> eventos
 
 Gera:
   catalog.json, CATALOG.md
   companies/<instituicao>/README.md
-  collections/{areas,custos,precos,tipos,modalidades,preparacao,duracao,idiomas,eventos}/
+  collections/{areas,custos,precos,tipos,categorias_evento,modalidades,
+               preparacao,duracao,idiomas,eventos}/
 
 Uso:  python scripts/build_catalog.py
 Requer: PyYAML (pip install pyyaml)
@@ -38,6 +39,8 @@ FAIXAS = {"ate-50-reais", "50-a-150-reais", "150-a-400-reais",
 TIPOS = {"bootcamp", "especializacao", "trilha", "mooc",
          "curso-profissional", "intensiva", "curso-curto", "outro"}
 MODALIDADES = {"virtual", "presencial", "hibrido", "desconhecido"}
+CATEGORIAS_EVENTO = {"competicao", "palestra", "webinar", "exposicao",
+                     "conferencia", "workshop", "outro"}
 PREPARACAO = {"certificacao-profissional", "curso-tecnico", "exame-seletivo",
               "nenhum", "desconhecido"}
 
@@ -59,6 +62,10 @@ TIPO_LABEL = {"bootcamp": "Bootcamp", "especializacao": "Especialização",
               "outro": "Outro"}
 MODALIDADE_LABEL = {"virtual": "Virtual", "presencial": "Presencial",
                     "hibrido": "Híbrido", "desconhecido": "Modalidade desconhecida"}
+CATEGORIA_EVENTO_LABEL = {"competicao": "Competição", "palestra": "Palestra",
+                          "webinar": "Webinar", "exposicao": "Exposição",
+                          "conferencia": "Conferência", "workshop": "Workshop",
+                          "outro": "Outro"}
 PREPARACAO_LABEL = {"certificacao-profissional": "Preparatório para certificação profissional",
                     "curso-tecnico": "Preparatório para curso técnico",
                     "exame-seletivo": "Preparatório para exame/processo seletivo",
@@ -115,21 +122,27 @@ def load_dir(base, kind, expected_parts, errors, records):
                 if rec.get("modalidade") not in MODALIDADES:
                     errors.append(f"{rel}: modalidade inválida "
                                   f"'{rec.get('modalidade')}'")
-                if len(parts) == 5:
-                    ok = (parts[1] in MODALIDADES and parts[2] == "gratuito"
-                          and parts[3] == rec.get("id"))
-                elif len(parts) == 6:
-                    ok = (parts[1] in MODALIDADES
-                          and parts[2] in CUSTO_DIRS - {"gratuito"}
-                          and parts[3] in FAIXAS
-                          and parts[4] == rec.get("id")
-                          and rec.get("faixa_preco") == parts[3])
+                if rec.get("categoria") not in CATEGORIAS_EVENTO:
+                    errors.append(f"{rel}: categoria inválida "
+                                  f"'{rec.get('categoria')}'")
+                if len(parts) == 6:
+                    ok = (parts[1] in CATEGORIAS_EVENTO
+                          and parts[2] in MODALIDADES
+                          and parts[3] == "gratuito"
+                          and parts[4] == rec.get("id"))
+                elif len(parts) == 7:
+                    ok = (parts[1] in CATEGORIAS_EVENTO
+                          and parts[2] in MODALIDADES
+                          and parts[3] in CUSTO_DIRS - {"gratuito"}
+                          and parts[4] in FAIXAS
+                          and parts[5] == rec.get("id")
+                          and rec.get("faixa_preco") == parts[4])
                 else:
                     ok = False
                 if not ok:
                     errors.append(f"{rel}: caminho deve ser "
-                                  "events/<modalidade>/gratuito/<id>/ ou "
-                                  "events/<modalidade>/<custo>/<faixa>/<id>/")
+                                  "events/<categoria>/<modalidade>/gratuito/<id>/ ou "
+                                  "events/<categoria>/<modalidade>/<custo>/<faixa>/<id>/")
             if rec.get("url") is None and rec.get("status") == "verificado":
                 errors.append(f"{rel}: status verificado sem url")
             ve = rec.get("verificado_em")
@@ -143,9 +156,10 @@ def load_dir(base, kind, expected_parts, errors, records):
                 if len(parts) == 7:
                     rec["faixa_preco_dir"] = parts[4]
             if kind == "evento":
-                rec["modalidade_dir"], rec["custo_dir"] = parts[1], parts[2]
-                if len(parts) == 6:
-                    rec["faixa_preco_dir"] = parts[3]
+                rec["categoria_dir"], rec["modalidade_dir"], rec["custo_dir"] = (
+                    parts[1], parts[2], parts[3])
+                if len(parts) == 7:
+                    rec["faixa_preco_dir"] = parts[4]
             records.append(rec)
 
 
@@ -264,7 +278,7 @@ def main():
              "`scripts/build_catalog.py`.", "",
              "Organização física: `courses/<inst>/<tipo>/gratuito/<curso>/` e "
              "`courses/<inst>/<tipo>/<custo>/<faixa_preco>/<curso>/`, e "
-             "`events/<modalidade>/<custo>/<evento>/`.", ""]
+             "`events/<categoria>/<modalidade>/<custo>/<evento>/`.", ""]
     by_area = {}
     for r in courses:
         by_area.setdefault(r["area"], []).append(r)
@@ -278,10 +292,10 @@ def main():
     if events:
         lines += ["## Eventos", ""]
         rows = [[f"[{r['titulo']}]({r['caminho']})", r["instituicao"],
-                 r["natureza"], MODALIDADE_LABEL.get(r.get("modalidade"), ""),
-                 r["status"]]
+                 r["natureza"], CATEGORIA_EVENTO_LABEL.get(r.get("categoria"), ""),
+                 MODALIDADE_LABEL.get(r.get("modalidade"), ""), r["status"]]
                 for r in sorted(events, key=lambda x: x["titulo"].lower())]
-        lines += table(["Evento", "Instituição", "Natureza", "Modalidade", "Status"], rows) + [""]
+        lines += table(["Evento", "Instituição", "Natureza", "Categoria", "Modalidade", "Status"], rows) + [""]
     write(os.path.join(ROOT, "CATALOG.md"), "\n".join(lines))
 
     # companies/
@@ -308,8 +322,8 @@ def main():
 
     # collections/
     col = os.path.join(ROOT, "collections")
-    for sub in ("areas", "custos", "precos", "tipos", "modalidades",
-                "preparacao", "duracao", "idiomas"):
+    for sub in ("areas", "custos", "precos", "tipos", "categorias_evento",
+                "modalidades", "preparacao", "duracao", "idiomas"):
         d = os.path.join(col, sub)
         if os.path.isdir(d):
             import shutil
@@ -339,6 +353,13 @@ def main():
                                              sel, os.path.join(col, "tipos"),
                                              key=lambda r: r.get("tipo_formacao")))
     if events:
+        for c in sorted({r.get("categoria") for r in events}):
+            sel = [r for r in events if r.get("categoria") == c]
+            wcol("categorias_evento", c + ".md",
+                 _simple_index(f"Categoria de evento: {CATEGORIA_EVENTO_LABEL.get(c, c)}",
+                               "Eventos agrupados por natureza (competição, palestra, exposição...).",
+                               sel, os.path.join(col, "categorias_evento"),
+                               key=lambda r: r.get("categoria")))
         for m in sorted({r.get("modalidade") for r in events}):
             sel = [r for r in events if r.get("modalidade") == m]
             wcol("modalidades", m + ".md",

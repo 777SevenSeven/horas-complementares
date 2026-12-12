@@ -1,12 +1,15 @@
-# HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)
+# Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas
 
-- **Instituição:** Prefeitura Municipal de Assaí/PR
-- **Área:** `programacao` · `hackathon`
+- **Instituição:** Econodata
+- **Área:** `produto-gestao` · `vendas/podcast`
 - **Natureza:** E — palestra, webinar ou evento pontual
-- **Modalidade:** presencial
+- **Modalidade:** virtual
+- **Categoria:** Webinar
 - **Custo:** gratuito (gratuito)
+- **Duração:** 1 hora
 - **Idioma:** pt
-- **Certificado:** certificado-de-participacao-vencedor
+- **Certificado:** certificado-de-participacao
+- **Evento pai:** nenhum
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim

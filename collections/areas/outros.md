@@ -5,7 +5,7 @@ Formações catalogadas nesta área.
 | Formação | Instituição | Natureza | Status |
 |---|---|---|---|
 | [Comunicação Assertiva no Trabalho](../../courses/fundacao-estudar/curso-curto/gratuito/comunicacao-assertiva/README.md) | Fundação Estudar | D | a-verificar |
-| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon) (evento)](../../events/presencial/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
+| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon) (evento)](../../events/competicao/presencial/gratuito/edtech-hackathon-2024/README.md) | Goethe-Institut / DWIH São Paulo | E | a-verificar |
 | [English for IT 1](../../courses/cisco-netacad/mooc/gratuito/english-for-it-1/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
 | [English for IT 2](../../courses/cisco-netacad/mooc/gratuito/english-for-it-2/README.md) | Cisco Networking Academy / OpenEDG | C | a-verificar |
 | [Execução de Alta Performance](../../courses/fundacao-estudar/curso-curto/gratuito/execucao-de-alta-performance/README.md) | Fundação Estudar | D | a-verificar |

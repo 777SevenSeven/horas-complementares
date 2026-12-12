@@ -1,13 +1,15 @@
-# Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)
+# Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade"
 
-- **Instituição:** Goethe-Institut / DWIH São Paulo
-- **Área:** `outros` · `hackathon/edtech`
+- **Instituição:** UTFPR — Campus Cornélio Procópio
+- **Área:** `dados-ia` · `palestra`
 - **Natureza:** E — palestra, webinar ou evento pontual
-- **Modalidade:** presencial
+- **Modalidade:** desconhecida
+- **Categoria:** Palestra
 - **Custo:** gratuito (gratuito)
-- **Duração:** 08–10/08/2024
-- **Idioma:** en
+- **Duração:** 1h30
+- **Idioma:** pt
 - **Certificado:** certificado-de-participacao
+- **Evento pai:** SECOMP 2024 — Semana da Computação UTFPR
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim
