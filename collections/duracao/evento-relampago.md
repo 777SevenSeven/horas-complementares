@@ -1,4 +1,4 @@
-# Eventos — duração: Relâmpago (até 1 h)
+# Eventos — duração: Relâmpago — até 1 h
 
 ## relampago
 

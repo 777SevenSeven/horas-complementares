@@ -1,4 +1,4 @@
-# Cursos — duração: Básica (11–30 h)
+# Cursos — duração: Básica — 10 a 30 h
 
 ## basica
 

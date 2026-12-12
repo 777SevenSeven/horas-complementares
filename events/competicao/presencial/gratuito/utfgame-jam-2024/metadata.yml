@@ -7,7 +7,9 @@ idioma: pt
 custo: gratuito
 modalidade: presencial
 categoria: competicao
-evento_pai: "Semana da Computação UTFPR (SECOMP)"
+evento_pai:
+  titulo: "Semana da Computação UTFPR (SECOMP)"
+  catalogado: false
 certificado: "certificado-de-participacao-vencedor"
 url: null
 status: a-verificar

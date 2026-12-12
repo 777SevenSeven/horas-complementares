@@ -1,4 +1,4 @@
-# Eventos — duração: Curto (1–3 h)
+# Eventos — duração: Curto — 1 a 3 h
 
 ## curto
 

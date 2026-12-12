@@ -24,7 +24,7 @@ Este documento descreve os campos de `metadata.yml`.
 | `tipo_formacao` | string | Apenas cursos. Formato: `mooc`, `curso-profissional`, `especializacao`, `trilha`, `bootcamp`, `intensiva`, `curso-curto`, `outro`. Deve ser igual à subpasta `<tipo>`. |
 | `modalidade` | string | Apenas eventos. `virtual`, `presencial`, `hibrido` ou `desconhecido`. Deve ser igual à subpasta `<modalidade>`. |
 | `categoria` | string | Apenas eventos. `competicao`, `palestra`, `webinar`, `exposicao`, `conferencia`, `workshop` ou `outro`. Deve ser igual à subpasta `<categoria>`. |
-| `evento_pai` | string ou null | Apenas eventos. Evento que continha a atividade (ex.: palestra dentro de congresso); pode referenciar evento não catalogado. `null` se independente. |
+| `evento_pai` | objeto ou null | Apenas eventos. `{titulo: string, catalogado: bool}` — evento que continha a atividade; `catalogado: true` se houver registro próprio em `events/`. `null` se independente. |
 | `idioma` | string | Idioma do curso: `pt`, `en`, `es`, `desconhecido`. |
 | `custo` | string | `gratuito`, `pago` ou `conteudo-gratuito-certificado-pago`. |
 | `certificado` | string | Natureza do certificado emitido (ex.: `certificado-de-conclusao`, `certificado-de-participacao`, `statement-of-achievement`). |
@@ -50,6 +50,7 @@ oficial. Na dúvida, omitir ou usar `desconhecido`.
 | `laboratorio` | boolean | Indica se há laboratório/ambiente prático. |
 | `certificado_verificavel` | boolean | Indica se o certificado tem verificação online. |
 | `preparacao_para` | string | Objetivo de certificação: `certificacao-profissional`, `curso-tecnico`, `exame-seletivo`, `nenhum` ou `desconhecido`. Use `desconhecido` quando não houver evidência. |
+| `preparacao_alvo` | string | Opcional. Nome da credencial-alvo (ex.: `AWS Certified Cloud Practitioner`). |
 | `pre_requisitos` | string | Pré-requisitos declarados. |
 | `concluido_por_mim` | boolean | `true` quando o mantenedor concluiu a formação. |
 

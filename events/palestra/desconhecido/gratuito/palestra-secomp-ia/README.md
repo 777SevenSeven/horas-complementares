@@ -9,7 +9,7 @@
 - **Duração:** 1h30
 - **Idioma:** pt
 - **Certificado:** certificado-de-participacao
-- **Evento pai:** SECOMP 2024 — Semana da Computação UTFPR
+- **Evento pai:** SECOMP 2024 — Semana da Computação UTFPR (não catalogado)
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim

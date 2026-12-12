@@ -1,4 +1,4 @@
-# Eventos — duração: Multidias (>1 dia)
+# Eventos — duração: Multidias — mais de 1 dia
 
 ## multidias
 

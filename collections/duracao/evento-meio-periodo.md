@@ -1,1 +1,1 @@
-# Eventos — duração: Meio período (3–5 h)
+# Eventos — duração: Meio período — 3 a 5 h

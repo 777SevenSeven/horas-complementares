@@ -135,7 +135,7 @@ subpasta. Preços mudam — confirme na página oficial antes de decidir.
 | Pasta | Significado |
 |---|---|
 | `mooc` | curso online auto-instrucional |
-| `curso-profissional` | certificação profissional de mercado |
+| `curso-profissional` | programa que emite certificação profissional |
 | `especializacao` | programa de aprofundamento |
 | `trilha` | sequência ou carreira de cursos |
 | `bootcamp` | formação intensiva e prática |
@@ -174,11 +174,13 @@ um evento que ainda não está catalogado.
 
 ### Duração (índices gerados)
 
-Cursos: `micro` (≤2 h), `curta` (3–10 h), `basica` (11–30 h),
-`intermediaria` (31–60 h), `extensa` (61–120 h), `longa` (>120 h).
+Cursos: `micro` (até 2 h), `curta` (2–10 h), `basica` (10–30 h),
+`intermediaria` (30–60 h), `extensa` (60–120 h), `longa` (>120 h).
 
-Eventos: `relampago` (≤1 h), `curto` (1–3 h), `meio-periodo` (3–5 h),
+Eventos: `relampago` (até 1 h), `curto` (1–3 h), `meio-periodo` (3–5 h),
 `integral` (5–8 h), `multidias` (>1 dia).
+
+Regras completas de classificação em [TAXONOMIA.md](TAXONOMIA.md).
 
 ### Natureza da formação
 
@@ -217,6 +219,8 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). Resumo: uma pasta por formação em
 gerados — nunca editados à mão.
 
 ## Critérios de catalogação
+
+Consulte [TAXONOMIA.md](TAXONOMIA.md) para as regras de classificação.
 
 - Um registro por formação; duplicatas em formatos diferentes viram um
   único item.

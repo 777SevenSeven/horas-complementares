@@ -125,6 +125,12 @@ def load_dir(base, kind, expected_parts, errors, records):
                 if rec.get("categoria") not in CATEGORIAS_EVENTO:
                     errors.append(f"{rel}: categoria inválida "
                                   f"'{rec.get('categoria')}'")
+                pai = rec.get("evento_pai")
+                if pai is not None and not (isinstance(pai, dict)
+                                            and isinstance(pai.get("titulo"), str)
+                                            and isinstance(pai.get("catalogado"), bool)):
+                    errors.append(f"{rel}: evento_pai deve ser null ou "
+                                  "{titulo: string, catalogado: bool}")
                 if len(parts) == 6:
                     ok = (parts[1] in CATEGORIAS_EVENTO
                           and parts[2] in MODALIDADES
@@ -249,12 +255,12 @@ CURSO_DUR_BUCKETS = ["micro", "curta", "basica", "intermediaria",
                      "extensa", "longa", "desconhecido"]
 EVENTO_DUR_BUCKETS = ["relampago", "curto", "meio-periodo", "integral",
                       "multidias", "desconhecido"]
-DUR_LABEL = {"micro": "Micro (até 2 h)", "curta": "Curta (3–10 h)",
-             "basica": "Básica (11–30 h)", "intermediaria": "Intermediária (31–60 h)",
-             "extensa": "Extensa (61–120 h)", "longa": "Formação longa (>120 h)",
-             "relampago": "Relâmpago (até 1 h)", "curto": "Curto (1–3 h)",
-             "meio-periodo": "Meio período (3–5 h)", "integral": "Integral (5–8 h)",
-             "multidias": "Multidias (>1 dia)",
+DUR_LABEL = {"micro": "Micro — até 2 h", "curta": "Curta — 2 a 10 h",
+             "basica": "Básica — 10 a 30 h", "intermediaria": "Intermediária — 30 a 60 h",
+             "extensa": "Extensa — 60 a 120 h", "longa": "Formação longa — mais de 120 h",
+             "relampago": "Relâmpago — até 1 h", "curto": "Curto — 1 a 3 h",
+             "meio-periodo": "Meio período — 3 a 5 h", "integral": "Integral — 5 a 8 h",
+             "multidias": "Multidias — mais de 1 dia",
              "desconhecido": "Duração desconhecida"}
 
 

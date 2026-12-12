@@ -7,7 +7,9 @@ idioma: pt
 custo: gratuito
 modalidade: presencial
 categoria: competicao
-evento_pai: "EXPOASA 2024 (Assaí/PR)"
+evento_pai:
+  titulo: "EXPOASA 2024 (Assaí/PR)"
+  catalogado: false
 certificado: "certificado-de-participacao-vencedor"
 url: null
 status: a-verificar

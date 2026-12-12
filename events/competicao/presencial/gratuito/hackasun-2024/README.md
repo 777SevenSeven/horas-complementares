@@ -8,7 +8,7 @@
 - **Custo:** gratuito (gratuito)
 - **Idioma:** pt
 - **Certificado:** certificado-de-participacao-vencedor
-- **Evento pai:** EXPOASA 2024 (Assaí/PR)
+- **Evento pai:** EXPOASA 2024 (Assaí/PR) (não catalogado)
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim

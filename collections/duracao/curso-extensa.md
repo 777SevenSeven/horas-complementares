@@ -1,4 +1,4 @@
-# Cursos — duração: Extensa (61–120 h)
+# Cursos — duração: Extensa — 60 a 120 h
 
 ## extensa
 

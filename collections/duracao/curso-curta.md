@@ -1,4 +1,4 @@
-# Cursos — duração: Curta (3–10 h)
+# Cursos — duração: Curta — 2 a 10 h
 
 ## curta
 

@@ -1,4 +1,4 @@
-# Cursos — duração: Formação longa (>120 h)
+# Cursos — duração: Formação longa — mais de 120 h
 
 ## longa
 

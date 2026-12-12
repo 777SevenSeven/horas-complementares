@@ -1,4 +1,4 @@
-# Cursos — duração: Micro (até 2 h)
+# Cursos — duração: Micro — até 2 h
 
 ## micro
 

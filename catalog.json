@@ -1452,7 +1452,10 @@
       "custo": "gratuito",
       "modalidade": "presencial",
       "categoria": "competicao",
-      "evento_pai": "EXPOASA 2024 (Assaí/PR)",
+      "evento_pai": {
+        "titulo": "EXPOASA 2024 (Assaí/PR)",
+        "catalogado": false
+      },
       "certificado": "certificado-de-participacao-vencedor",
       "url": null,
       "status": "a-verificar",
@@ -2163,7 +2166,10 @@
       "custo": "gratuito",
       "modalidade": "desconhecido",
       "categoria": "palestra",
-      "evento_pai": "SECOMP 2024 — Semana da Computação UTFPR",
+      "evento_pai": {
+        "titulo": "SECOMP 2024 — Semana da Computação UTFPR",
+        "catalogado": false
+      },
       "certificado": "certificado-de-participacao",
       "url": null,
       "status": "a-verificar",
@@ -2850,7 +2856,10 @@
       "custo": "gratuito",
       "modalidade": "presencial",
       "categoria": "competicao",
-      "evento_pai": "Semana da Computação UTFPR (SECOMP)",
+      "evento_pai": {
+        "titulo": "Semana da Computação UTFPR (SECOMP)",
+        "catalogado": false
+      },
       "certificado": "certificado-de-participacao-vencedor",
       "url": null,
       "status": "a-verificar",

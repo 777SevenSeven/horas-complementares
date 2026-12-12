@@ -1,4 +1,4 @@
-# Cursos — duração: Intermediária (31–60 h)
+# Cursos — duração: Intermediária — 30 a 60 h
 
 ## intermediaria
 

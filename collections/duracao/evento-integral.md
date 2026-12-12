@@ -1,1 +1,1 @@
-# Eventos — duração: Integral (5–8 h)
+# Eventos — duração: Integral — 5 a 8 h

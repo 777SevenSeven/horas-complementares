@@ -9,7 +9,7 @@
 - **Duração:** 22 horas
 - **Idioma:** pt
 - **Certificado:** certificado-de-participacao-vencedor
-- **Evento pai:** Semana da Computação UTFPR (SECOMP)
+- **Evento pai:** Semana da Computação UTFPR (SECOMP) (não catalogado)
 - **Status:** `a-verificar`
 - **Link oficial:** a verificar
 - **Concluído por mim:** sim
