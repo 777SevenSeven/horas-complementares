@@ -12,7 +12,7 @@
 
 ![Horas Complementares — catalog at a glance](social-preview.png)
 
-**122 educational records. 32 institutions. One open educational catalog.**
+**122 educational records. 32 institutions. Real learning opportunities, organized for discovery.**
 
 A personal learning portfolio and structured catalog of technology
 education — courses, professional certifications, bootcamps,
@@ -50,6 +50,18 @@ live in [`collections/destaques/`](collections/destaques/index.md),
 grouped as professional credentials, academic institutions, best free
 opportunities, bootcamps & competitions and hidden gems.
 
+### Selected programs
+
+Concrete picks — each with the reason it stands out, not just a famous
+name.
+
+| Program | Institution | Profile | Why featured |
+|---|---|---|---|
+| [Google AI Professional Certificate](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md) | Google / Coursera | Nature `A` · paid certificate · public credential | The catalog's only nature-A record — a full professional certificate with a verifiable credential. |
+| [CC50 — CS50 (Harvard, in Portuguese)](courses/fundacao-estudar/mooc/gratuito/cc50-harvard-cs50/README.md) | Fundação Estudar | Free MOOC · ~25 h · certificate | Harvard's CS50 in Portuguese — rare academic access. |
+| [Introduction to Cybersecurity](courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy | Free · Credly badge | Free Cisco course that issues a verifiable badge — strong cost-to-credential ratio. |
+| [Graphic Design Specialization](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | Nature `B` · paid · 5 courses | Multi-course design specialization with a public certificate. |
+
 ### Featured institutions
 
 Recognizable names in the catalog — their presence here does not imply
@@ -67,17 +79,15 @@ own record.
 
 [Browse all 32 institutions →](companies/)
 
-### Selected records
+### Personal achievements
 
-- **Google AI Professional Certificate** (nature `A`) —
-  [record](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
-- **Graphic Design Specialization** (Domestika, nature `B`) —
-  [record](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
-- **Riachuelo Bootcamp — Cybersecurity** (DIO, 40 h) —
-  [record](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
-- **HackaSun 2024** — 1st place, Category 02 (in-person competition
-  inside EXPOASA) —
+- **HackaSun 2024** — 1st place, Category 02, in-person competition
+  inside EXPOASA —
   [event](events/competicao/presencial/gratuito/hackasun-2024/README.md)
+- **20 public digital badges** on Credly —
+  [badges/](badges/)
+- **29 records** link to a public credential — see `url_credencial`
+  in each `metadata.yml`.
 
 ## Explore the catalog
 

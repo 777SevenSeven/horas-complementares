@@ -12,7 +12,7 @@
 
 ![Horas Complementares — catálogo em destaque](social-preview.png)
 
-**122 registros educacionais. 32 instituições. Um catálogo educacional aberto.**
+**122 registros educacionais. 32 instituições. Oportunidades reais de aprendizagem, organizadas para descoberta.**
 
 Um portfólio pessoal de aprendizagem e um catálogo estruturado de
 educação em tecnologia — cursos, certificações profissionais,
@@ -50,6 +50,18 @@ agrupados em credenciais profissionais, instituições acadêmicas,
 melhores oportunidades gratuitas, bootcamps & competições e achados
 fora do radar.
 
+### Programas selecionados
+
+Escolhas concretas — cada uma com a razão do destaque, não apenas um
+nome famoso.
+
+| Programa | Instituição | Perfil | Por que está em destaque |
+|---|---|---|---|
+| [Google AI Professional Certificate](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md) | Google / Coursera | Natureza `A` · certificado pago · credencial pública | O único registro natureza `A` do catálogo — certificado profissional completo com credencial verificável. |
+| [CC50 — CS50 (Harvard, em português)](courses/fundacao-estudar/mooc/gratuito/cc50-harvard-cs50/README.md) | Fundação Estudar | MOOC gratuito · ~25 h · certificado | O CS50 de Harvard em português — acesso acadêmico raro. |
+| [Introduction to Cybersecurity](courses/cisco-netacad/mooc/gratuito/introduction-to-cybersecurity/README.md) | Cisco Networking Academy | Gratuito · badge Credly | Curso gratuito da Cisco que emite badge verificável — excelente custo-benefício. |
+| [Especialização em Design Gráfico](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md) | Domestika | Natureza `B` · pago · 5 cursos | Especialização de design com múltiplos cursos e certificado público. |
+
 ### Instituições em destaque
 
 Nomes conhecidos do catálogo — a presença aqui não implica endosso;
@@ -67,17 +79,15 @@ registro.
 
 [Ver todas as 32 instituições →](companies/)
 
-### Registros selecionados
+### Conquistas pessoais
 
-- **Google AI Professional Certificate** (natureza `A`) —
-  [registro](courses/google/curso-profissional/conteudo-gratuito-certificado-pago/preco-desconhecido/google-ai-professional-certificate/README.md)
-- **Especialização em Design Gráfico** (Domestika, natureza `B`) —
-  [registro](courses/domestika/especializacao/pago/preco-desconhecido/especializacao-design-grafico/README.md)
-- **Bootcamp Riachuelo — Cibersegurança** (DIO, 40 h) —
-  [registro](courses/digital-innovation-one/bootcamp/gratuito/bootcamp-riachuelo-ciberseguranca/README.md)
-- **HackaSun 2024** — 1º lugar, Categoria 02 (competição presencial,
-  dentro da EXPOASA) —
+- **HackaSun 2024** — 1º lugar, Categoria 02, competição presencial
+  dentro da EXPOASA —
   [evento](events/competicao/presencial/gratuito/hackasun-2024/README.md)
+- **20 badges digitais públicos** na Credly —
+  [badges/](badges/)
+- **29 registros** com link público de credencial — ver `url_credencial`
+  em cada `metadata.yml`.
 
 ## Explore o catálogo
 
