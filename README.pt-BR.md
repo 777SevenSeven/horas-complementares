@@ -110,6 +110,177 @@ registro.
 | Engenharia de software | 3 | [explorar](collections/areas/engenharia-software.md) |
 
 ## Comece a explorar
+## Plataformas e índice completo
+
+Cada registro linka para a página oficial da plataforma — sem precisar
+navegar dentro do repositório para explorar o catálogo.
+
+| Plataforma | Registros | Instituições (amostra) |
+|---|---:|---|
+| [Programming Hub](https://programminghub.io) | 44 | Programming Hub |
+| [Coursera](https://coursera.org) | 11 | GitLab / Coursera, Google / Coursera, Google Cloud / Coursera… |
+| [Cisco Networking Academy](https://netacad.com) | 11 | Cisco Networking Academy / OpenEDG |
+| [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | 10 | Escola do Trabalhador 4.0 (MTE/Microsoft), Escola do Trabalhador 4.0 / INCO Academy |
+| [Fundação Bradesco — Escola Virtual](https://ev.org.br) | 7 | Fundação Bradesco — Escola Virtual |
+| [SoloLearn](https://sololearn.com) | 7 | SoloLearn |
+| [Na Prática](https://lp.napratica.org.br) | 4 | Fundação Estudar |
+| **—** (no public link) | 4 | Dev em Dobro, UTFPR — Campus Cornélio Procópio |
+| [Programming Hero](https://app.programming-hero.com) | 2 | Programming Hero |
+| [Domestika](https://domestika.org) | 2 | Domestika |
+| [Google Play](https://play.google.com) | 2 | HackerX |
+| [Data Science Academy](https://datascienceacademy.com.br) | 2 | Data Science Academy |
+| [freeCodeCamp](https://freecodecamp.org) | 2 | freeCodeCamp |
+| [CodeLiber](https://codeliber.com) | 2 | Codeliber |
+| [ProoV](https://goproov.com) | 1 | ProoV |
+| [Digital Innovation One](https://dio.me) | 1 | Digital Innovation One (parceria Riachuelo) |
+| [Estudar Fora](https://estudarfora.org.br) | 1 | Fundação Estudar |
+| [EdTech Hack](https://edtechhack.org) | 1 | Goethe-Institut / DWIH São Paulo |
+| [F1ndX](https://f1ndx.com) | 1 | Trace Labs / F1NDX |
+| [Vale do Sol (Assaí)](https://valedosol.assai.pr.gov.br) | 1 | Prefeitura Municipal de Assaí/PR |
+| [Alura](https://alura.com.br) | 1 | Alura |
+| [Centri](https://centri.org) | 1 | Centri |
+| [Mimo](https://mimo.org) | 1 | MIMO |
+| [Basel Governance](https://learn.baselgovernance.org) | 1 | Basel Institute on Governance |
+| [KASES Cenarios](https://courses.kasescenarios.com) | 1 | Kase Scenarios |
+| [Econodata](https://prospecte.econodata.com.br) | 1 | Econodata |
+
+<details>
+<summary><b>Índice dos 122 registros — cada título linka para a página oficial da plataforma</b></summary>
+
+<br>
+
+| Programa | Instituição | Plataforma | Tipo | Custo | Duração | Credencial |
+|---|---|---|---|---|---|---|
+| [Imersão Front-End](https://www.alura.com.br/imersao-front-end) | Alura | [Alura](https://alura.com.br) | Intensiva | Gratuito | — | Cert. de participação |
+| [Open-source Intelligence](https://learn.baselgovernance.org/course/view.php?id=38) | Basel Institute on Governance | [Basel Governance](https://learn.baselgovernance.org) | MOOC | Gratuito | 4 horas | Cert. de conclusão |
+| [Introduction to OSINT](https://www.centri.org/courses/introduction-to-osint) | Centri | [Centri](https://centri.org) | MOOC | Gratuito | 5 horas | Cert. de conclusão |
+| [English for IT 1](https://www.netacad.com/courses/english-for-it1) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | SoA |
+| [English for IT 2](https://www.netacad.com/courses/english-for-it2) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | SoA |
+| [Ethical Hacker](https://www.netacad.com/courses/ethical-hacker) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | Conclusão |
+| [Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | Conclusão |
+| [JavaScript Essentials 1](https://www.netacad.com/courses/javascript-essentials-1) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | SoA |
+| [JavaScript Essentials 2](https://www.netacad.com/courses/javascript-essentials-2) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | SoA |
+| [Junior Cybersecurity Analyst (career path)](https://www.netacad.com/career-paths/cybersecurity) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | Trilha | Gratuito | — | Conclusão |
+| [Network Defense](https://www.netacad.com/courses/network-defense) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | Conclusão |
+| [Network Technician (career path)](https://www.netacad.com/career-paths/network-technician) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | Trilha | Gratuito | — | Conclusão |
+| [Python Essentials 1](https://www.netacad.com/courses/python-essentials-1) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | SoA |
+| [Python Essentials 2](https://www.netacad.com/courses/python-essentials-2) | Cisco Networking Academy / OpenEDG | [Cisco Networking Academy](https://netacad.com) | MOOC | Gratuito | Self-paced | SoA |
+| [JS Course (Learn JS)](https://codeliber.com/) | Codeliber | [CodeLiber](https://codeliber.com) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Learn HTML](https://codeliber.com/) | Codeliber | [CodeLiber](https://codeliber.com) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Fundamentos de Data Science e Inteligência Artificial](https://www.datascienceacademy.com.br/course/fundamentos-de-data-science-e-inteligencia-artificial) | Data Science Academy | [Data Science Academy](https://datascienceacademy.com.br) | MOOC | Gratuito | 24 horas | Verificado |
+| [Fundamentos de Engenharia de Dados](https://www.datascienceacademy.com.br/course/fundamentos-de-engenharia-de-dados) | Data Science Academy | [Data Science Academy](https://datascienceacademy.com.br) | MOOC | Gratuito | 24 horas | Verificado |
+| Semana do Zero ao Programador Contratado | Dev em Dobro | — | Intensiva | Gratuito | 10 horas | Cert. de participação |
+| [Bootcamp Riachuelo — Cibersegurança](https://www.dio.me/bootcamp/riachuelo-ciberseguranca) | Digital Innovation One (parceria Riachuelo) | [Digital Innovation One](https://dio.me) | Bootcamp | Gratuito | 40 horas | Cert. bootcamp |
+| [Design de logos: do conceito à apresentação](https://www.domestika.org/pt/courses/1049-design-de-logos-do-conceito-a-apresentacao) | Domestika | [Domestika](https://domestika.org) | MOOC | Pago | Self-paced | Cert. de conclusão |
+| [Especialização em Design Gráfico e Comunicação Visual](https://www.domestika.org/pt/courses/5642-especializacao-em-design-grafico-e-comunicacao-visual) | Domestika | [Domestika](https://domestika.org) | Especialização | Pago | — | Cert. de conclusão |
+| [Podcast ao vivo — Vendas Enterprise: Como conquistar grandes contas](https://prospecte.econodata.com.br/podcast-vendas-enterprise) | Econodata | [Econodata](https://prospecte.econodata.com.br) | Evento | Gratuito | 1 hora | Cert. de participação |
+| [1. Conceitos básicos de IA generativa (Azure)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de conclusão |
+| [2. Conceitos básicos do Serviço OpenAI do Azure](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de conclusão |
+| [2. Inteligência Artificial (fluencIA — módulo 1/6)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de participação |
+| [3. Conceitos básicos da IA generativa responsável](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de conclusão |
+| [3. Inteligência Artificial Generativa (fluencIA — módulo 2/6)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de participação |
+| [4. A evolução das buscas on-line (fluencIA — módulo 3/6)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de participação |
+| [5. Como ser mais produtivo usando o Bing Chat (fluencIA — módulo 4/6)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de participação |
+| [6. Ética em IA — Inteligência Artificial (fluencIA — módulo 5/6)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de participação |
+| [7. Copilot (fluencIA — módulo 6/6)](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 (MTE/Microsoft) | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 30 minutos | Cert. de participação |
+| [Fundamentos da Sustentabilidade em Tecnologia](https://ead.escoladotrabalhador40.com.br/) | Escola do Trabalhador 4.0 / INCO Academy | [Escola do Trabalhador 4.0](https://ead.escoladotrabalhador40.com.br) | Curso curto | Gratuito | 3 horas | Cert. de conclusão |
+| [JavaScript Algorithms and Data Structures (Beta)](https://freecodecamp.org/certification/777SevenSeven/javascript-algorithms-and-data-structures-v8) | freeCodeCamp | [freeCodeCamp](https://freecodecamp.org) | MOOC | Gratuito | aproximadamente 300 horas | Cert. desenvolvedor |
+| [Responsive Web Design](https://freecodecamp.org/certification/777SevenSeven/responsive-web-design) | freeCodeCamp | [freeCodeCamp](https://freecodecamp.org) | MOOC | Gratuito | Self-paced | Cert. desenvolvedor |
+| [Atendimento ao Público](https://www.ev.org.br/cursos/atendimento-ao-publico) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | MOOC | Gratuito | 10 horas | Cert. de curso |
+| [Trilha de Conhecimento Administração no Século 21](https://www.ev.org.br/trilhas-de-conhecimento) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | Trilha | Gratuito | 62 horas | Cert. de trilha |
+| [Trilha de Conhecimento Aprimoramento Profissional](https://www.ev.org.br/trilhas-de-conhecimento) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | Trilha | Gratuito | 48 horas | Cert. de trilha |
+| [Trilha de Conhecimento Finanças](https://www.ev.org.br/trilhas-de-conhecimento) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | Trilha | Gratuito | 40 horas | Cert. de trilha |
+| [Trilha de Conhecimento Inteligência Emocional](https://www.ev.org.br/trilhas-de-conhecimento/inteligencia-emocional) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | Trilha | Gratuito | 24 horas | Cert. de trilha |
+| [Trilha de Conhecimento Segurança da Informação](https://www.ev.org.br/trilhas-de-conhecimento) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | Trilha | Gratuito | 14 horas | Cert. de trilha |
+| [Trilha de Conhecimento Transformação Digital e Inovação](https://www.ev.org.br/trilhas-de-conhecimento) | Fundação Bradesco — Escola Virtual | [Fundação Bradesco — Escola Virtual](https://ev.org.br) | Trilha | Gratuito | 34 horas | Cert. de trilha |
+| [CC50 — CS50's Introduction to Computer Science (Harvard)](https://www.estudarfora.org.br/cc50-v2/) | Fundação Estudar | [Estudar Fora](https://estudarfora.org.br) | MOOC | Gratuito | 25 horas | Cert. de conclusão |
+| [Comunicação Assertiva no Trabalho](https://lp.napratica.org.br/comunicacao-assertiva-no-trabalho) | Fundação Estudar | [Na Prática](https://lp.napratica.org.br) | Curso curto | Gratuito | 7 horas | Cert. de conclusão |
+| [Execução de Alta Performance](https://lp.napratica.org.br/execucao-alta-performance) | Fundação Estudar | [Na Prática](https://lp.napratica.org.br) | Curso curto | Gratuito | 2h30 | Cert. de conclusão |
+| [Inteligência Emocional na Prática](https://lp.napratica.org.br/inteligencia-emocional) | Fundação Estudar | [Na Prática](https://lp.napratica.org.br) | Curso curto | Gratuito | 6 horas | Cert. de conclusão |
+| [Storytelling de Impacto](https://lp.napratica.org.br/storytelling-de-impacto) | Fundação Estudar | [Na Prática](https://lp.napratica.org.br) | Curso curto | Gratuito | 4 horas | Cert. de conclusão |
+| [How to Manage a Remote Team](https://www.coursera.org/learn/remote-team-management) | GitLab / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Digital Education Hackathon 2024 (German-Brazilian EdTech Hackathon)](https://edtechhack.org/pt) | Goethe-Institut / DWIH São Paulo | [EdTech Hack](https://edtechhack.org) | Evento | Gratuito | 08–10/08/2024 | Cert. de participação |
+| [AI Fundamentals](https://www.coursera.org/learn/google-ai-fundamentals) | Google / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Foundations of Project Management](https://www.coursera.org/learn/project-management-foundations) | Google / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Google AI Professional Certificate](https://www.coursera.org/professional-certificates/google-ai) | Google / Coursera | [Coursera](https://coursera.org) | Curso profissional | Conteúdo grátis / certificado pago | 8 cursos | Cert. prof. Coursera |
+| [Introduction to Generative AI](https://www.coursera.org/learn/introduction-to-generative-ai) | Google Cloud / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Ethical Hacking &amp; CyberSecurity](https://play.google.com/store/apps/details?id=hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity) | HackerX | [Google Play](https://play.google.com) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Gathering Information (OSINT)](https://play.google.com/store/apps/details?id=hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity) | HackerX | [Google Play](https://play.google.com) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [OSINT](https://courses.kasescenarios.com/) | Kase Scenarios | [KASES Cenarios](https://courses.kasescenarios.com) | Curso curto | Pago | — | Cert. de conclusão |
+| [GenAI in Data Analytics](https://www.coursera.org/learn/genai-in-data-analytics) | Meta / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Introduction to Data Management](https://www.coursera.org/learn/introduction-to-data-management) | Meta / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Ethical and Regulatory Implications of Generative AI](https://www.coursera.org/learn/ethical-and-regulatory-implications-of-generative-ai) | Microsoft / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [Project Management Fundamentals](https://www.coursera.org/learn/project-management-fundamentals-microsoft) | Microsoft / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | 16 horas | Cert. Coursera |
+| [Secure your Cloud Data](https://www.coursera.org/learn/secure-your-cloud-data) | Microsoft / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [JavaScript](https://mimo.org/courses/learn-javascript) | MIMO | [Mimo](https://mimo.org) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [HackaSun 2024 — vencedor, Categoria 02 (Ensino Médio, Médio Técnico e Ensino Superior)](https://valedosol.assai.pr.gov.br/hackasun) | Prefeitura Municipal de Assaí/PR | [Vale do Sol (Assaí)](https://valedosol.assai.pr.gov.br) | Evento | Gratuito | — | Cert. de vencedor |
+| [Blockchain and Cryptocurrency](https://app.programming-hero.com/) | Programming Hero | [Programming Hero](https://app.programming-hero.com) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [C Programming](https://app.programming-hero.com/) | Programming Hero | [Programming Hero](https://app.programming-hero.com) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Artificial Intelligence Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Blockchain Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Bootstrap Framework Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Build a Website Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Bulma CSS Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [ChatGPT Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Computer Networks Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Cryptography Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [CSS Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [CyberSecurity Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Data Science Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Digital Marketing Advanced Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Digital Marketing Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Ethical Hacking Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Fundamentals Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Google Ads Measurement Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Google Display Ads Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Google Shopping Ads Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Google Video Ads Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Growth Hacking Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Hacking Advanced Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [HTML Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [IPv4 &amp; Networking Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [IT Basics Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [JavaScript Advanced Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [JavaScript Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Machine Learning Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Make Your Own Cryptocurrency Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Next.js Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [NFTs: Make Your Own NFT Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Python 3 Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Python Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [RDBMS Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [React Development Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Robotic Process Automation Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [SASS Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [SEO Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Social Media Marketing Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Software Engineering Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Software Testing Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [SQL Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [Statistical Analysis Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [UI/Ux Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [WordPress Development Certification Course](https://programminghub.io/courses) | Programming Hub | [Programming Hub](https://programminghub.io) | MOOC | Gratuito | Self-paced | Cert. de conclusão |
+| [AI-Assisted Code Modernization with IBM](https://goproov.com/explore/experience-legacy-fix) | ProoV | [ProoV](https://goproov.com) | Outro | Gratuito | — | Cert. de conclusão |
+| [Angular](https://www.sololearn.com/en/learn/courses/angular) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [Generative AI in Practice](https://www.sololearn.com/en/learn/courses/genai-in-practice) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [Introduction to LLMs](https://www.sololearn.com/en/learn/courses/llms-ai) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [Project Planning with AI](https://www.sololearn.com/en/learn/courses/planning-ai) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [Prompt Engineering](https://www.sololearn.com/en/learn/courses/ai-prompting) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [SEO with AI](https://www.sololearn.com/en/learn/courses/seo-ai) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [Social Media Marketing with AI](https://www.sololearn.com/en/learn/courses/sm-ai) | SoloLearn | [SoloLearn](https://sololearn.com) | MOOC | Gratuito | Self-paced | Cert. de curso |
+| [GenAI for Everyone](https://www.coursera.org/learn/genai-for-everyone) | Starweaver / Coursera | [Coursera](https://coursera.org) | MOOC | Conteúdo grátis / certificado pago | Self-paced | Cert. Coursera |
+| [F1NDX — OSINT Training](https://www.f1ndx.com/slides) | Trace Labs / F1NDX | [F1ndX](https://f1ndx.com) | Trilha | Gratuito | — | Badge digital |
+| Minicurso Python — Semana Acadêmica das Engenharias (Elétrica, Eletrônica e Controle e Automação) | UTFPR — Campus Cornélio Procópio | — | Intensiva | Gratuito | 8 horas | Cert. de participação |
+| Palestra "Desvendando a Inteligência Artificial: Da Promessa à Realidade" | UTFPR — Campus Cornélio Procópio | — | Evento | Gratuito | 1h30 | Cert. de participação |
+| VI UTFGame Jam — 1º lugar no evento de desenvolvimento de jogos | UTFPR — Campus Cornélio Procópio | — | Evento | Gratuito | 22 horas | Cert. de vencedor |
+
+</details>
+
+*Duração "Self-paced" = MOOC autoinstrucional sem cronograma fixo.*
+
+---
+
+
 
 Procura cursos de tecnologia gratuitos? Quer comparar certificações,
 descobrir bootcamps ou encontrar oportunidades para cumprir suas horas
